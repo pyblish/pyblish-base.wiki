@@ -1,4 +1,4 @@
-### Publishing. Simplified.
+### Publish
 
 Definition:
 - Resource = any file or folder representing content.
