@@ -17,14 +17,4 @@ An experiment in a feature-film strength publishing application, built for platf
 #   MAY:       denotes an optional action or implementation
 ```
 
-**Contents**
-
-- [What is publishing?](what-is-publishing)
-- [Requirements](requirements)
-- [Architecture](architecture)
-- [Process](process)
-- [Contributing](contributing)
-
-**See also**
-
-- [Tech-artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091)
+Look to the table of contents to your right for more information.
