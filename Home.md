@@ -9,6 +9,7 @@ An experiment in a feature-film strength publishing application, built for platf
 #   ASSET:     specialisation of resource, e.g. character, vehicle, rig
 #   PHASE:     development stage
 #   HOST:      source application; e.g. Maya, Houdini
+
 # Language
 #   MUST:      denotes a mandatory action or implementation
 #   MAY:       denotes an optional action or implementation
