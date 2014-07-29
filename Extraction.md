@@ -5,6 +5,14 @@ Extraction involves physically writing both resource and metadata to a temporary
 # instance = imported resource within Maya
 ```
 
+### Persistence
+
+Upon extraction, instances are exported locally into the currently active user's HOME directory.
+
+```bash
+/home/marcus/.workspace/output_maya_marcus_140729_f03g4310c.ma
+```
+
 ### Host metadata
 
 Each instance MAY involve a set of metadata relevant to its publish; e.g. source, author, dates. The metadata is stored either directly onto the asset being published:
