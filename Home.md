@@ -1,5 +1,7 @@
 ### Publish
 
+An experiment in a feature-film strength publishing application, built for platform, software and language agnosticism but initially targeting the Autodesk Maya (> 2008) platform.
+
 Definition:
 - Resource = any file or folder representing content.
 - Asset = a specialisation of a resource, e.g. character, vehicle, rig
@@ -11,6 +13,10 @@ Definition:
 - `REQ03` Resource MAY be selectively validated
 - `REQ04` Resource MAY be configured prior to being published
 - `REQ05` Resource MAY be conformed to pre-defined criteria
+- `REQ06` App MUST run as separate process
+- `REQ07` App MUST run under Python 2.7
+- `REQ08` App MUST run under PyQt5.x
+- `REQ09` App MAY communicate with host via interprocess communication
 
 ```bash
 # MAY means optional
