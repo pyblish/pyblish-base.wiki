@@ -1,0 +1,5 @@
+- [What is publishing?](what-is-publishing)
+- [Requirements](requirements)
+- [Architecture](architecture)
+- [Process](process)
+- [Contributing](contributing)
