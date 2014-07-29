@@ -63,3 +63,5 @@ Once extracted, the data needs to conform to the overall persistence of assets t
             v001_0002.png
             ...
 ```
+
+#### [Next: Contributing >>](contributing)
