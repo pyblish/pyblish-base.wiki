@@ -17,7 +17,7 @@ Validation is the process of ensuring that an outgoing resource lives up to a pr
 
 #### Extraction
 
-Extraction, or serialisation, is the process of converting data internal to a particular software into data that can persist on disk and ideally be used by other software; e.g. the Alembic data serialisation format.
+Extraction, or serialisation, is the process of converting data internal to a particular piece of software into data that can persist on disk and ideally be used by other software; e.g. the Alembic data serialisation format.
 
 #### Conform
 
