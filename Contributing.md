@@ -9,6 +9,16 @@ Contributions are submitted by cloning the repository and submitting a pull-requ
 
 - See also [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
 
+### Practices
+
+Publish will follow an agile development method; starting out with a minimal set of very focused features, and iteratively growing until living up to stakeholder requirements.
+
+Development practices include Test-Driven Development and Domain-Driven Design.
+
+- See also [TDD]()
+- See also [DDD]()
+- See also [Agile Development]()
+
 ### Development
 
 Development is divided into three PHASES; each phase augmenting the previous with additional functionality/stability/refactoring. In broad strokes:
@@ -16,3 +26,7 @@ Development is divided into three PHASES; each phase augmenting the previous wit
 - PHASE 1: represents a quick-and-dirty application with minimal feature-set
 - PHASE 2: represents configurability
 - PHASE 3: phase 3 completeness.
+
+- See also [Phase 1](phase-1)
+- See also [Phase 2](phase-2)
+- See also [Phase 3](phase-3)
