@@ -1,5 +1,7 @@
 ### Publish
 
+![](http://i305.photobucket.com/albums/nn206/ohhellofriend/Packaging/boxes2.jpg)
+
 An experiment in a feature-film strength publishing application, built for platform, software and language agnosticism but initially targeting the Autodesk Maya (> 2008) platform.
 
 ```bash
