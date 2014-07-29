@@ -8,6 +8,7 @@ An experiment in a feature-film strength publishing application, built for platf
 #   INSTANCE:  imported resource
 #   ASSET:     specialisation of resource, e.g. character, vehicle, rig
 #   PHASE:     development stage
+#   HOST:      source application; e.g. Maya, Houdini
 ```
 
 **Contents**
