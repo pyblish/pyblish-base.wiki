@@ -7,7 +7,7 @@ An experiment in a feature-film strength publishing application, built for platf
 # asset = a specialisation of a resource, e.g. character, vehicle, rig
 # instance = imported resource
 ```
-- [Requirements][requirements]
+- [Requirements](requirements)
 
 #### Architecture
 
