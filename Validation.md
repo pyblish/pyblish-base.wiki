@@ -32,3 +32,7 @@ Validators and fixers are located within a PYTHONPATH, accessible by Maya at run
 # topic validated.
 <type>_<subject>
 ```
+
+### Architecture
+
+Each validator MUST be a single file and MAY include one or more *fixes*
