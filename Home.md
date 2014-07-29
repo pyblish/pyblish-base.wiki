@@ -13,3 +13,4 @@ An experiment in a feature-film strength publishing application, built for platf
 - [Requirements](requirements)
 - [Architecture](architecture)
 - [Process](process)
+- [Contributing](contributing)
