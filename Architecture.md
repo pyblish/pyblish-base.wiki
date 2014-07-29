@@ -33,3 +33,5 @@ The same applies to publishing time-dependent resources; such as animation (curv
 /characters/Peter|endFrame
 /characters/Peter|handles
 ```
+
+#### [Next: Process >>](process)
