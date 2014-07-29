@@ -16,7 +16,7 @@ The benefits of the *interactive* approach is an encapsulated behaviour where al
 
 However, publishing is commonly a repeated process and it may be helpful to store settings from previous publishes so as to avoid repeating oneself. We could solve this by storing the settings in the UI, but then we would run the risk of having to clear out the settings when publishing different resources.
 
-This could be solved with a pre-emptive selection. Here, we attach configuration upon instances directly. When running the publishing tool, it would retrieve options on a per-instance basis and thus remembering settings for each individual instance. An added side-effect is persistence across scenes, computers and artists. Artists otherwise unfamiliar with a scene could launch Publish and be presented with settings for each individual instance; assuring that his publish conforms to previous ones.
+This could be solved with a *pre-emptive* selection. Here, we attach configuration upon instances directly. When running the publishing tool, it would retrieve options on a per-instance basis and thus remembering settings for each individual instance. An added side-effect is persistence across scenes, computers and artists. Artists otherwise unfamiliar with a scene could launch Publish and be presented with settings for each individual instance; assuring that his publish conforms to previous ones.
 
 ### Implementation
 
