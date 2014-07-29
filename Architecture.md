@@ -19,8 +19,8 @@ Configuration is stored per instance within the host. For example, a character w
 
 ```bash
 # Vertical bar (|) denotes metadata <resource>|<metadata>
-/characters/Peter|loaded
-/characters/Peter|updated
+/characters/Peter|loaded_date
+/characters/Peter|updated_date
 /characters/Peter|author
 /characters/Peter|source
 /characters/Peter|protocol
