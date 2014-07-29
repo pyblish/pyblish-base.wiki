@@ -12,6 +12,10 @@ Resources pass through three stages; validation, extraction and conform.
 - [Extraction](extraction)
 - [Conform](conform)
 
+#### Selection
+
+The act of determining what to publish. In Maya, this will be a matter of appending targets to an objectSet which will get interpreted by Publish upon launch.
+
 #### Validation
 
 Validation is the process of ensuring that an outgoing resource lives up to a pre-defined criteria; e.g. a model may be limited to a polycount, a pointcache may be required in a certain format etc.
