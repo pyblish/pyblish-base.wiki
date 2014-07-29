@@ -4,7 +4,7 @@ Outgoing data may take one of several forms - e.g. geometry, animation, shader, 
 
 Publishing geometry involves specifying an output format - e.g. obj, fbx, alembic, ma - along with running validations.
 
-#### Validations (Maya)
+**Validations (Maya)**
 
 - [ ] Naming convention
  - [ ] Uniqueness
@@ -18,7 +18,7 @@ Publishing geometry involves specifying an output format - e.g. obj, fbx, alembi
 
 Publishing animation involves specifying frame ranges, sampling and interpolation, along with running validations.
 
-#### Validations (Maya)
+**Validations (Maya)**
 
 - [ ] Locked channels
 - [ ] Muted channels
