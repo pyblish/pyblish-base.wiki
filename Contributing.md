@@ -26,6 +26,8 @@ Development is divided into three PHASES; each phase augmenting the previous wit
 - PHASE 1: represents a quick-and-dirty application with minimal feature-set
 - PHASE 2: represents configurability
 - PHASE 3: phase 3 completeness.
+ 
+**More information**
 
 - See also [Phase 1](phase-1)
 - See also [Phase 2](phase-2)
