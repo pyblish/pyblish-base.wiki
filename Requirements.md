@@ -12,7 +12,7 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ06` APP MUST run as separate process
 - `REQ07` APP MUST run under Python 2.7
 - `REQ08` APP MUST run under PyQt5.x
-- `REQ09` APP MAY communicate with host via interprocess communication
+- `REQ09` APP MAY communicate with HOST via interprocess communication
 
 ```bash
 # MAY means optional
