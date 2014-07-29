@@ -1,3 +1,5 @@
+![](http://jbtransmission.in/images/products/G-3.jpg)
+
 Resources pass through four stages; selection, validation, extraction and conform.
 
 ```bash
