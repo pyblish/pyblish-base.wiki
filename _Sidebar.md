@@ -1,5 +1,7 @@
 A language, software and platform agnostic, feature film-strength publishing utility.
 
+**Table of contents**
+
 - [What is publishing?](what-is-publishing)
 - [Requirements](requirements)
 - [Architecture](architecture)
@@ -10,3 +12,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
  - [Conform](conform)
 - [Classes](classes)
 - [Contributing](contributing)
+
+**References**
+
+- [Tech-artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091)
