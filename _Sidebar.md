@@ -11,7 +11,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
  - [Extraction](extraction)
  - [Conform](conform)
 - [Classes](classes)
-- [Contributing](contributing)
+- [Contributing](contributing) 
 
 **References**
 
