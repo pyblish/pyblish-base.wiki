@@ -19,6 +19,36 @@ Validation is the process of ensuring that an outgoing resource lives up to a pr
 
 Extraction, or serialisation, is the process of converting data internal to a particular piece of software into data that can persist on disk and ideally be used by other software; e.g. the Alembic data serialisation format.
 
+```bash
+# Example output
+/
+  tmp/
+    # <prefix>_<date>_<uid>_<suffix>
+    output_maya_marcus_140729_f03g4310c.ma
+```
+
 #### Conform
 
 Once extracted, the data needs to conform to the overall persistence of assets throughout an organisation. This, at the very least includes being positioned appropriately where assets of similar type or category is located. It may also mean transforming outgoing data into additional formats for interoperability with other software; e.g. a Maya binary may, once extracted, be transformed into Alembic, OBJ and FBX.
+
+```bash
+# Example output
+/
+  public/
+    MyAsset/
+      v001/
+        maya/
+          v001.ma
+          v001.mb
+        houdini/
+          v001.bgeo
+        obj/
+          v001.obj
+        alembic/
+          v001.abc
+        playblast/
+          v001/
+            v001_0001.png
+            v001_0002.png
+            ...
+```
