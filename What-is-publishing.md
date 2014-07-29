@@ -1,3 +1,5 @@
+![](https://camo.githubusercontent.com/6085a91f863d0017675d00414b351e85dc3788f6/687474703a2f2f693330352e70686f746f6275636b65742e636f6d2f616c62756d732f6e6e3230362f6f6868656c6c6f667269656e642f5061636b6167696e672f626f786573322e6a7067)
+
 Publishing, in visual effects, is a combination of four or more processes; selection, validation, extraction and conform.
 
 **See also [Process](process)**
