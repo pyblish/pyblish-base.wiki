@@ -4,18 +4,23 @@ Definition:
 - Resource = any file or folder representing content.
 - Asset = a specialisation of a resource, e.g. character, vehicle, rig
 
-Responsibilities:
+#### Requirements
 
-- Validate resource
-- Extract and position resource
-- Selectively inspect and extract
-- Configure resources to be extracted
-- Conform resources to pre-defined criteria
+- `REQ01` Resource MAY be validated
+- `REQ02` Resource MUST be positioned according to pre-defined criteria
+- `REQ03` Resource MAY be selectively validated
+- `REQ04` Resource MAY be configured prior to being published
+- `REQ05` Resource MAY be conformed to pre-defined criteria
+
+```bash
+# MAY means optional
+# MUST means mandatory
+```
 
 #### Architecture
 
-```
-Maya is used here as an example, but the concepts should also apply to other DCCs
+```bash
+# Maya is used here as an example, but the concepts should also apply to other DCCs
 ```
 
 Configuration is stored per resource within the host. For example, a character within Maya is located under the node:
@@ -28,11 +33,11 @@ Configuration is stored per resource within the host. For example, a character w
 
 ```bash
 # Vertical bar (|) denotes metadata <resource>|<metadata>
-/characters/Peter.loaded
-/characters/Peter.updated
-/characters/Peter.author
-/characters/Peter.source
-/characters/Peter.protocol
+/characters/Peter|loaded
+/characters/Peter|updated
+/characters/Peter|author
+/characters/Peter|source
+/characters/Peter|protocol
 ```
 
 The same applies to publishing time-dependent resources; such as animation (curves) or deformation (pointcache).
