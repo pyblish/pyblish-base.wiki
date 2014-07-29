@@ -1,7 +1,7 @@
 ```bash
  __________            ____________
 |          |          |            |
-|   Maya   | -------> | Filesystem |
+|   HOST   | -------> | Filesystem |
 |__________|          |____________|
 ```
 
@@ -9,7 +9,7 @@
 # Maya is used here as an example, but the concepts should also apply to other DCCs
 ```
 
-Configuration is stored per instance within the host. For example, a character within Maya is located under the node:
+Configuration is stored per instance within the HOST. For example, a character within Maya is located under the node:
 
 ```
 /characters/Peter
