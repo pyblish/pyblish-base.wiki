@@ -5,7 +5,7 @@ An experiment in a feature-film strength publishing application, built for platf
 ```bash
 # Legend
 # resource = any file or folder representing content
-# asset = specialisation of resource, e.g. character, vehicle, rig
+# asset    = specialisation of resource, e.g. character, vehicle, rig
 # instance = imported resource
 ```
 
