@@ -30,7 +30,7 @@ Extraction, or serialisation, is the process of converting data internal to a pa
 # Example output
 /
   tmp/
-    # <prefix>_<date>_<uid>_<suffix>
+    # <prefix>_<date>_<uid>.<suffix>
     output_maya_marcus_140729_f03g4310c.ma
 ```
 
