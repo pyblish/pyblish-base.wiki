@@ -8,3 +8,7 @@ The project is written in Python and as such follows the PEP08 and Google doc-st
 Contributions are submitted by cloning the repository and submitting a pull-request.
 
 - See also [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
+
+### Development
+
+Development is divided into PHASES; each phase augmenting the previous with additional functionality/stability/refactoring.
