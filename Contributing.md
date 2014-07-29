@@ -11,4 +11,8 @@ Contributions are submitted by cloning the repository and submitting a pull-requ
 
 ### Development
 
-Development is divided into three PHASES; each phase augmenting the previous with additional functionality/stability/refactoring. In broad strokes; phase 1 represents a quick-and-dirty application with minimal feature-set, phase 2 represents configurability and phase 3 completeness.
+Development is divided into three PHASES; each phase augmenting the previous with additional functionality/stability/refactoring. In broad strokes:
+
+- PHASE 1: represents a quick-and-dirty application with minimal feature-set
+- PHASE 2: represents configurability
+- PHASE 3: phase 3 completeness.
