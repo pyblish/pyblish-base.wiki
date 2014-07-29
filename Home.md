@@ -43,7 +43,7 @@ Configuration is stored per resource within the host. For example, a character w
 The same applies to publishing time-dependent resources; such as animation (curves) or deformation (pointcache).
 
 ```
-/characters/Peter.startFrame
-/characters/Peter.endFrame
-/characters/Peter.handles
+/characters/Peter|startFrame
+/characters/Peter|endFrame
+/characters/Peter|handles
 ```
