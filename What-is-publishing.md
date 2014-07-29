@@ -1,4 +1,4 @@
-Publishing, in visual effects, is a combination of three or more processes; validation, extraction and conform.
+Publishing, in visual effects, is a combination of four or more processes; selection, validation, extraction and conform.
 
 **See also [Process](process)**
 
