@@ -1,3 +1,7 @@
+The overarching goal of Publish is for it to be agnostic to any particular host. It'll be run as a separate process and communicated to/from via inter-process communication using the ZeroMQ library.
+
+See also [ZeroMQ](http://zeromq.org)
+
 - `REQ01` Resource MAY be validated
 - `REQ02` Resource MUST be positioned according to pre-defined criteria
 - `REQ03` Resource MAY be selectively validated
