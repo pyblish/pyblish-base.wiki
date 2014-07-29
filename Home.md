@@ -19,4 +19,4 @@ An experiment in a feature-film strength publishing application, built for platf
 
 **See also**
 
-- [Tech-artists.org](http://tech-artists.org/forum/newthread.php?do=postthread&f=17)
+- [Tech-artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091)
