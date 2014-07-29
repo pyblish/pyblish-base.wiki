@@ -1,3 +1,5 @@
+![](http://www.photo-dictionary.com/photofiles/list/1376/10608toothbrush.jpg)
+
 The overarching goal of Publish is for it to be agnostic to any particular host. It'll be run as a separate process and communicated to/from via inter-process communication using the ZeroMQ library.
 
 See also [ZeroMQ](http://zeromq.org)
