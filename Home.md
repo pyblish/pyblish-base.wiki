@@ -26,7 +26,8 @@ Configuration is stored per resource within the host. For example, a character w
 
 `Peter` then contains Maya attributes, specifying its details in the scene; such as who the author is, when it was first created and last updated. This information is then exported along with the physical resource itself - be it exported as an asset, animation or cache.
 
-```
+```bash
+# Vertical bar (|) denotes metadata <resource>|<metadata>
 /characters/Peter.loaded
 /characters/Peter.updated
 /characters/Peter.author
