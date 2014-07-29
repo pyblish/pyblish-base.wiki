@@ -27,6 +27,10 @@ Extraction, or serialisation, is the process of converting data internal to a pa
     output_maya_marcus_140729_f03g4310c.ma
 ```
 
+**Note**
+
+Extraction differ based on which output is being published; e.g. for a character setup, a Maya ASCII file may be exported - caches and playblasts on the other hand may produce sequences of files, the result of which may be a folder as opposed to a single file.
+
 #### Conform
 
 Once extracted, the data needs to conform to the overall persistence of assets throughout an organisation. This, at the very least includes being positioned appropriately where assets of similar type or category is located. It may also mean transforming outgoing data into additional formats for interoperability with other software; e.g. a Maya binary may, once extracted, be transformed into Alembic, OBJ and a playable image sequence for review.
