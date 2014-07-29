@@ -1,4 +1,4 @@
-Resources pass through three stages; validation, extraction and conform.
+Resources pass through four stages; selection, validation, extraction and conform.
 
 ```bash
  ___________       ____________       ____________       _________
