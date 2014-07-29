@@ -13,7 +13,7 @@ Upon extraction, instances are exported locally into the currently active user's
 /home/marcus/.workspace/output_maya_marcus_140729_f03g4310c.ma
 ```
 
-### Host metadata
+### Outgoing metadata
 
 Each instance MAY involve a set of metadata relevant to its publish; e.g. source, author, dates. The metadata is stored either directly onto the asset being published:
 
