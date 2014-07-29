@@ -1,5 +1,7 @@
 Validation takes the form of Python modules, each with a common interface.
 
+![](http://www.marketing-for-business.com/wp-content/uploads/2014/06/square-peg-round-hole.jpg)
+
 **example_validator.py**
 
 ```python
