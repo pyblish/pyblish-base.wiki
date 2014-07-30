@@ -1,4 +1,4 @@
-![](http://i305.photobucket.com/albums/nn206/ohhellofriend/Packaging/boxes2.jpg)
+![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/home.jpg)
 
 ### Publish
 
