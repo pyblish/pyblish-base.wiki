@@ -40,6 +40,12 @@ Peter|handles
 
 Publish is run as an external process and communicates with the HOST via inter-process communication.
 
+```bash
+# Legend
+____ Solid lines represents user actions.
+---- Dotted lines represent background non-interactive messages.
+```
+
 ![](https://dl.dropbox.com/s/1497vfctdjm31xc/uml_process_messages.png)
 
 #### [Next: Process >>](process)
