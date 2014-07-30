@@ -15,13 +15,13 @@ workspace/
     published/
         ...
         v005/
-            v001.ma
-            v001.mb
-            v001.obj
+            v005.ma
+            v005.mb
+            v005.obj
         v006/
-            v002.ma
-            v002.mb
-            v002.obj
+            v006.ma
+            v006.mb
+            v006.obj
 
 ```
 
