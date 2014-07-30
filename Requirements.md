@@ -8,7 +8,7 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ02` POSITIONING MUST be configurable
 - `REQ03` RESOURCE MAY be selectively validated
 - `REQ04` RESOURCE MAY be configured prior to being published
-- `REQ05` RESOURCE MAY be conformed to pre-defined criteria
+- `REQ05` CONFORM MUST be configurable
 - `REQ06` APP MUST run as separate process
 - `REQ07` APP MUST run under Python 2.7
 - `REQ08` APP MUST run under PyQt5.x
@@ -21,6 +21,7 @@ See also [ZeroMQ](http://zeromq.org)
 # MUST: Means mandatory
 # APP: Publish, the application
 # SELECTION: Part of publishing process
+# CONFORM: Part of publishing process
 # POSITIONING: Moving resources
 # USER: You
 ```
@@ -36,5 +37,9 @@ Positioning means to move files from one location to another. Typically this mea
 ### `REQ03` Selective validation
 
 USER may choose to validate individual instances on-demand. A typical use-case may be to validate only certain INSTANCES prior to being ready to publish a larger set of INSTANCES, so as to divide-and-conquer the number of steps needed to fix an entire scene.
+
+### `REQ05` Conform
+
+Conform includes POSITIONING and TRANSFORMATION. Allow USER to configure where RESOURCES end up along with how to transform it.
 
 #### [Next: Architecture >>](architecture)
