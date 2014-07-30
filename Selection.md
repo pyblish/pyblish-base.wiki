@@ -2,8 +2,9 @@
 
 Determining what to publish.
 
-- [Pre-emptive selection](#pre-emptive-selection)
-- [Interactive selection](#interactive-selection)
+- [Types of selection](#types-of-selection)
+ - [Pre-emptive selection](#pre-emptive-selection)
+ - [Interactive selection](#interactive-selection)
 - [Identification](#identification)
 
 #### Pre-emptive selection
