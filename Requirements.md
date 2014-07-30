@@ -14,6 +14,8 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ08` APP MUST run under PyQt5.x
 - `REQ09` APP MAY communicate with HOST via interprocess communication
 - `REQ10` [SELECTION](selection) MUST facilitate arbitrary predicates
+- `REQ11` APP MAY be used as a command-line interface
+- `REQ12` APP MAY be used as a Python library
 
 ```bash
 # REQ: Requirement
