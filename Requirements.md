@@ -6,7 +6,7 @@ See also [ZeroMQ](http://zeromq.org)
 
 - `REQ01` RESOURCE MAY be validated
 - `REQ02` POSITIONING MUST be configurable
-- `REQ03` RESOURCE MAY be selectively validated
+- `REQ03` RESOURCE MAY be validated individually
 - `REQ04` RESOURCE MAY be configured prior to being published
 - `REQ05` CONFORM MUST be configurable
 - `REQ06` APP MUST run as separate process
