@@ -2,6 +2,8 @@
 
 Determining what to publish.
 
+- [Pre-emptive selection](#pre-emptive selection)
+
 #### Pre-emptive selection
 
 Selection can take one of two forms; *pre-emptive* or *interactive*.
