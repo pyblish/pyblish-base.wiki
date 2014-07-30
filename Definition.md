@@ -25,3 +25,4 @@ Published directory: Centrally accessible location in which
 - Sidefx Houdini
 - The Foundry Nuke
 - The Foundry Mari
+- The Foundry Modo
