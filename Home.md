@@ -18,7 +18,7 @@ An experiment in feature film-strength publishing; built for platform, software 
 #   MAY:       denotes an optional action or implementation
 ```
 
-### Currently
+#### Currently
 
 | Phase                     | Description
 | --------------------------|------------
