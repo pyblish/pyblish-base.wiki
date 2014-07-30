@@ -1,9 +1,9 @@
-A use case is a list of steps defining interactions between an ACTOR and a SYSTEM to achieve a goal.
+A use case is a list of steps defining interactions between an USER and a SYSTEM to achieve a goal.
 
 ```bash
 # Legend
 #  HOST: Content creation application; e.g. Maya
-#  ACTOR: User, player, you
+#  USER: You
 #  SYSTEM: Publish, the application
 ```
 
@@ -11,9 +11,9 @@ A use case is a list of steps defining interactions between an ACTOR and a SYSTE
 
 ```bash
 # Publishing onto a publicly visible location.
-1.1: ACTOR selects INSTANCES
-1.2: ACTOR runs SYSTEM
-1.3: ACTOR initiates publish
+1.1: USER selects INSTANCES
+1.2: USER runs SYSTEM
+1.3: USER initiates publish
 1.4: SYSTEM performs validation
 1.5: Validation passes
 1.6: SYSTEM performs export
@@ -28,10 +28,10 @@ A use case is a list of steps defining interactions between an ACTOR and a SYSTE
 # An artist publishes an animation. In this scenario,
 # the artist has already performed work; an existing
 # version of the instance has already been published.
-2.1: ACTOR selects INSTANCES
-2.2: ACTOR configure INSTANCES
-2.3: ACTOR runs SYSTEM
-2.4: ACTOR initiates publish
+2.1: USER selects INSTANCES
+2.2: USER configure INSTANCES
+2.3: USER runs SYSTEM
+2.4: USER initiates publish
 2.5: SYSTEM performs validation
 2.6: Validation passes
 2.7: SYSTEM performs export
@@ -44,14 +44,14 @@ A use case is a list of steps defining interactions between an ACTOR and a SYSTE
 
 ```bash
 # Validation fails
-3.1: ACTOR selects INSTANCES
-3.2: ACTOR runs SYSTEM
-3.3: ACTOR initiates publish
+3.1: USER selects INSTANCES
+3.2: USER runs SYSTEM
+3.3: USER initiates publish
 3.4: SYSTEM performs validation
 3.5: Validation fails
 3.6: SYSTEM reports failure
 3.7: SYSTEM offers to solve issues
-3.8: ACTOR accepts
+3.8: USER accepts
 3.9: SYSTEM solves issues
 3.10: SYSTEM performs validation
 3.11: SYSTEM performs export
