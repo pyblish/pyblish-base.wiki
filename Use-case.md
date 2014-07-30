@@ -11,17 +11,15 @@ A use case is a list of steps defining interactions between an ACTOR and a SYSTE
 
 ```bash
 # Publishing onto a publicly visible location.
-1.1: ACTOR runs HOST
-1.2: ACTOR creates instances
-1.3: ACTOR selects instances
-1.4: ACTOR runs SYSTEM
-1.5: ACTOR initiates publish
-1.6: SYSTEM performs validation
-1.7: Validation passes
-1.8: SYSTEM performs export
-1.9: SYSTEM looks for previous versions
-1.10: No previous version found
-1.11: SYSTEM creates first version
+1.1: ACTOR selects instances
+1.2: ACTOR runs SYSTEM
+1.3: ACTOR initiates publish
+1.4: SYSTEM performs validation
+1.5: Validation passes
+1.6: SYSTEM performs export
+1.7: SYSTEM looks for previous versions
+1.8: No previous version found
+1.9: SYSTEM creates first version
 ```
 
 **Use-case 2 - Animation**
