@@ -17,7 +17,7 @@ Configuration is stored per instance within the HOST. For example, a character w
 Peter
 ```
 
-`Peter` then contains Maya attributes, specifying its details in the scene; such as who the author is, when it was first created and last updated. This information is then exported along with the physical resource itself - be it exported as an asset, animation or cache.
+`Peter` then contains Maya attributes, specifying its details in the scene; such as its type, when it was first created and last updated. This information is then exported along with the physical resource itself - be it exported as an asset, animation or cache.
 
 ```bash
 # Vertical bar (|) denotes metadata <resource>|<metadata>
@@ -47,5 +47,21 @@ ____ Solid lines represents user actions.
 ```
 
 ![](https://dl.dropbox.com/s/1497vfctdjm31xc/uml_process_messages.png)
+
+### Metadata
+
+The end result of a published INSTANCE is a complete recording of the current environment in which the INSTANCE was originally created along with a hint (link) towards its history.
+
+Some metadata is present in each INSTANCE, some in the APP and some in the environment which the INSTANCE is currently in; such as the currently logged on user.
+
+| Source    | Key            | Value
+|-----------|----------------|-------
+| INSTANCE  | type           | model, animation, pointcache
+| INSTANCE  | modifiedDate   | yy-mm-dd-h-m-s
+| INSTANCE  | loadedDate     | yy-mm-dd-h-m-s
+| OS        | user           | mottosso, liju
+| OS        | time
+| HOST      | tempDest       | where to store temporary files
+| TOOL      | dest           | where to copy published INSTANCES
 
 #### [Next: Process >>](process)
