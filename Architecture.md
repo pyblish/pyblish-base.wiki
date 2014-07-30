@@ -21,11 +21,11 @@ Configuration is stored per instance within the HOST. For example, a character w
 
 ```bash
 # Vertical bar (|) denotes metadata <resource>|<metadata>
-/characters/Peter|loaded_date
-/characters/Peter|updated_date
-/characters/Peter|author
-/characters/Peter|source
-/characters/Peter|protocol
+Peter|loaded_date
+Peter|updated_date
+Peter|author
+Peter|source
+Peter|protocol
 ```
 
 The same applies to publishing time-dependent resources; such as animation (curves) or deformation (pointcache).
