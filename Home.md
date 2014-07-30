@@ -18,13 +18,11 @@ An experiment in feature film-strength publishing; built for platform, software 
 #   MAY:       denotes an optional action or implementation
 ```
 
-Look to the table of contents to your right for more information.
-
-**Contact**
+**Contact information**
 
 marcus@abstractfactory.io
 
-### Current developments
+### Currently
 
 | Phase                     | Description
 | --------------------------|------------
