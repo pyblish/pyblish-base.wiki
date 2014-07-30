@@ -37,3 +37,5 @@ Where the responsibilities of Publish begins and ends.
 The idea of publishing is typically deeply nested in surrounding production concerns. The idea with Publish is to try and isolate a very specific requirement that a can co-exist with external elements - Quality Assurance.
 
 Starting from where a USER initiates a publish and ending where Publish stores the resulting information in a temporary location on the local file-system. At that point, an epidermic layer of the production process MAY kick in to organise the data.
+
+#### [Next: Requirements >>](requirements)
