@@ -1,4 +1,4 @@
-Where the responsibilities of Publish begins and ends.
+Publish only deals with outgoing data. It doesn't bother with what happens afterwards, although you would typically position the data on a file-server and possibly trigger any events within your organisation.
 
 ```bash
  ________
