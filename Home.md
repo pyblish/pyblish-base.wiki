@@ -30,7 +30,7 @@ marcus@abstractfactory.io
 | --------------------------|------------
 | ~~1. Seed~~               | ~~The idea is born~~
 | 2. Requirements gathering | Find stakeholders and gather requirements.
-| 3. Hack-and-slash         | Get a rough version out quickly, and start to iterate
+| 3. Hack-and-slash         | Get a rough version out quickly, and start to iterate (see [Phase 1](https://github.com/abstractfactory/publish/issues/7))
 | 4. Features               | Cover the basics, like configuration and formats
 | 5. Agnosticism            | It's meant to run on more then Maya, isolate dependencies
 | 6. Polish                 | Make pretty
