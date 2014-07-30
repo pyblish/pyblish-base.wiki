@@ -36,7 +36,7 @@ Peter|endFrame
 Peter|handles
 ```
 
-### Messaging
+### Sequence
 
 Publish is run as an external process and communicates with the HOST via inter-process communication.
 
