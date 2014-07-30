@@ -26,6 +26,12 @@ See also [ZeroMQ](http://zeromq.org)
 # USER: You
 ```
 
+### `REQ01`
+
+**Validation**
+
+INSTANCES MUST pass through validations, prior to being extracted and conformed. A validation may be as simple as double-checking naming convention or ensuring normals point in the right direction.
+
 ### `REQ02`
 
 **Positioning**
