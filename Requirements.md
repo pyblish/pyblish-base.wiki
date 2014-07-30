@@ -13,10 +13,14 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ07` APP MUST run under Python 2.7
 - `REQ08` APP MUST run under PyQt5.x
 - `REQ09` APP MAY communicate with HOST via interprocess communication
+- `REQ10` [SELECTION](selection) MUST facilitate arbitrary predicates
 
 ```bash
-# MAY means optional
-# MUST means mandatory
+# REQ: Requirement
+# MAY: means optional
+# MUST: means mandatory
+# APP: Publish, the application
+# SELECTION: Part of publishing process
 ```
 
 #### [Next: Architecture >>](architecture)
