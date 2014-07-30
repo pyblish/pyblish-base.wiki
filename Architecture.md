@@ -14,7 +14,7 @@
 Configuration is stored per instance within the HOST. For example, a character within Maya is located under the node:
 
 ```
-/characters/Peter
+Peter
 ```
 
 `Peter` then contains Maya attributes, specifying its details in the scene; such as who the author is, when it was first created and last updated. This information is then exported along with the physical resource itself - be it exported as an asset, animation or cache.
@@ -31,9 +31,9 @@ Peter|protocol
 The same applies to publishing time-dependent resources; such as animation (curves) or deformation (pointcache).
 
 ```
-/characters/Peter|startFrame
-/characters/Peter|endFrame
-/characters/Peter|handles
+Peter|startFrame
+Peter|endFrame
+Peter|handles
 ```
 
 ### Messaging
