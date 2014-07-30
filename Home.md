@@ -20,6 +20,10 @@ An experiment in feature film-strength publishing; built for platform, software 
 
 Look to the table of contents to your right for more information.
 
+**Contact**
+
+marcus@abstractfactory.io
+
 ### Current developments
 
 | Phase                     | Description
