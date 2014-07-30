@@ -52,7 +52,9 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 3.6: SYSTEM reports failure
 3.7: SYSTEM offers to solve issues
 3.8: USER accepts
-3.9: SYSTEM solves issues
-3.10: SYSTEM performs validation
-3.11: SYSTEM performs export
+3.9: SYSTEM attempts to solve issues
+3.10: SYSTEM solves issues
+3.11: SYSTEM performs validation
+3.12: Validation passes
+3.13: SYSTEM performs export
 ```
