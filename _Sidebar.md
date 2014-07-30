@@ -10,7 +10,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
  - [Validation](validation)
  - [Extraction](extraction)
  - [Conform](conform)
-- [Scenarios](Scenarios)
+- [Use-case](use-case)
 - [Classes](classes)
 - [Contributing](contributing) 
 
