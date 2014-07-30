@@ -11,7 +11,7 @@ A use case is a list of steps defining interactions between an ACTOR and a SYSTE
 
 ```bash
 # Publishing onto a publicly visible location.
-1.1: ACTOR selects instances
+1.1: ACTOR selects INSTANCES
 1.2: ACTOR runs SYSTEM
 1.3: ACTOR initiates publish
 1.4: SYSTEM performs validation
