@@ -66,4 +66,14 @@ Once extracted, the data needs to conform to the overall persistence of assets t
             ...
 ```
 
+### UML
+
+The process may look something like this.
+
+![](https://dl.dropbox.com/s/t5fxeqwaz7afxcr/uml_process.png)
+
+Whereas the majority of the process is dependent on each individual HOST.
+
+![](https://dl.dropbox.com/s/f2jze1xna0rva3a/uml_separation.png)
+
 #### [Next: Contributing >>](contributing)
