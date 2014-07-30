@@ -3,13 +3,14 @@ A language, software and platform agnostic, feature film-strength publishing uti
 **Table of contents**
 
 - [What is publishing?](what-is-publishing)
-- [Requirements](requirements)
+- [Requirements](Requirements)
 - [Architecture](architecture)
 - [Process](process)
  - [Selection](selection)
  - [Validation](validation)
  - [Extraction](extraction)
  - [Conform](conform)
+- [Scenarios](Scenarios)
 - [Classes](classes)
 - [Contributing](contributing) 
 
