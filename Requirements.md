@@ -5,7 +5,7 @@ The overarching goal of Publish is for it to be agnostic to any particular host.
 See also [ZeroMQ](http://zeromq.org)
 
 - `REQ01` RESOURCE MAY be validated
-- `REQ02` RESOURCE MUST be positioned according to pre-defined criteria
+- `REQ02` POSITIONING MUST be configurable
 - `REQ03` RESOURCE MAY be selectively validated
 - `REQ04` RESOURCE MAY be configured prior to being published
 - `REQ05` RESOURCE MAY be conformed to pre-defined criteria
@@ -17,10 +17,24 @@ See also [ZeroMQ](http://zeromq.org)
 
 ```bash
 # REQ: Requirement
-# MAY: means optional
-# MUST: means mandatory
+# MAY: Means optional
+# MUST: Means mandatory
 # APP: Publish, the application
 # SELECTION: Part of publishing process
+# POSITIONING: Moving resources
+# USER: You
 ```
+
+### `REQ02` Positioning
+
+Positioning means to move files from one location to another. Typically this means from the local file-system onto a shared resource. Positioning MUST be configurable in that it may facilitate multiple end-points; e.g. arbitrary absolute paths.
+
+```bash
+/home/user/.workspace/tmp_publish_maya_fd35fs31.ma -> /server/published/Asset1.ma
+```
+
+### `REQ03` Selective validation
+
+USER may choose to validate individual instances on-demand. A typical use-case may be to validate only certain INSTANCES prior to being ready to publish a larger set of INSTANCES, so as to divide-and-conquer the number of steps needed to fix an entire scene.
 
 #### [Next: Architecture >>](architecture)
