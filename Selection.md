@@ -66,8 +66,6 @@ createNode polyCube -n "polyCube1";
 createNode objectSet -n "PublishSet";
 connectAttr "polyCube1.out" "pCubeShape1.i";
 connectAttr "pCube1.iog" "PublishSet.dsm" -na;
-connectAttr "pCubeShape1.iog" ":initialShadingGroup.dsm" -na;
-connectAttr "defaultRenderLayer.msg" ":defaultRenderingList1.r" -na;
 ```
 
 [objectSet]: http://download.autodesk.com/global/docs/maya2013/en_us/Nodes/index.html
