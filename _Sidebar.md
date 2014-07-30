@@ -5,6 +5,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
 - [What is publishing?](what-is-publishing)
 - [Boundaries](boundaries)
 - [Requirements](Requirements)
+- [Definition](definition)
 - [Architecture](architecture)
 - [Process](process)
  - [Selection](selection)
