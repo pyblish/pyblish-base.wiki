@@ -1,4 +1,4 @@
-A use case is a list of steps, typically defining interactions between an ACTOR and a SYSTEM, to achieve a goal.
+A use case is a list of steps defining interactions between an ACTOR and a SYSTEM to achieve a goal.
 
 ```bash
 # Legend
