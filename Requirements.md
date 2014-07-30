@@ -1,4 +1,4 @@
-![](https://dl.dropbox.com/s/2ndjlylzl4nvwze/requirements.png)
+![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/requirements.png)
 
 The overarching goal of Publish is for it to be agnostic to any particular host. It'll be run as a separate process and communicated to/from via inter-process communication using the ZeroMQ library.
 
