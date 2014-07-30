@@ -3,6 +3,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
 **Table of contents**
 
 - [What is publishing?](what-is-publishing)
+- [Boundaries](boundaries)
 - [Requirements](Requirements)
 - [Architecture](architecture)
 - [Process](process)
