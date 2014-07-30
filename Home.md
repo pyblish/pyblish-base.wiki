@@ -18,10 +18,6 @@ An experiment in feature film-strength publishing; built for platform, software 
 #   MAY:       denotes an optional action or implementation
 ```
 
-**Contact information**
-
-marcus@abstractfactory.io
-
 ### Currently
 
 | Phase                     | Description
@@ -32,3 +28,7 @@ marcus@abstractfactory.io
 | 4. Features               | Cover the basics, like configuration and formats
 | 5. Agnosticism            | It's meant to run on more then Maya, isolate dependencies
 | 6. Polish                 | Make pretty
+
+**Get in contact**
+
+marcus@abstractfactory.io
