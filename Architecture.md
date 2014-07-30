@@ -36,4 +36,10 @@ The same applies to publishing time-dependent resources; such as animation (curv
 /characters/Peter|handles
 ```
 
+### Messaging
+
+Publish is run as an external process and communicates with the HOST via inter-process communication.
+
+![](https://dl.dropbox.com/s/1497vfctdjm31xc/uml_process_messages.png)
+
 #### [Next: Process >>](process)
