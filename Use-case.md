@@ -10,8 +10,7 @@ A use case is a list of steps defining interactions between an ACTOR and a SYSTE
 **Use-case 1 - Typical use**
 
 ```bash
-# Typical use, an artist performs work and
-# publishes onto a publicly visible location.
+# Publishing onto a publicly visible location.
 1.1: ACTOR runs HOST
 1.2: ACTOR creates instances
 1.3: ACTOR selects instances
