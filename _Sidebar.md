@@ -7,6 +7,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
 - [Requirements](Requirements)
 - [Definition](definition)
 - [Architecture](architecture)
+ - [Validation](architecture,-validation)
 - [Process](process)
  - [Selection](selection)
  - [Validation](validation)
