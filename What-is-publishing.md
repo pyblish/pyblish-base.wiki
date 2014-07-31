@@ -8,6 +8,16 @@ Publishing, in visual effects, is a combination of four or more processes; selec
 
 Publishing is used as a means of standardising output from many individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
 
+### Scenario
+
+The intended scenario for Publish looks something like this:
+
+1. Artist works on content
+2. Artist publishes content
+3. Another artist picks up published content
+
+Step 2 essentially acting as a "funnel" through which all content is passed; this is where things such as quality assurance (QA) takes place, so as to ensure that common data conforms to a common set of standards, as defined by your organisation, typically per project. For example, all models may require a UV-set, or the normals of a model must face in the convex direction, or a certain frame-range of an animation must match a range as registered in a shot-database and so forth.
+
 #### References
 
 - [Quality GuAard](http://www.martintomoya.com/tools_info.html)
