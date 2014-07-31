@@ -56,4 +56,4 @@ USER may choose to validate individual instances on-demand. A typical use-case m
 
 Conform includes POSITIONING and TRANSFORMATION. Allow USER to configure where RESOURCES end up along with how to transform it.
 
-#### [Next: Architecture >>](architecture)
+#### [Next: Definition >>](definition)
