@@ -1,4 +1,0 @@
-- [mottosso](https://github.com/mottosso)
-- [ljkart](https://github.com/ljkart)
-- [byron](https://github.com/Byron)
-- [madoodia](https://github.com/madoodia)
