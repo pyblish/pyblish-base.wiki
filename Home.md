@@ -2,7 +2,7 @@
 
 ### Publish
 
-A feature film-strength publishing tool; built for platform, software and language agnosticism.
+Feature film-strength quality assurance for content; built for platform, software and language agnosticism.
 
 - [Current Development Stage](development-stage)
 - [Developers](developers)
