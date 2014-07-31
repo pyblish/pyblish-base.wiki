@@ -1,4 +1,4 @@
-![](http://insideintercom.io/wp-content/uploads/2012/03/GlassFunnel.png)
+![](https://github.com/abstractfactory/publish/blob/master/images/validation.jpg)
 
 Validation is the act of ensuring a common set of standards upon common sets of data.
 
