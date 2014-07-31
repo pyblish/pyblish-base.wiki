@@ -1,6 +1,6 @@
 Validation takes the form of Python modules, each with a common interface.
 
-![](http://www.marketing-for-business.com/wp-content/uploads/2014/06/square-peg-round-hole.jpg)
+![](https://github.com/abstractfactory/publish/blob/master/images/validation.jpg)
 
 **example_validator.py**
 
