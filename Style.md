@@ -4,8 +4,7 @@ Publish facilitates a few contrasting methods of working in production.
 
 ```bash
 # Legend
-#  WORKSPACE:    Current working directory; in the case of
-#                Maya, this is the equivalent to a "project"
+#  WORKSPACE:    Current working directory
 #  INTERSECTION: The point at which two branches merge
 ```
 
