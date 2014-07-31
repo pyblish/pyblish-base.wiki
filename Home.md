@@ -29,12 +29,12 @@ An experiment in feature film-strength publishing; built for platform, software 
 | 5. Agnosticism            | It's meant to run on more then Maya, isolate dependencies
 | 6. Polish                 | Make pretty
 
-#### Related
+##### Related
 
 - [Open Metadata](https://github.com/abstractfactory/openmetadata)
 - [cQuery](https://github.com/abstractfactory/cquery)
 - [ZeroMQ](http://zeromq.org)
 
-**Get in contact**
+##### Get in contact
 
 marcus@abstractfactory.io
