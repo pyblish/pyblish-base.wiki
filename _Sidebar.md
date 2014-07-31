@@ -1,4 +1,4 @@
-A language, software and platform agnostic, feature film-strength publishing utility.
+Language, software and platform agnostic, feature film-strength quality assurance for content.
 
 **Table of contents**
 
