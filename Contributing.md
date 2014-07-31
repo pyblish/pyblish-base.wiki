@@ -11,7 +11,7 @@ Contributions are submitted by cloning the repository and submitting a pull-requ
 
 ### How can I get involved?
 
-I'm glad you asked! First thing to do would be to have a look at what we've been working on in this Wiki and to try and get an understanding of things. If the project or end-results should interest you, we invite you to get in contact with us.
+I'm glad you asked! First thing to do would be to have a look at what we've been working on in this Wiki and to try and get an understanding of things. If the project or end-result should interest you, we invite you to get in contact with us.
 
 You can reach me, the main developer, here: marcus@abstractfactory. Otherwise, you are welcome to submit issues or pull-requests with your contributions. Make sure to read the below first, and we look forward to hearing from you soon!
 
