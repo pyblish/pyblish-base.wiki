@@ -6,7 +6,7 @@
 Publishing = quality assurance for content.
 ```
 
-An experiment in feature film-strength publishing; built for platform, software and language agnosticism but initially targeting the Autodesk Maya platform.
+A feature film-strength publishing tool; built for platform, software and language agnosticism.
 
 ```bash
 # Legend
