@@ -19,21 +19,24 @@ Peter
 
 `Peter` then contains Maya attributes, specifying its details in the scene; such as its type, when it was first created and last updated. This information is then exported along with the physical resource itself - be it exported as an asset, animation or cache.
 
-```bash
-# Vertical bar (|) denotes metadata <resource>|<metadata>
-Peter|loaded_date
-Peter|updated_date
-Peter|author
-Peter|source
-Peter|protocol
+```json
+{
+  "loadedDate": "2014-07-30, 08:59:01:121",
+  "updatedDate": "2014-07-02, 11:51:1:67", 
+  "author": "mottosso",
+  "source": "/root/project/asset/file.ma",
+  "protocol": "studiox"
+}
 ```
 
 The same applies to publishing time-dependent resources; such as animation (curves) or deformation (pointcache).
 
-```
-Peter|startFrame
-Peter|endFrame
-Peter|handles
+```json
+{
+  "startFrame": 1001,
+  "endFrame": 1078,
+  "handles": 10
+}
 ```
 
 ### Sequence
