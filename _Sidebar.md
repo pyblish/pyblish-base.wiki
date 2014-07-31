@@ -10,6 +10,7 @@ A language, software and platform agnostic, feature film-strength publishing uti
  - [Selection](architecture,-selection)
  - [Validation](architecture,-validation)
  - [Extraction](architecture,-extraction)
+- [Styles](styles)
 - [Process](process)
  - [Selection](selection)
  - [Validation](validation)
