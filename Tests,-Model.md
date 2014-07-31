@@ -11,6 +11,9 @@
 Publishing of a model from Maya.
 
 - Resources are available [here][maya-resources]
+- Root of project is `tests\Peter\model\maya`
+- Working files are at `tests\Peter\model\maya\scenes`
+- Published resources are at `tests\Peter\model\maya\published`
 
 #### Validations
 
@@ -45,8 +48,7 @@ maya.cmds.ls('*.publishable', objectsOnly=True)
 
 #### Execute
 
-Finally, Publish is run. It reads from publishable objectSets, performs tests as per `class` and stores the resulting resources within the current Maya project.
-
+Finally, Publish is run. It reads from `publishable` objectSets, performs tests as per `class` and stores the resulting resources within the current Maya project: `tests\Peter\model\maya\published`
 
 
 [maya-resources]: https://github.com/abstractfactory/publish/tree/master/resources/tests/Peter/model
