@@ -20,7 +20,7 @@ An experiment in feature film-strength publishing; built for platform, software 
 
 ##### Developers
 
-- [mottosso](https://github.com/mottosso) (marcus@abstractfactory.io)
+- [mottosso](https://github.com/mottosso)
 - [ljkart](https://github.com/ljkart)
 - [byron](https://github.com/Byron)
 
