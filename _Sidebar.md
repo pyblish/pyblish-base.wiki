@@ -17,6 +17,8 @@ A language, software and platform agnostic, feature film-strength publishing uti
  - [Conform](conform)
 - [Use-case](use-case)
 - [Classes](classes)
+- [Tests](tests)
+ - [Model](tests,-model)
 - [Contributing](contributing) 
 
 **References**
