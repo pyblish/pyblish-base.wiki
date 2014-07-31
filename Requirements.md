@@ -32,7 +32,7 @@ See also [ZeroMQ](http://zeromq.org)
 
 **Validation**
 
-INSTANCES MUST pass through validations, prior to being extracted and conformed. A validation may be as simple as double-checking naming convention or ensuring normals point in the right direction.
+INSTANCES MAY pass through validations, prior to being extracted and conformed. A validation may be as simple as double-checking naming convention or ensuring normals point in the right direction. This is optional, but there MAY be an option to make it mandatory.
 
 ### `REQ02`
 
@@ -50,10 +50,30 @@ Positioning means to move files from one location to another. Typically this mea
 
 USER may choose to validate individual instances on-demand. A typical use-case may be to validate only certain INSTANCES prior to being ready to publish a larger set of INSTANCES, so as to divide-and-conquer the number of steps needed to fix an entire scene.
 
+### `REQ04`
+
+**Instance configuration**
+
+What and how to publish is determined prior to launching Publish. This is so that settings remain persistent across sessions and persist on a per-instance basis. The alternative to this approach is for the tool to remember settings.
+
 ### `REQ05`
 
 **Conform**
 
 Conform includes POSITIONING and TRANSFORMATION. Allow USER to configure where RESOURCES end up along with how to transform it.
+
+### `REQ06`
+
+**Inter-process communication**
+
+One of the goals of Publish is to facilitate its use in a multitude of software, with as little customisation made per host as possible. That is why it will run in a separate process, communicating with hosts over TCP/IP using the ZeroMQ library.
+
+See also [ZeroMQ](http://zeromq.org)
+
+### `REQ07`
+
+**Python 2.7**
+
+Other versions may be supported as well, but this remains the only requirement as most, if not all, hosts ship with this version or one compatible with it.
 
 #### [Next: Definition >>](definition)
