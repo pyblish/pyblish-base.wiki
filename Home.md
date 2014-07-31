@@ -2,6 +2,10 @@
 
 ### Publish
 
+```
+Publishing = quality assurance for content.
+```
+
 An experiment in feature film-strength publishing; built for platform, software and language agnosticism but initially targeting the Autodesk Maya platform.
 
 ```bash
