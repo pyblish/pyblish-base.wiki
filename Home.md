@@ -3,7 +3,7 @@
 ### Publish
 
 ```
-Publishing = quality assurance for content.
+Publishing = quality assurance for content
 ```
 
 A feature film-strength publishing tool; built for platform, software and language agnosticism.
