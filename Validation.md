@@ -1,6 +1,6 @@
 ![](https://github.com/abstractfactory/publish/blob/master/images/validation.jpg)
 
-Validation is the act of ensuring a common set of standards upon common sets of data.
+Validation is the main ingredient of publishing and represents the act of ensuring a common set of standards upon common sets of data.
 
 The intended scenario for [Publish][publish] looks something like this:
 
