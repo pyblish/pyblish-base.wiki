@@ -2,37 +2,16 @@
 
 ### Publish
 
-```
-Publishing = quality assurance for content
-```
-
 A feature film-strength publishing tool; built for platform, software and language agnosticism.
 
 ```bash
-# Legend
-#   RESOURCE:  any file or folder representing content
-#   INSTANCE:  imported resource
-#   ASSET:     specialisation of resource, e.g. character, vehicle, rig
-#   PHASE:     development stage
-#   HOST:      source application; e.g. Maya, Houdini
-#   APP:       the Publish tool/software/application
-
-# Language
-#   MUST:      denotes a mandatory action or implementation
-#   MAY:       denotes an optional action or implementation
+# Publishing = quality assurance for content
 ```
 
-##### Developers
-
-- [mottosso](https://github.com/mottosso)
-- [ljkart](https://github.com/ljkart)
-- [byron](https://github.com/Byron)
-
-##### Related
-
-- [Open Metadata](https://github.com/abstractfactory/openmetadata)
-- [cQuery](https://github.com/abstractfactory/cquery)
-- [ZeroMQ](http://zeromq.org)
+- [Developers](developers)
+- [Technology](technology)
+- [Get involved](contributing#how-can-i-get-involved)
+- [Legend](legend)
 
 #### Currently
 
