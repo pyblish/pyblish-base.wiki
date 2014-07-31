@@ -20,6 +20,8 @@ Published directory: Centrally accessible location in which
 
 #### Supported software
 
+These are some of the target hosts for Publish.
+
 - Autodesk Maya
 - Autodesk Softimage
 - Sidefx Houdini
