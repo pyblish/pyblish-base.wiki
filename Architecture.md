@@ -1,15 +1,16 @@
 ![](http://i2.wp.com/listverse.com/wp-content/uploads/2012/11/1000%2520Zaha%2520Nuragic%2520water%2520level%2520view.jpeg)
 
 ```bash
- __________            ____________
-|          |          |            |
-|   HOST   | -------> | Filesystem |
-|__________|          |____________|
+# Maya is used here as an example, but the concepts should also apply to other DCCs
 ```
 
 ```bash
-# Maya is used here as an example, but the concepts should also apply to other DCCs
+ __________            _____________
+|          |          |             |
+|   HOST   | -------> | File-system |
+|__________|          |_____________|
 ```
+
 
 Configuration is stored per instance within the HOST. For example, a character within Maya is located under the node:
 
