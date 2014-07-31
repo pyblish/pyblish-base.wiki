@@ -18,11 +18,17 @@ An experiment in feature film-strength publishing; built for platform, software 
 #   MAY:       denotes an optional action or implementation
 ```
 
-#### Developers
+##### Developers
 
 - [mottosso](https://github.com/mottosso) (marcus@abstractfactory.io)
 - [ljkart](https://github.com/ljkart)
 - [byron](https://github.com/Byron)
+
+##### Related
+
+- [Open Metadata](https://github.com/abstractfactory/openmetadata)
+- [cQuery](https://github.com/abstractfactory/cquery)
+- [ZeroMQ](http://zeromq.org)
 
 #### Currently
 
@@ -34,9 +40,3 @@ An experiment in feature film-strength publishing; built for platform, software 
 | 4. Features               | Cover the basics, like configuration and formats
 | 5. Agnosticism            | It's meant to run on more then Maya, isolate dependencies
 | 6. Polish                 | Make pretty
-
-##### Related
-
-- [Open Metadata](https://github.com/abstractfactory/openmetadata)
-- [cQuery](https://github.com/abstractfactory/cquery)
-- [ZeroMQ](http://zeromq.org)
