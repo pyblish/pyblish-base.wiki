@@ -1,0 +1,3 @@
+- [Open Metadata](https://github.com/abstractfactory/openmetadata)
+- [cQuery](https://github.com/abstractfactory/cquery)
+- [ZeroMQ](http://zeromq.org)
