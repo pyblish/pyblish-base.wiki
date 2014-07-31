@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/selection.png)
 
-Determining what to publish.
+Determining what and how to publish.
 
 - [Types of selection](#types-of-selection)
  - [Pre-emptive selection](#pre-emptive-selection)
