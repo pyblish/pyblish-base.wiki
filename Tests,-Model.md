@@ -16,9 +16,9 @@ Publishing of a model from Maya.
 
 The following validations are run on this model.
 
-- empty_meshes.py
-- mesh_history.py
-- unconnected_intermediate_object.py
+- Ensure there are no empty meshes
+- Ensure history is clean
+- Look for unconnected intermediate objects
 
 Reference: http://www.martintomoya.com/tools_info.html
 
