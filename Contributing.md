@@ -1,4 +1,4 @@
-The project is written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
+The project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
 
 - See also [Anaconda](https://github.com/DamnWidget/anaconda)
 - See also [pyflakes](https://pypi.python.org/pypi/pyflakes)
