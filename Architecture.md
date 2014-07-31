@@ -41,7 +41,14 @@ The same applies to publishing time-dependent resources; such as animation (curv
 
 ### Sequence
 
-Publish is run as an external process and communicates with the HOST via inter-process communication.
+Publish is run as an external process and communicates with the HOST via inter-process communication. Upon launch from within a HOST, endpoint information is passed to Publish; i.e. a port number.
+
+```bash
+# Endpoint
+127.0.0.1:12345
+```
+
+The endpoint represents where HOST is currently listening for messages. Once a connection has been established, USER may instruct HOST to perform a publication of instances.
 
 ```bash
 # Legend
