@@ -68,7 +68,7 @@ The [minimal](#minimal) style corresponds to the one used in [epic](#epic) but f
                     v001/
 ```
 
-In [all-in-one](#all-in-one), data is restricted to the confines of a single WORKSPACE and assets are separated conceptually, but not physically as opposed to [epic](#epic).
+In [all-in-one](#all-in-one), data is restricted to the confines of a single WORKSPACE and assets are separated conceptually, but not physically as opposed to [epic](#epic) and [branched](#branched).
 
 #### Branched
 
