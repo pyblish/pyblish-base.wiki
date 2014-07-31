@@ -43,4 +43,10 @@ maya.cmds.ls('*.publishable', objectsOnly=True)
 
 `class` denotes the type of validations that will be executed. In this case, the value is `model` which will limit the number of tests to those relevant to models.
 
+#### Execute
+
+Finally, Publish is run. It reads from publishable objectSets, performs tests as per `class` and stores the resulting resources within the current Maya project.
+
+
+
 [maya-resources]: https://github.com/abstractfactory/publish/tree/master/resources/tests/Peter/model
