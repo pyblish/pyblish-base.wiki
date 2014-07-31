@@ -55,6 +55,8 @@ For reference, here are the following supported styles of working; minimal, all-
 
 The [minimal](#minimal) style corresponds to the one used in [epic](#epic) but for the entirety of a project. Where [epic](#epic) produces a [minimal](#minimal) workspace per resource, this style produces one encompassing workspace.
 
+This style is suited for when a project consists of a single asset or an equally small task. It doesn't take into account multiple assets, shots or users.
+
 #### All-in-one
 
 ```bash
