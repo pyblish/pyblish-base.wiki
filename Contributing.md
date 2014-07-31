@@ -24,3 +24,11 @@ Development practices include Test-Driven Development and Domain-Driven Design.
 - See also [TDD]()
 - See also [DDD]()
 - See also [Agile Development]()
+
+### Contributors
+
+- [mottosso](https://github.com/mottosso)
+- [ljkart](https://github.com/ljkart)
+- [byron](https://github.com/Byron)
+- [madoodia](https://github.com/madoodia)
+- [danielo](danielottosson2@gmail.com) - Infographics
