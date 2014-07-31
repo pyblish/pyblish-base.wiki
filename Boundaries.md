@@ -38,7 +38,7 @@ Publish only deals with outgoing data. It doesn't bother with what happens after
 
 #### Quality Assurance
 
-The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; Quality assurance.
+The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
 Starting from where the user initiates a publish and ending where Publish stores the resulting information in a temporary location on the local file-system. At that point, an epidermic layer of the production process may kick in to organise that information, however that is outside the scope of Publish.
 
