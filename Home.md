@@ -18,6 +18,12 @@ An experiment in feature film-strength publishing; built for platform, software 
 #   MAY:       denotes an optional action or implementation
 ```
 
+#### Developers
+
+- [mottosso](https://github.com/mottosso) (marcus@abstractfactory.io)
+- [ljkart](https://github.com/ljkart)
+- [byron](https://github.com/Byron)
+
 #### Currently
 
 | Phase                     | Description
@@ -34,7 +40,3 @@ An experiment in feature film-strength publishing; built for platform, software 
 - [Open Metadata](https://github.com/abstractfactory/openmetadata)
 - [cQuery](https://github.com/abstractfactory/cquery)
 - [ZeroMQ](http://zeromq.org)
-
-##### Get in contact
-
-marcus@abstractfactory.io
