@@ -1,13 +1,13 @@
 Publish only deals with outgoing data. It doesn't bother with what happens afterwards, although you would typically position the data on a file-server and possibly trigger any events within your organisation.
 
 ```bash
- ________
-|        |
-|  HOST  |
-|________|
+ __________________
+|                  |
+|  Create content  |
+|__________________|
      |
-     | Information about instances
-     | in the scene to be visualised.
+     | # Content is created within a DCC application
+     | # such as Autodesk Maya and ready for publication.
      |
 ---- | ------------------------------------ Boundary start
  ____v____
@@ -15,9 +15,10 @@ Publish only deals with outgoing data. It doesn't bother with what happens after
 | Publish |
 |_________|
      |
-     | Validated resources are extracted
-     | and temporarily stored on the local
-     | file-system.
+     | # Validated resources are extracted
+     | # and temporarily stored locally;
+     | # typically within bounds of the
+     | # current working file.
      |
 ---- | ------------------------------------ Boundary end
  ____v______________
@@ -25,8 +26,11 @@ Publish only deals with outgoing data. It doesn't bother with what happens after
 | External pipeline |
 |___________________|
      |
-     | Positions, notifies subscribers
-     | along with other pipeline processes.
+     | # The resulting path is passed on for
+     | # external pipeline processes to pick
+     | # up and continue the processing,
+     | # typically registering the event and
+     | # notifying subscribers.
      |
      v
 
