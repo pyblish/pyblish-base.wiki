@@ -5,7 +5,7 @@
 Feature film-strength quality assurance for content; built for platform, software and language agnosticism.
 
 - [Current Development Stage](development-stage)
-- [Developers](developers)
+- [Contributors](contributing#contributors)
 - [Technology](technology)
 - [Get involved](contributing#how-can-i-get-involved)
 - [Legend](legend)
