@@ -10,7 +10,7 @@ Feature film-strength quality assurance for content; built for platform, softwar
 - [Get involved](contributing#how-can-i-get-involved)
 - [Legend](legend)
 
-#### Contributors
+##### Contributors
 
 - [mottosso](https://github.com/mottosso)
 - [ljkart](https://github.com/ljkart)
