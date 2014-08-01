@@ -1,0 +1,21 @@
+![](http://trojan-killer.net/wp-content/uploads/You-shall-not-pass.jpg)
+
+Publish is developed in a [test-driven development][tdd] style. As such, for each major aspect of Publish, one or more tests are constructed prior to starting any development. When development finishes, tests are expected to run.
+
+### What is a test?
+
+A test is meant to be a plausible scenario, captured in the form of a working scene. The idea is for Publish to be successfully run within any test. Tests are expected to highlight expected behaviour much faster than an implementation.
+
+### Writing tests
+
+Like in TDD using Python, tests should typically conform to a standard so that others can provide tests for suggested features or changes in a manner that can be properly discussed and examined as a community.
+
+#### Be concise
+
+Try and keep tests focused and to the point and try not to mix multiple concerns within a single tests. For example, if your test is focused on selecting instances within a scene, try and limit the contents of your test as such. This isn't always feasible of course, sometimes it is necessary to select before you can validate, but if validation is the topic of a test, try to keep selection as straightforward as you can.
+
+#### Examples
+
+See the [tests](https://github.com/abstractfactory/publish/tree/master/resources/tests) directory for examples on how tests look and for guidance on how to write your own tests.
+
+[tdd]: http://en.wikipedia.org/wiki/Test-driven_development
