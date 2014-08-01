@@ -22,7 +22,7 @@ You can reach the project lead here: marcus@abstractfactory. Otherwise, you are 
 This is bound to flex as code starts coming in, but the proposed contribution workflow is as follows:
 
 1. Get to know us and the project, that's where this Wiki comes in
-1. Join the project, by emailing the project lead
+1. Join the project, by emailing the [project lead](marcus@abstractfactory)
 1. Fork the project, this assumes you have a GitHub account
 1. Make proposals in the form of issues or pull-requests
 1. Upon each pull-request, we review the code together
