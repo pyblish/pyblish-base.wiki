@@ -19,7 +19,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Use-case](use-case)
 - [Classes](classes)
 - [Tests](tests)
- - [Model](tests,-model)
 - [Examples](examples)
  - [Custom, in-host validator](custom-in-host-validator)
  - [Making Selections in Maya](Making-Selections-in-Maya)
