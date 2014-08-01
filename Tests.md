@@ -2,7 +2,7 @@
 
 Publish is developed in a [test-driven development][tdd] style. As such, for each major aspect of Publish, one or more tests are constructed prior to starting any development. When development finishes, tests are expected to run.
 
-- Tests
+- Current tests
  - [Publishing a model](https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_assets/Peter/model)
  - [Publishing a rig](https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_assets/Peter/animRig)
  - [Publishing shots](https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_shots)
