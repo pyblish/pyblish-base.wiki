@@ -1,9 +1,9 @@
 A use case is a list of steps defining interactions between an USER and a SYSTEM to achieve a goal.
 
 ```bash
-#  USER: You
+#  USER:   You
 #  SYSTEM: Publish, the application
-#  HOST: Content creation application; e.g. Maya
+#  HOST:   Content creation application; e.g. Maya
 ```
 
 **Use-case 1 - Typical use**
