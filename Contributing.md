@@ -15,6 +15,8 @@ I'm glad you asked! First thing to do would be to have a look at what we've been
 
 You can reach me, the main developer, here: marcus@abstractfactory. Otherwise, you are welcome to submit issues or pull-requests with your contributions. Make sure to read the below first, and we look forward to hearing from you soon!
 
+- See also [Producing OSS](http://producingoss.com/)
+
 ### Tutorial
 
 This is bound to flex as code starts coming in, but the proposed contribution workflow is as follows:
