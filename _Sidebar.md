@@ -23,6 +23,10 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Examples](examples)
  - [Custom, in-host validator](custom-in-host-validator)
  - [Making Selections in Maya](Making-Selections-in-Maya)
+- [Integrations](integrations)
+ - [Autodesk Maya](maya)
+ - [Autodesk Softimage](softimage)
+ - [The Foundry Nuke](nuke)
 - [Contributing](contributing)
 - [FAQ](faq)
 
