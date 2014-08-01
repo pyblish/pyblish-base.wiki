@@ -18,6 +18,6 @@ Feature film-strength quality assurance for content; built for platform, softwar
 - [madoodia](https://github.com/madoodia)
 - [fredrikaverpil](https://github.com/fredrikaverpil)
 - [danielo](danielottosson2@gmail.com)
-- [dmartinez](david.martinez.anim@gmail.com)
+- [dmartinez](https://github.com/davidmartinezanim)
 
 #### [Next: What is publishing? >>](what-is-publishing)
