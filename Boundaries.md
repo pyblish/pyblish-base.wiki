@@ -40,25 +40,48 @@ Seen from a different perspective, it may look something like this:
 
 
 ```bash
-# This may be one way of looking at things.
 
-   1.create content     2.save files     3.validate content     4.organise files
-|------------------->|--------------->|---------------------->|------------------>|
+   1.create content     2.validate content     3.save files     4.organise files
+|------------------->|--------------------->|---------------->|------------------>|
                      |__________________________________________|
                                        Publish
 
-# 1. Publish isn't involved in creating content, but rather starts at the
-#    point at which data is about to hit the file-system.
-#
-# 2. Publish completely replaces saving of publishable material
-#
-# 3. It includes validations; i.e. quality assurange.
-#
-# 4. And finally, it gently overlaps into organising files as it does
-#    involve physically writing files to disk. However, there is no versioning
-#    or other higher-level business logic applied such as events or registrations
-#    with databases. Instead, an event/callback is triggered at which point
-#    you are expected to copy/move the files according to your needs.
+# Description
+
+1. Publish isn't involved in creating content, but rather starts at the
+   point at which data is about to hit the file-system.
+2. It includes validations; i.e. quality assurance.
+3. Publish completely replaces saving of publishable material
+4. And finally, it gently overlaps into organising files as it does
+   involve physically writing files to disk. However, there is no versioning
+   or other higher-level business logic applied such as events or registrations
+   with databases. Instead, an event/callback is triggered at which point
+   you are expected to copy/move the files according to your needs.
+
+# Example
+            _
+            |
+            | Create content
+            v
+         __ # ---------------------------------------------
+        |   |
+        |   | Validate
+        |   | # E.g. contains correct sets
+        |   v
+Publish |   # ---------------------------------------------
+        |   |
+        |   | Save files
+        |   | # E.g. /workspace/published/140801_1458_1312
+        |   |
+        |   v
+        |   # ---------------------------------------------
+        |__ |
+            |
+            | Organise files
+            | # E.g. /project/spiderman/assets/Peter/published/v001
+            |
+            v
+            _
 ```
 
 #### [Next: Requirements >>](requirements)
