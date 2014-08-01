@@ -14,12 +14,6 @@ Publish facilitates a few contrasting methods of working in production.
  - [Visualisation](#visualisation)
  - [Games](#games)
  - [Personal project](#personal-project)
-- [Development Styles](#development-styles)
- - [Minimal](#minimal)
- - [All-in-one](#all-in-one)
- - [Epic](#epic)
- - [Branched](#branched)
-
 
 ### Overview
 
@@ -39,9 +33,14 @@ Assuming for a second that all visualisations are about producing a single image
 
 ### Styles
 
-For reference, here are the following supported styles of working; minimal, all-in-one, epic and branched. Styles are not necessarily mutually exclusive and may be combined within a single production.
+For reference, here are the following supported styles of working. Styles are not necessarily mutually exclusive and may be combined within a single production.
 
-#### Minimal
+- [Minimal](#minimal)
+- [Monolithic](#monolithic)
+- [Epic](#epic)
+- [Branched](#branched)
+
+##### Minimal
 
 ```bash
 # No separation between artists, assets or software
@@ -57,7 +56,7 @@ The [minimal](#minimal) style corresponds to the one used in [epic](#epic) but f
 
 This style is suited for when a project consists of a single asset or an equally small task. It doesn't take into account multiple assets, shots or users.
 
-#### All-in-one
+##### Monolithic
 
 ```bash
 # No separation between artists or assets
@@ -71,9 +70,9 @@ This style is suited for when a project consists of a single asset or an equally
                     v001/
 ```
 
-In [all-in-one](#all-in-one), data is restricted to the confines of a single WORKSPACE and assets are separated conceptually, but not physically as opposed to [epic](#epic) and [branched](#branched).
+In [monolithic](#monolithic), data is restricted to the confines of a single WORKSPACE and assets are separated conceptually, but not physically as opposed to [epic](#epic) and [branched](#branched).
 
-#### Branched
+##### Branched
 
 ```bash
 # Resources are branched and reach beyond their working directories.
