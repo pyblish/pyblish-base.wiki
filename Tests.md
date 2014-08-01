@@ -15,9 +15,21 @@ A test is meant to be a plausible scenario, captured in the form of a WORKSPACE.
 
 Like in TDD using Python, tests should typically conform to a standard so that others can provide tests for suggested features or changes in a manner that can be properly discussed and examined as a community.
 
+- [Be concise(#be-concise)
+- [Self-contained(#self-contained)
+- [Use fixtures](#use-fixtures)
+
 #### Be concise
 
 Try and keep tests focused and to the point and try not to mix multiple concerns within a single tests. For example, if your test is focused on selecting instances within a scene, try and limit the contents of your test as such. This isn't always feasible of course, sometimes it is necessary to select before you can validate, but if validation is the topic of a test, try to keep selection as straightforward as you can.
+
+#### Self-contained
+
+Keep tests self-contained. When referencing other resources, use relative paths, as opposed to absolute, so that others can run your tests.
+
+#### _test
+
+Ensure that each test ends with "_test" so that we can automate the process of running tests.
 
 #### Use fixtures
 
