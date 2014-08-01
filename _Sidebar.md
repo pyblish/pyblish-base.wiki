@@ -20,7 +20,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Classes](classes)
 - [Tests](tests)
  - [Model](tests,-model)
-- [Contributing](contributing) 
+- [Contributing](contributing)
+- [FAQ](faq)
 
 **Community**
 
