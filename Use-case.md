@@ -17,9 +17,7 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 1.4: SYSTEM performs validation
 1.5: Validation passes
 1.6: SYSTEM performs export
-1.7: SYSTEM looks for previous versions
-1.8: No previous version found
-1.9: SYSTEM creates first version
+1.7: SYSTEM emits event/triggers callback
 ```
 
 **Use-case 2 - Animation**
@@ -35,9 +33,7 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 2.5: SYSTEM performs validation
 2.6: Validation passes
 2.7: SYSTEM performs export
-2.8: SYSTEM looks for previous versions
-2.9: Previous version found
-2.10: SYSTEM increments previous version
+2.8: SYSTEM emits event/triggers callback
 ```
 
 **Use-case 3 - Failure**
@@ -57,4 +53,5 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 3.11: SYSTEM performs validation
 3.12: Validation passes
 3.13: SYSTEM performs export
+3.14: SYSTEM emits event/triggers callback
 ```
