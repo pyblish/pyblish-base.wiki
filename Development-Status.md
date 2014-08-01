@@ -1,8 +1,10 @@
+This project got started on the 29 July, 2014 and is currently going through a requirements gathering phase.
+
 | Phase                     | Description
 | --------------------------|------------
-| ~~1. Seed~~               | ~~The idea is born~~
-| 2. Requirements gathering | Find stakeholders and gather requirements.
-| 3. Hack-and-slash         | Get a rough version out quickly, and start to iterate
-| 4. Features               | Cover the basics, like configuration and formats
-| 5. Agnosticism            | It's meant to run on more then Maya, isolate dependencies
-| 6. Polish                 | Make pretty
+| ~~0. Seed~~               | ~~The idea is born~~
+| 1. Requirements gathering | Find stakeholders and gather requirements.
+| 2. Hack-and-slash         | Get a rough version out quickly, and start to iterate
+| 3. Features               | Cover the basics, like configuration and formats
+| 4. Agnosticism            | It's meant to run on more then Maya, isolate dependencies
+| 5. Polish                 | Make pretty
