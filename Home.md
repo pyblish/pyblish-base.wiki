@@ -10,4 +10,13 @@ Feature film-strength quality assurance for content; built for platform, softwar
 - [Get involved](contributing#how-can-i-get-involved)
 - [Legend](legend)
 
+#### Contributors
+
+- [mottosso](https://github.com/mottosso)
+- [ljkart](https://github.com/ljkart)
+- [byron](https://github.com/Byron)
+- [madoodia](https://github.com/madoodia)
+- [fredrikaverpil](https://github.com/fredrikaverpil)
+- [danielo](danielottosson2@gmail.com) (infographics)
+
 #### [Next: What is publishing? >>](what-is-publishing)
