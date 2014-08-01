@@ -1,4 +1,4 @@
-A use case is a list of steps defining interactions between an USER and a SYSTEM to achieve a goal.
+A use case is a list of steps defining interactions between an USER and a SYSTEM to achieve a goal. Publish is developed to match these use-cases.
 
 ```bash
 #  USER:   You
