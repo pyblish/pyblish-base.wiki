@@ -63,20 +63,19 @@ Seen from a different perspective, it may look something like this:
             |
             | Create content
             v
-         __ # ---------------------------------------------
+         __ # -----------------------------------------------------------
         |   |
         |   | Validate
         |   | # E.g. contains correct sets
         |   v
-Publish |   # ---------------------------------------------
+Publish |   # -----------------------------------------------------------
         |   |
         |   | Save files
         |   | # E.g. /workspace/published/140801_1458_1312
         |   |
         |   v
-        |   # ---------------------------------------------
+        |   # -----------------------------------------------------------
         |__ |
-            |
             | Organise files
             | # E.g. /project/spiderman/assets/Peter/published/v001
             |
