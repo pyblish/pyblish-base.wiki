@@ -1,4 +1,4 @@
-![](https://dl.dropbox.com/s/anlrbpcd8569ud5/what-is-publishing2.png)
+![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/home.jpg)
 
 Publishing, in visual effects, is a combination of four or more processes; selection, validation, extraction and conform.
 
