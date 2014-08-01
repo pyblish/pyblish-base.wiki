@@ -1,6 +1,6 @@
 ![](https://dl.dropbox.com/s/724z7ef1s5h3t6h/conform.png)
 
-The act of standardising output.
+The act of organising output, once having left host application.
 
 - [Identifying destination](#identifying-the-destination)
 
