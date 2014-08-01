@@ -51,4 +51,4 @@ maya.cmds.ls('*.publishable', objectsOnly=True)
 Finally, Publish is run. It reads from `publishable` objectSets, performs tests as per `class` and stores the resulting resources within the current Maya project: `tests\Peter\model\maya\published`
 
 
-[maya-resources]: https://github.com/abstractfactory/publish/tree/master/resources/tests/Peter/model
+[maya-resources]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_assets/Peter/model
