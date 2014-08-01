@@ -1,4 +1,4 @@
-Publish only deals with outgoing data. It doesn't bother with what happens afterwards, although you would typically position the data on a file-server and possibly trigger any events within your organisation.
+The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
 ```bash
  __________________
@@ -36,10 +36,29 @@ Publish only deals with outgoing data. It doesn't bother with what happens after
 
 ```
 
-#### Quality Assurance
+Seen from a different perspective, it may look something like this:
 
-The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
-Starting from where the user initiates a publish and ending where Publish stores the resulting information in a temporary location on the local file-system. At that point, an epidermic layer of the production process may kick in to organise that information, however that is outside the scope of Publish.
+```bash
+# This may be one way of looking at things.
+
+   1.create content     2.save files     3.validate content     4.organise files
+|------------------->|--------------->|---------------------->|------------------>|
+                     |__________________________________________|
+                                       Publish
+
+# 1. Publish isn't involved in creating content, but rather starts at the
+#    point at which data is about to hit the file-system.
+#
+# 2. Publish completely replaces saving of publishable material
+#
+# 3. It includes validations; i.e. quality assurange.
+#
+# 4. And finally, it gently overlaps into organising files as it does
+#    involve physically writing files to disk. However, there is no versioning
+#    or other higher-level business logic applied such as events or registrations
+#    with databases. Instead, an event/callback is triggered at which point
+#    you are expected to copy/move the files according to your needs.
+```
 
 #### [Next: Requirements >>](requirements)
