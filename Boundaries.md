@@ -16,9 +16,9 @@ The idea of *publishing* is typically deeply nested in surrounding production co
 |_________|
      |
      | # Validated resources are extracted
-     | # and temporarily stored locally;
-     | # typically within bounds of the
-     | # current working file.
+     | # and temporarily stored in a publicly;
+     | # accessible location; typically within
+     | # bounds of the current working file.
      |
 ---- | ------------------------------------ Boundary end
  ____v______________
