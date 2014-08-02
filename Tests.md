@@ -15,8 +15,8 @@ A test is meant to be a plausible scenario, captured in the form of a WORKSPACE.
 
 Like in TDD using Python, tests should typically conform to a standard so that others can provide tests for suggested features or changes in a manner that can be properly discussed and examined as a community.
 
-- [Be concise(#be-concise)
-- [Self-contained(#self-contained)
+- [Be concise](#be-concise)
+- [Self-contained](#self-contained)
 - [Use fixtures](#use-fixtures)
 
 #### Be concise
