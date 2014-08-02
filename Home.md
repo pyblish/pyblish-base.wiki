@@ -8,7 +8,7 @@ Feature film-strength quality assurance for content; built for platform, softwar
 - [Development Boundaries](boundaries)
 - [Use-case](use-case)
 - [Technology](technology)
-- [Get involved](contributing#how-can-i-get-involved)
+- [Get involved](contributing)
 
 ##### Contributors
 
