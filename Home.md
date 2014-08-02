@@ -19,5 +19,6 @@ Feature film-strength quality assurance for content; built for platform, softwar
 - [fredrikaverpil](https://github.com/fredrikaverpil)
 - [danielo](danielottosson2@gmail.com)
 - [dmartinez](https://github.com/davidmartinezanim)
+- [tokejepsen](https://github.com/tokejepsen)
 
 #### [Next: What is publishing? >>](what-is-publishing)
