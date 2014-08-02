@@ -23,6 +23,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Examples](examples)
 - [Integrations](integrations)
 - [FAQ](faq)
+- [Contributing](contributing)
 
 **Community**
 
