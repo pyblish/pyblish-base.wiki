@@ -5,11 +5,11 @@ Publish is developed in a [test-driven development][tdd] style. As such, for eac
 - Current tests
  - [Publishing a model][model]
  - [Publishing a rig][rig]
- - [Publishing shots][shots]
+ - [Publishing a shot][shot]
 
 [model]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_asset_test
 [rig]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/associated_assets_test
-[shots]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_shot_test
+[shot]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_shot_test
 
 ### What is a test?
 
