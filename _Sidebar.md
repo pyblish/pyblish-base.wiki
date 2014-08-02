@@ -10,6 +10,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Selection](architecture,-selection)
  - [Validation](architecture,-validation)
  - [Extraction](architecture,-extraction)
+- [UI/UX](ui-ux)
 - [Style](style)
 - [Process](process)
  - [Selection](selection)
