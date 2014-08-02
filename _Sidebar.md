@@ -21,10 +21,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Tests](tests)
 - [Examples](examples)
 - [Integrations](integrations)
- - [Autodesk Maya](maya)
- - [Autodesk Softimage](softimage)
- - [The Foundry Nuke](nuke)
-- [Contributing](contributing)
 - [FAQ](faq)
 
 **Community**
