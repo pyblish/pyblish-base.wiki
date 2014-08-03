@@ -1,5 +1,11 @@
 ![](https://dl.dropbox.com/s/2w80xigjkn0twqk/what-is-publishing3.png)
 
+### Why Publishing?
+
+Publishing is used as a means of standardising output from many individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
+
+### History
+
 Publishing in content creation is the equivalent of testing in software development; primarily black-box testing.
 
 - See also [Types of testing](http://www.softwaretestinghelp.com/types-of-software-testing/)
@@ -9,7 +15,7 @@ I'll try and draw some lines between traditional software testing and testing in
 
 > The term `producer` is used to refer to both artists and technical directors.
 
-### Black box testing
+#### Black box testing
 
 In software development, black box testing is:
 
@@ -19,7 +25,7 @@ To us, this means tests constructed outside of the domain of each producer; such
 
 These are the most common form of testing done in content creation and corresponds to the [validators](validation) of Publish.
 
-### Unit-testing
+#### Unit-testing
 
 Unit-testing in software development is:
 
@@ -27,7 +33,7 @@ Unit-testing in software development is:
 
 To us, this means tests produced by the producer. These may very well be the most typical tests produced in software development but are very rare in content creation as it would typically involve some form of programming.
 
-### Regression testing
+#### Regression testing
 
 In software development, regression testing is:
 
@@ -35,7 +41,7 @@ In software development, regression testing is:
 
 To us, this may involve ensuring that an update to a character rig works with animation produced by a prior version. Or that no seams are visible when a given texture is being applied to a geometric model.
 
-### Integration testing
+#### Integration testing
 
 > Testing of integrated modules to verify combined functionality after integration. Modules are typically code modules, individual applications, client and server applications on a network, etc. This type of testing is especially relevant to client/server and distributed systems.
 
