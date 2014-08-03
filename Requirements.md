@@ -2,6 +2,17 @@
 
 High-level design requirements of Publish.
 
+```bash
+# REQ: Requirement
+# MAY: Means optional
+# MUST: Means mandatory
+# APP: Publish, the application
+# SELECTION: Part of publishing process
+# CONFORM: Part of publishing process
+# POSITIONING: Moving/organising resources
+# USER: You
+```
+
 - [`REQ01`][] RESOURCE MAY be validated
 - [`REQ02`][] POSITIONING MUST be configurable
 - [`REQ03`][] RESOURCE MAY be validated individually
@@ -29,17 +40,6 @@ High-level design requirements of Publish.
 [`REQ11`]: #req11
 [`REQ12`]: #req12
 [`REQ13`]: #req13
-
-```bash
-# REQ: Requirement
-# MAY: Means optional
-# MUST: Means mandatory
-# APP: Publish, the application
-# SELECTION: Part of publishing process
-# CONFORM: Part of publishing process
-# POSITIONING: Moving/organising resources
-# USER: You
-```
 
 ### `REQ01`
 
