@@ -18,8 +18,8 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ12` APP MAY be used as a Python library
 - `REQ13` Working file MAY be partially published.
 
-[`REQ01`]: #REQ01
-[`REQ02`]: #REQ02
+[`REQ01`]: #req01
+[`REQ02`]: #req02
 
 ```bash
 # REQ: Requirement
