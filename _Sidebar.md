@@ -24,6 +24,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Integrations](integrations)
 - [Contributing](contributing)
 - [FAQ](faq)
+- [Glossary](glossary)
 
 **Community**
 
