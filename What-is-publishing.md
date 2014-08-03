@@ -4,9 +4,17 @@
 
 Publishing is used as a means of quality assuring output from many individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
 
-In the "before" slice of the illustration above, data is produced by artists and technical directors and then organised into files and folders for shared access. Invalid data is passed through from time to time and the recipient is typically the one to discover that. A process otherwise known as "passing shit downstream".
-
-When introducing publishing, this can be avoided and an organisation can ensure that all data available to others are up to par with what is to be expected. This is illustrated in the "after" slice of the illustration.
+```bash
+# From the illustration
+1. data is produced by artists and technical directors
+2. and then organised into files and folders for shared access.
+3. Invalid data is passed through from time to time and the recipient
+   is typically the one to discover that. A process otherwise known
+   as "passing shit downstream".
+4. When introducing publishing, this can be avoided
+5. and an organisation can ensure that all data available to others
+6. are up to par with what is to be expected.
+```
 
 ### History
 
