@@ -1,0 +1,8 @@
+- REQ = Requirement
+- MAY = Means optional
+- MUST = Means mandatory
+- APP = Publish, the application
+- SELECTION = Part of publishing process
+- CONFORM = Part of publishing process
+- POSITIONING = Moving/organising resources
+- USER = You
