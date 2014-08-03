@@ -1,14 +1,20 @@
 ![](https://dl.dropbox.com/s/2w80xigjkn0twqk/what-is-publishing3.png)
 
 ```bash
-1. data is produced by artists and technical directors
-2. and then organised into files and folders for shared access.
+1. Data is produced by artists and technical directors.
+
+2. Data is organised into files and folders for shared access.
+
 3. Invalid data is passed through from time to time and the recipient
    is typically the one to discover that. A process otherwise known
    as "passing shit downstream".
-4. When introducing publishing, this can be avoided
-5. and an organisation can ensure that all data available to others
-6. are up to par with what is to be expected.
+
+4. Data is validated before reaching your asset management system.
+
+5. There are quite a few less variables to keep track of, now that
+   data is consistent.
+
+6. No invalid data exists, promise!
 ```
 
 ### Why Publishing?
