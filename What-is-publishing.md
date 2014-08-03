@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/home.jpg)
+![](https://dl.dropbox.com/s/2w80xigjkn0twqk/what-is-publishing3.png)
 
 Publishing in content creation is the equivalent of testing in software development; primarily black-box testing.
 
