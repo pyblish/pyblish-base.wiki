@@ -1,3 +1,5 @@
+![](http://img4.wikia.nocookie.net/__cb20130708103721/callofduty/images/thumb/f/f2/Sniper_scope_multiplayer_overlay_WaW.png/600px-Sniper_scope_multiplayer_overlay_WaW.png)
+
 The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
 ```bash
