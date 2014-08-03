@@ -1,8 +1,6 @@
 ![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/requirements.png)
 
-The overarching goal of Publish is for it to be agnostic to any particular host. It'll be run as a separate process and communicated to/from via inter-process communication using the ZeroMQ library.
-
-See also [ZeroMQ](http://zeromq.org)
+High-level design requirements of Publish.
 
 - [`REQ01`][] RESOURCE MAY be validated
 - [`REQ02`][] POSITIONING MUST be configurable
