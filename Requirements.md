@@ -4,8 +4,8 @@ The overarching goal of Publish is for it to be agnostic to any particular host.
 
 See also [ZeroMQ](http://zeromq.org)
 
-- `[REQ01][]` RESOURCE MAY be validated
-- `[REQ02][]` POSITIONING MUST be configurable
+- [`REQ01`][] RESOURCE MAY be validated
+- [`REQ02`][] POSITIONING MUST be configurable
 - `REQ03` RESOURCE MAY be validated individually
 - `REQ04` RESOURCE MAY be configured prior to being published
 - `REQ05` CONFORM MUST be configurable
@@ -18,8 +18,8 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ12` APP MAY be used as a Python library
 - `REQ13` Working file MAY be partially published.
 
-[REQ01]: #REQ01
-[REQ02]: #REQ02
+[`REQ01`]: #REQ01
+[`REQ02`]: #REQ02
 
 ```bash
 # REQ: Requirement
