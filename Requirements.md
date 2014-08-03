@@ -144,8 +144,9 @@ Result /publishes/140802_1134_4265
 # Example
 >>> selection = publish.parse_selection()
 >>> valid = publish.validate(selection)
->>> extracted = publish.extract(selection) if valid else None
->>> publish.conform(extracted)
+>>> if valid:
+...     extracted = publish.extract(selection)
+...     publish.conform(extracted)
 
 # Convenience
 >>> publish.publish()
