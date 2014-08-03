@@ -1,4 +1,4 @@
-![](http://img4.wikia.nocookie.net/__cb20130708103721/callofduty/images/thumb/f/f2/Sniper_scope_multiplayer_overlay_WaW.png/600px-Sniper_scope_multiplayer_overlay_WaW.png)
+![](http://stitchedupderbystickers.com/wp-content/uploads/2012/10/scope.view.jpg)
 
 The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
