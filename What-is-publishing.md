@@ -7,7 +7,7 @@ Publishing in content creation is the equivalent of testing in software developm
 
 I'll try and draw some lines between traditional software testing and testing in content creation.
 
-> Note: The term `producer` is used to refer to both artists and technical directors.
+> The term `producer` is used to refer to both artists and technical directors.
 
 ### Black box testing
 
