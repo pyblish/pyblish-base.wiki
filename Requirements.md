@@ -26,6 +26,7 @@ High-level design requirements of Publish.
 - [`REQ11`][] APP MAY be used as a command-line interface
 - [`REQ12`][] APP MAY be used as a Python library
 - [`REQ13`][] Working file MAY be partially published.
+- [`REQ14`][] APP MUST be installable via pip
 
 [`REQ01`]: #req01
 [`REQ02`]: #req02
@@ -160,4 +161,14 @@ Result /publishes/140802_1134_4265
 **Partial publish**
 
 In cases where a resource is ready for use but not complete, some contents of a working file may not yet be ready for public exposure but make sense to persist in a working file during development. The idea is to allow there to be a mess, at the Artists/TDs discretion, as long as the output is clean. The alternative is to enforce that a working file is clean prior to publishing, which may cause temporary files to be written out in the process as a means of keeping work-in-progress content in his scene.
+
+### `REQ14`
+
+**Pip**
+
+```bash
+# Example
+$ pip install publish
+```
+
 #### [Next: Definition >>](definition)
