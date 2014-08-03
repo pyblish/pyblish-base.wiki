@@ -1,11 +1,6 @@
 ![](https://dl.dropbox.com/s/2w80xigjkn0twqk/what-is-publishing3.png)
 
-### Why Publishing?
-
-Publishing is used as a means of quality assuring output from many individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
-
 ```bash
-# From the illustration
 1. data is produced by artists and technical directors
 2. and then organised into files and folders for shared access.
 3. Invalid data is passed through from time to time and the recipient
@@ -15,6 +10,10 @@ Publishing is used as a means of quality assuring output from many individual ar
 5. and an organisation can ensure that all data available to others
 6. are up to par with what is to be expected.
 ```
+
+### Why Publishing?
+
+Publishing is used as a means of quality assuring output from many individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
 
 ### History
 
