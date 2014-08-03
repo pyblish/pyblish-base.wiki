@@ -5,7 +5,7 @@
 Feature film-strength quality assurance for content; built for platform, software and language agnosticism. Free, community-driven and licensed under LGPLv3.
 
 - [Development Status](development-status)
-- [Development Boundaries](boundaries)
+- [Development Scope](scope)
 - [Use-case](use-case)
 - [Technology](technology)
 - [Get involved](contributing)
