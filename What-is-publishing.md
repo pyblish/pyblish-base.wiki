@@ -1,6 +1,6 @@
 ![](https://dl.dropbox.com/s/2w80xigjkn0twqk/what-is-publishing3.png)
 
-```bash
+```
 1. Data is produced by artists and technical directors.
 
 2. Data is organised into files and folders for shared access.
