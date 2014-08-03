@@ -14,4 +14,4 @@ Publishing is used as a means of standardising output from many individual artis
 
 - [Quality GuAard](http://www.martintomoya.com/tools_info.html)
 
-#### [Next: Boundaries >>](boundaries)
+#### [Next: Scope >>](scope)
