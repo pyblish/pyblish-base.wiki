@@ -4,7 +4,7 @@ The overarching goal of Publish is for it to be agnostic to any particular host.
 
 See also [ZeroMQ](http://zeromq.org)
 
-- `REQ01` RESOURCE MAY be validated
+- [`REQ01`][] RESOURCE MAY be validated
 - `REQ02` POSITIONING MUST be configurable
 - `REQ03` RESOURCE MAY be validated individually
 - `REQ04` RESOURCE MAY be configured prior to being published
@@ -16,6 +16,9 @@ See also [ZeroMQ](http://zeromq.org)
 - `REQ10` [SELECTION](selection) MUST facilitate arbitrary predicates
 - `REQ11` APP MAY be used as a command-line interface
 - `REQ12` APP MAY be used as a Python library
+- `REQ13` Working file MAY be partially published.
+
+[`REQ01`]: #REQ01
 
 ```bash
 # REQ: Requirement
@@ -24,7 +27,7 @@ See also [ZeroMQ](http://zeromq.org)
 # APP: Publish, the application
 # SELECTION: Part of publishing process
 # CONFORM: Part of publishing process
-# POSITIONING: Moving resources
+# POSITIONING: Moving/organising resources
 # USER: You
 ```
 
@@ -76,4 +79,28 @@ See also [ZeroMQ](http://zeromq.org)
 
 Other versions may be supported as well, but this remains the only requirement as most, if not all, hosts ship with this version or one compatible with it.
 
+### `REQ12`
+
+**Command-line interface**
+
+For batch, distribution or testing.
+
+```bash
+# Batch
+$ publish my_working_file.ma
+$ publish my_other_working_file.ma
+
+# Distribution
+$ send {'command': 'publish', 'path': '/path/to/my_working_file.ma'}
+
+# Testing
+$ publish my_working_file.ma --test
+Result /publishes/140802_1134_4265
+```
+
+### `REQ13`
+
+**Partial publish**
+
+In cases where a resource is ready for use but not complete, some contents of a working file may not yet be ready for public exposure but make sense to persist in a working file during development. The idea is to allow there to be a mess, at the Artists/TDs discretion, as long as the output is clean. The alternative is to enforce that a working file is clean prior to publishing, which may cause temporary files to be written out in the process as a means of keeping work-in-progress content in his scene.
 #### [Next: Definition >>](definition)
