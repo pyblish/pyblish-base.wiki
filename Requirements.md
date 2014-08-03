@@ -13,7 +13,7 @@ See also [ZeroMQ](http://zeromq.org)
 - [`REQ07`][] APP MUST run under Python 2.7
 - [`REQ08`][] APP MUST run under PyQt5.x
 - [`REQ09`][] APP MAY communicate with HOST via interprocess communication
-- [`REQ10`][] [SELECTION](selection) MUST facilitate arbitrary predicates
+- [`REQ10`][] APP MUST support arbitrary sources of selection
 - [`REQ11`][] APP MAY be used as a command-line interface
 - [`REQ12`][] APP MAY be used as a Python library
 - [`REQ13`][] Working file MAY be partially published.
@@ -91,7 +91,39 @@ See also [ZeroMQ](http://zeromq.org)
 
 Other versions may be supported as well, but this remains the only requirement as most, if not all, hosts ship with this version or one compatible with it.
 
-### `REQ12`
+### `REQ10`
+
+**Sources of selection**
+
+[Selection](selection) involved determining what to publish but also how to publish it. In the case of Autodesk Maya, selection may take the form of selection sets and attached attributes for identification of instances and configuration respectively. However the exact method of selecting and configuring instances MUST remain configurable.
+
+```python
+# Example
+def select_via_sets():
+    """Gather instances and configuration as:
+    {
+      'instance_name': {
+          'attribute': 'value
+      }
+    }
+
+    """
+    
+    from maya import cmds
+    sets = cmds.ls('*.publishable', objectsOnly=True, type='objectSet')
+
+    selection = dict()
+    for set in sets:
+        for instance in cmds.sets(set, q=True):
+            if not instance in instances:
+                selection[instance] = {}
+            for attr in cmds.listAttr(instance, userDefined=True):
+                selection[instance][attr] = cmds.getAttr(instance + "." + attr)
+
+    return selection
+```
+
+### `REQ11`
 
 **Command-line interface**
 
@@ -108,6 +140,21 @@ $ send {'command': 'publish', 'path': '/path/to/my_working_file.ma'}
 # Testing
 $ publish my_working_file.ma --test
 Result /publishes/140802_1134_4265
+```
+
+### `REQ12`
+
+**Python Module**
+
+```python
+# Example
+>>> selection = publish.parse_selection()
+>>> valid = publish.validate(selection)
+>>> extracted = publish.extract(selection) if valid else None
+>>> publish.conform(extracted)
+
+# Convenience
+>>> publish.publish()
 ```
 
 ### `REQ13`
