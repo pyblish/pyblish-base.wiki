@@ -5,7 +5,7 @@ Publishing in content creation is the equivalent of testing in software developm
 - See also [Types of testing](http://www.softwaretestinghelp.com/types-of-software-testing/)
 - See also [Process](process)
 
-I'll try and draw some lines between traditional software testing and testing in content creation
+I'll try and draw some lines between traditional software testing and testing in content creation.
 
 > Note: The term `producer` is used to refer to both artists and technical directors.
 
