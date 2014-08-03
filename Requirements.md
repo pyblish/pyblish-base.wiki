@@ -41,6 +41,10 @@ High-level design requirements of Publish.
 [`REQ11`]: #req11
 [`REQ12`]: #req12
 [`REQ13`]: #req13
+[`REQ14`]: #req14
+[`REQ15`]: #req15
+[`REQ16`]: #req16
+[`REQ17`]: #req17
 
 ### `REQ01`
 
