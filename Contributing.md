@@ -7,7 +7,7 @@ This project is being written in Python and as such follows the PEP08 and Google
 - See also [PEP08](http://legacy.python.org/dev/peps/pep-0008/)
 - See also [Napoleon](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
 
-Contributions are submitted by cloning the repository and submitting a pull-request.
+Contributions are submitted by forking the repository and submitting a pull-request.
 
 - See also [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
 
