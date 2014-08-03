@@ -3,7 +3,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Table of contents**
 
 - [What is publishing?](what-is-publishing)
-- [Boundaries](boundaries)
+- [Scope](scope)
 - [Requirements](Requirements)
 - [Definition](definition)
 - [Architecture](architecture)
