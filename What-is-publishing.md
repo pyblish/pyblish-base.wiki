@@ -1,33 +1,43 @@
 ![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/home.jpg)
 
-Publishing in content creation is the equivalent of testing in software development.
+Publishing in content creation is the equivalent of testing in software development; primarily black-box testing.
 
 - See also [Types of testing](http://www.softwaretestinghelp.com/types-of-software-testing/)
 - See also [Process](process)
 
-### Why Publishing?
+I'll try and draw some lines between traditional software testing and testing in content creation; the term `producer` is used to refer to both artists and technical directors.
 
-Publishing exists due to the unpredictability of one, and inconsistency of many. What do I mean by that? Consider running a production in which multiple artists collaborate on a single asset. The asset consist of many sub-components; each of which are versioned independently. Once each component is complete, they will fit together to form a larger whole.
+### Black box testing
 
-There are two distinct processes here; one is the orchestration of multiple artists and the other is ensuring that versions aren't introducing backwards-incompatibility.
+In software development, black box testing is:
 
-#### Orchestration
+> Internal system design is not considered in this type of testing. Tests are based on requirements and functionality.
 
-Without publishing, orchestration is conventional; e.g. artists are taught that this is how things are done and that these rules are to be followed. This works fine up until a certain level of complexity of the conventions involved. Once complexity outweighs the capacity of how much information can trusted to each individual artist, quality suffers and previously functioning systems begin to break down.
+To us, this means tests constructed outside of the domain of each producer; such as ensuring that the scale of a geometric model falls within reasonable bounds of the given project, or that the range being published matches that of the range registered to a particular shot.
 
-```
-Orchestration escalates exponentially with the number of artists involved.
-```
+These are the most common form of testing done in content creation and corresponds to the [validators](validation) of Publish.
 
-With publishing, assets are validated before becoming integrated into the larger whole and as such can offer quality guarantees on the output of an infinite amount of artists, without the need for orchestration.
+### Unit-testing
 
-#### Backwards-incompatibility
+Unit-testing in software development is:
 
-Publishing is iterative and humans make mistakes. Once a first release hits the floor, there is bound to be many others and each to conform to a similar set of standards.
+> Testing of individual software components or modules. Typically done by the programmer and not by testers, as it requires detailed knowledge of the internal program design and code. may require developing test driver modules or test harnesses.
 
-Without publishing, backwards-compatibility is assured by each individual artists and his awareness of changes occurring in his work. In software development, tests aid developers in ensuring that a change doesn't have side-effects or otherwise change the behaviour on the rest of the system. Content creation software doesn't provide such mechanisms and thus changes often break previously working systems.
+To us, this means tests produced by the producer. These may very well be the most typical tests produced in software development but are very rare in content creation as it would typically involve some form of programming.
 
-With publishing, the definition and standardisation of output can be configured once and re-used across multiple outputs; thus ensuring that the next output aligns with the previous.
+### Regression testing
+
+In software development, regression testing is:
+
+> Testing the application as a whole for the modification in any module or functionality. Difficult to cover all the system in regression testing so typically automation tools are used for these testing types.
+
+To us, this may involve ensuring that an update to a character rig works with animation produced by a prior version. Or that no seams are visible when a given texture is being applied to a geometric model.
+
+### Integration testing
+
+> Testing of integrated modules to verify combined functionality after integration. Modules are typically code modules, individual applications, client and server applications on a network, etc. This type of testing is especially relevant to client/server and distributed systems.
+
+To us, this may involve ensuring that a displacement-map made in Pixologic Zbrush works together with a mesh created in Autodesk Maya.
 
 #### References
 
