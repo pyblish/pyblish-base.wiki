@@ -1,3 +1,7 @@
+```bash
+# This page isn't ready yet for the public eye. Help us improve upon it!
+```
+
 Language, software and platform agnostic, feature film-strength quality assurance for content.
 
 **Table of contents**
