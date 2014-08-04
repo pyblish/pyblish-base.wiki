@@ -17,14 +17,3 @@ User directory: Centrally accessible location only visible to a particular user
 Working directory: Centrally accessible location where working files are stored
 Published directory: Centrally accessible location in which
 ```
-
-#### Supported software
-
-These are some of the target hosts for Publish.
-
-- Autodesk Maya
-- Autodesk Softimage
-- Sidefx Houdini
-- The Foundry Nuke
-- The Foundry Mari
-- The Foundry Modo
