@@ -1,3 +1,7 @@
+```bash
+# This page isn't ready yet for the public eye. Help us improve upon it!
+```
+
 Separating between publishing assets and publishing shots.
 
 1. Find a better definition of the two; shots implies film making, some may be publishing games.
