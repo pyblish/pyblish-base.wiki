@@ -1,3 +1,4 @@
+- Partial publish
 - Nested validators
 
 ### Nested validators
