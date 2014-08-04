@@ -89,7 +89,7 @@ Other versions may be supported as well, but this remains the only requirement a
 
 **Sources of selection**
 
-[Selection](selection) involved determining what to publish but also how to publish it. In the case of Autodesk Maya, selection may take the form of selection sets and attached attributes for identification of instances and configuration respectively. However the exact method of selecting and configuring instances MUST remain configurable.
+[Selection](selection) = determining what to publish and how to publish it. In the case of Autodesk Maya, selection may take the form of selection sets and attached attributes for identification of instances and configuration respectively. However the exact method of selecting and configuring instances MUST remain configurable.
 
 ```python
 # Example
