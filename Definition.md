@@ -17,3 +17,9 @@ User directory: Centrally accessible location only visible to a particular user
 Working directory: Centrally accessible location where working files are stored
 Published directory: Centrally accessible location in which
 ```
+
+You:
+
+- are producing content
+- spend between 1 to 100 weeks on a single project.
+- consider versioning to be important
