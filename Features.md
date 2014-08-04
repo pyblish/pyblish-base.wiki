@@ -1,5 +1,6 @@
 - Partial publish
 - Nested validators
+- Project is pure-Python, but hosts may be of any language (due to ipc)
 
 ### Nested validators
 
