@@ -25,7 +25,7 @@ Publishing is used as a means of quality assuring output from many individual ar
 
 Publishing in content creation is the equivalent of testing in software development; primarily black-box testing.
 
-- See also [Types of testing](http://www.softwaretestinghelp.com/types-of-software-testing/)
+- See also [Types of testing](http://www.softwaretestinghelp.com/types-of-software-testing/) ![](http://www.bcbs.com/assets/images/external_link.gif)
 - See also [Process](process)
 
 I'll try and draw some lines between traditional software testing and testing in content creation.
