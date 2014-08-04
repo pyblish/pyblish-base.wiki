@@ -6,6 +6,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Scope](scope)
 - [Types](types)
 - [Requirements](Requirements)
+- [Features](features)
 - [Definition](definition)
 - [UI/UX](ui-ux)
 - [Style](style)
