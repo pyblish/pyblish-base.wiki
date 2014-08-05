@@ -33,7 +33,7 @@ But we can also extend some of its functionality. For example it's considered go
 
     class MayaSelection(Selection):
         def add(self, node):
-            longName = mc.ls(node, long=True)[0]
+            longName = maya.cmds.ls(node, long=True)[0]
             super(MayaSelection, self).add(longName)
 
 ## Selector
