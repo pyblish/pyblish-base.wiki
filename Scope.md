@@ -43,10 +43,10 @@ Seen from a different perspective, it may look something like this:
 
 ```bash
 
-   1.create content     2.validate     3.save files     4.organise files
-|------------------->|------------->|---------------->|------------------>|
-                     |__________________________________|
-                                   Publish
+   1.create     2.validate     3.save files     4.organise files
+|----------->|------------->|---------------->|------------------>|
+             |__________________________________|
+                          Publish
 
 # Description
 
