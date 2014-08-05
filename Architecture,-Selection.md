@@ -48,7 +48,7 @@ Creating your own custom Selector is a relatively easy task. All you need to do 
         __selection__ = MayaSelection # The related Selection type class
         
         def process(self, selection):
-            objectSets = mc.ls(type="objectSet", returnObjects=True)
+            objectSets = maya.cmds.ls(type="objectSet", returnObjects=True)
             nodes = objectsFromObjectSets(objectsSets) # pseudo-code
             selection.update(nodes) # Add the nodes to the selection
             return selection
