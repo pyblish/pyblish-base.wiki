@@ -2,6 +2,18 @@
 - Nested validators
 - Project is pure-Python, but hosts may be of any language (due to ipc)
 
-### Nested validators
+Output:
+
+- Geometry
+- Rig
+- Image sequence
+- Render scene
+- Shader
+
+##### Nested validators
 
 Discard children when parent fails; for example, if a model doesn't have a shader, it isn't necessary to check whether the shader is blue.
+
+##### Image sequences
+
+Support the notion of publishing image sequences for review. An image sequence selection may co-exist with other selections, such as rigs or models, to facilitate for turntables and feature-previews of published assets.
