@@ -21,4 +21,4 @@ The above exmaples would respectively be related to a *FileSelection* and a *May
 The user is free and encouraged to implement custom Selection types and Selectors when required (eg. to add support for another application).
 
 ### Selectors
-A Selector is a single component performing an alteration to the Selection, preferrably a small one so it fits nicely in a configurable queue of Selectors. With these small components an artist can drag 'n' drop specific automated selection behaviours that allow for very flexible configurations.
+A Selector is a single component performing an alteration to the Selection, preferrably a small one so it fits nicely in a configurable queue of Selectors. With these small components an artist can drag 'n' drop specific automated selection behaviours that allow for very flexible (possibly complex) configurations.
