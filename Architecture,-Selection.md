@@ -14,11 +14,27 @@ Or more related to a DCC (like Maya):
 2. **REMOVE**: Hidden nodes from current selection.
 3. **ADD**: All nodes with tagged as "force publish"
 
-### Type of Selection
+## Selection Type
 It's hard to define a single type of Selection that fits all publishing situations and especially hard (if not impossible) to support multiple applications. Therefore we introduce a **type** of selection to be configured combined with proprietary Selectors.
 
 The above exmaples would respectively be related to a *FileSelection* and a *MayaSelection*.
 The user is free and encouraged to implement custom Selection types and Selectors when required (eg. to add support for another application).
+
+### Adding a new Selection type
+Creating a new type is the first step to introducing *publish* to a new application. The Selection type you'll define describes a singular way to how you want to access data throughout the validation and extraction components you create that go along with it.
+
+All you need to do is inherit from Selection and define your type. The core functionality of a Selection class operates just like a [python set](https://docs.python.org/2/library/sets.html) (it's secretly a subclass of *set*!).
+
+    class MayaSelection(Selection):
+        pass
+
+Above is the most simple example of defining your own Selection Type.
+But we can also extend some of its functionality. For example it's consider good practice in Maya to always work with longs paths of nodes. So we can enforce it in our type by overriding methods.
+
+    class MayaSelection(Selection):
+        def add(self, node):
+            longName = mc.ls(node, long=True)[0]
+            super(MayaSelection, self).add(longName)
 
 ## Selector
 A Selector is a single component performing an alteration to the Selection, preferrably a small one so it fits nicely in a configurable queue of Selectors. With these small components an artist can drag 'n' drop specific automated selection behaviours that allow for very flexible (possibly complex) configurations.
@@ -39,21 +55,7 @@ Creating your own custom Selector is a relatively easy task. All you need to do 
 
 * Defining the Selection type ensures that this Selector component is only combined with Validators and Extract components that support this type.
 
-### Adding a new Selection type
-Creating a new type is the first step to introducing *publish* to a new application. The Selection type you'll define describes a singular way to how you want to access data throughout the validation and extraction components you create that go along with it.
 
-All you need to do is inherit from Selection and define your type. The core functionality of a Selection class operates just like a [python set](https://docs.python.org/2/library/sets.html) (it's secretly a subclass of *set*!).
-
-    class MayaSelection(Selection):
-        pass
-
-Above is the most simple example of defining your own Selection Type.
-But we can also extend some of its functionality. For example it's consider good practice in Maya to always work with longs paths of nodes. So we can enforce it in our type by overriding methods.
-
-    class MayaSelection(Selection):
-        def add(self, node):
-            longName = mc.ls(node, long=True)[0]
-            super(MayaSelection, self).add(longName)
 
 
 
