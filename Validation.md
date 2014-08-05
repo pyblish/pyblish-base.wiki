@@ -1,4 +1,4 @@
-![](https://github.com/abstractfactory/publish/blob/master/images/validation.jpg)
+[![][p1]](selection) ![][l1] [![][p2]](validation) ![][l2] [![][p3]](extraction) ![][l3] [![][p4]](conform)
 
 Validation is the main ingredient of publishing and represents the act of ensuring a common set of standards upon common sets of data.
 
