@@ -8,7 +8,7 @@ queue. For example one could order two Selectors after each other like so:
 2. **REMOVE**: Files starting with '.'
 
 
-Or more related to a DCC (like Maya):
+Or more related to a DCC (eg. *Maya*):
 
 1. **ADD**: All meshes in scene
 2. **REMOVE**: Hidden nodes from current selection.
@@ -23,13 +23,13 @@ The user is free and encouraged to implement custom Selection types and Selector
 ### Adding a new Selection type
 Creating a new type is the first step to introducing *publish* to a new application. The Selection type you'll define describes a singular way to how you want to access data throughout the validation and extraction components you create that go along with it.
 
-All you need to do is inherit from Selection and define your type. The core functionality of a Selection class operates just like a [python set](https://docs.python.org/2/library/sets.html) (it's secretly a subclass of *set*!).
+All you need to do is inherit from Selection and define your type. The core functionality of a Selection class operates just like a [python set](https://docs.python.org/2/library/sets.html) (it's secretly a subclass of *set*!). We inherit from set because we consider the data to consist of uniquely identifyable resources.
 
     class MayaSelection(Selection):
         pass
 
 Above is the most simple example of defining your own Selection Type.
-But we can also extend some of its functionality. For example it's consider good practice in Maya to always work with longs paths of nodes. So we can enforce it in our type by overriding methods.
+But we can also extend some of its functionality. For example it's considered good practice in Maya to always work with longs paths of nodes. So we can enforce it in our type by overriding methods.
 
     class MayaSelection(Selection):
         def add(self, node):
