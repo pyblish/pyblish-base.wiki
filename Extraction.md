@@ -5,6 +5,7 @@
 [p3]: https://dl.dropbox.com/s/eov2cikcbqlibo2/process_05.png
 [p4]: https://dl.dropbox.com/s/zw610hc4af6l342/process_07_off.png
 [line]: https://dl.dropbox.com/s/wuj2r9rgb2npqdo/process_02.png
+
 Extraction involves physically writing both resource and metadata to a publicly accessible location from a host application, so that it may be further processed by surrounding pipeline tools.
 
 **Resulting hierarchy**
