@@ -22,3 +22,5 @@ The user is free and encouraged to implement custom Selection types and Selector
 
 ### Selectors
 A Selector is a single component performing an alteration to the Selection, preferrably a small one so it fits nicely in a configurable queue of Selectors. With these small components an artist can drag 'n' drop specific automated selection behaviours that allow for very flexible (possibly complex) configurations.
+
+> "It could be interesting at one point to allow a 'debug' mode for the Selector queue. So that once can backtrace to each step in the Queue what is in the Selection at that point. This way one can conveniently see if a Selector component is giving the expected outcome."
