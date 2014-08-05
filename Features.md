@@ -21,3 +21,17 @@ Discard children when parent fails; for example, if a model doesn't have a shade
 ##### Image sequences
 
 Support the notion of publishing image sequences for review. An image sequence selection may co-exist with other selections, such as rigs or models, to facilitate for turntables and feature-previews of published assets.
+
+##### Overrides
+
+When including hierarchy, allow for specialised attributes to override traversal to, for example, limit depth or breadth.
+
+```bash
+# Example
+characters/
+    Peter/
+        geometry/
+        debug/
+           .attribute_exclude  # Debug directory, and all of its
+                               # content will be excluded.
+```
