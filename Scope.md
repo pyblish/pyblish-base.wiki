@@ -55,10 +55,11 @@ Seen from a different perspective, it may look something like this:
 2. It includes validations; i.e. quality assurance.
 3. Publish completely replaces saving of publishable material
 4. And finally, it gently overlaps into organising files as it does
-   involve physically writing files to disk. However, there is no versioning
-   or other higher-level business logic applied such as events or registrations
-   with databases. Instead, an event/callback is triggered at which point
-   you are expected to copy/move the files according to your needs.
+   involve physically writing files to disk. However, there is no
+   versioning or other higher-level business logic applied such as
+   events or registrations with databases. Instead, an event/callback
+   is triggered at which point you are expected to copy/move the files
+   according to your needs.
 
 # Example
             _
