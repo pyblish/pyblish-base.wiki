@@ -17,7 +17,13 @@ I'm glad you asked! First thing to do would be to have a look at what we've been
 
 You can reach the project manager here: marcus@abstractfactory. Otherwise, you are welcome to submit issues or pull-requests with your contributions. Make sure to read the below first, and we look forward to hearing from you soon!
 
-- See also [Producing OSS](http://producingoss.com/)
+If you're interested in working with us or any open-source project, read this book! It's free!
+
+[![](https://dl.dropbox.com/s/etr1c2tp3menyst/producingoss.gif)][producingoss]
+
+- See also [Producing OSS][producingoss]
+
+[producingoss]: http://producingoss.com/
 
 ### Tutorial
 
