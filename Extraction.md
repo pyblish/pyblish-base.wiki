@@ -1,5 +1,3 @@
-![](https://dl.dropbox.com/s/6zpmsxhqirzt6to/extraction.png)
-
 [![][p1]](selection) ![][l1] [![][p2]](validation) ![][l2] [![][p3]](extraction) ![][l3] [![][p4]](conform)
 
 [p1]: https://dl.dropbox.com/s/30ky2a3a1c7orhm/process_01.png
