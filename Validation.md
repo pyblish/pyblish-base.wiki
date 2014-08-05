@@ -1,3 +1,7 @@
+![](https://github.com/abstractfactory/publish/raw/master/images/validation.jpg)
+
+## Validation
+
 [![][p1]](selection) ![][line] [![][p2]](validation) ![][line] [![][p3]](extraction) ![][line] [![][p4]](conform)
 
 [p1]: https://dl.dropbox.com/s/wtyd69li3nhgtsx/process_01_off.png
