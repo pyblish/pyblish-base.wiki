@@ -14,5 +14,11 @@ Or more related to a DCC (like Maya):
 2. **REMOVE**: Hidden nodes from current selection.
 3. **ADD**: All nodes with tagged as "force publish"
 
+### Type of Selection
+It's hard to define a single type of Selection that fits all publishing situations and especially hard (if not impossible) to support multiple applications. Therefore we introduce a **type** of selection to be configured combined with proprietary Selectors.
+
+The above exmaples would respectively be related to a *FileSelection* and a *MayaSelection*.
+The user is free and encouraged to implement custom Selection types and Selectors when required (eg. to add support for another application).
+
 ### Selectors
 A Selector is a single component performing an alteration to the Selection, preferrably a small one so it fits nicely in a configurable queue of Selectors. With these small components an artist can drag 'n' drop specific automated selection behaviours that allow for very flexible configurations.
