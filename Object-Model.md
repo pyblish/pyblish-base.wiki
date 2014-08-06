@@ -1,4 +1,4 @@
-Domain language:
+## Domain language
 
 | Name         | Description
 |--------------|----------------
@@ -8,4 +8,6 @@ Domain language:
 | *Validation* | Filter/Test of content
 | *Extraction* | In case of outgoing data, an extractor physically writes to persistent datastore
 
-Object:
+## Model
+
+- UML here
