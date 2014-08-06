@@ -38,6 +38,10 @@ Publish follows an agile development method; starting out with a minimal set of 
 
 Development practices include Test-Driven Development and Domain-Driven Design.
 
-- See also [TDD]()
-- See also [DDD]()
-- See also [Agile Development]()
+- See also [TDD][]
+- See also [DDD][]
+- See also [Agile Development][]
+
+[TDD]: http://en.wikipedia.org/wiki/Test-driven_development
+[DDD]: http://en.wikipedia.org/wiki/Domain-driven_design
+[Agile Development]: http://en.wikipedia.org/wiki/Agile_software_development
