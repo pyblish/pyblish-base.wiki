@@ -1,0 +1,11 @@
+Domain language:
+
+| Name         | Description
+|--------------|----------------
+| *Context*    | Container of zero or more Instances
+| *Instance*   | Container of selected items and their respective configuration
+| *Selection*  | Filter/distillation of data -> subset of data
+| *Validation* | Filter/Test of content
+| *Extraction* | In case of outgoing data, an extractor physically writes to persistent datastore
+
+Object:
