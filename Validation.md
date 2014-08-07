@@ -1,7 +1,3 @@
-![](https://github.com/abstractfactory/publish/raw/master/images/validation.jpg)
-
-## Validation
-
 [![][p1]](selection) ![][line] [![][p2]](validation) ![][line] [![][p3]](extraction) ![][line] [![][p4]](conform)
 
 [p1]: https://github.com/abstractfactory/publish/blob/master/images/process/process_01_off.png
@@ -9,6 +5,10 @@
 [p3]: https://github.com/abstractfactory/publish/blob/master/images/process/process_05_off.png
 [p4]: https://github.com/abstractfactory/publish/blob/master/images/process/process_07_off.png
 [line]: https://github.com/abstractfactory/publish/blob/master/images/process/process_02.png
+
+## Validation
+
+![](https://github.com/abstractfactory/publish/raw/master/images/validation.jpg)
 
 Validation is the main ingredient of publishing and represents the act of ensuring a common set of standards upon common sets of data.
 
