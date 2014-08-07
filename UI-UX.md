@@ -12,6 +12,10 @@
 
 ![](http://assistly-production.s3.amazonaws.com/ftrack/portal_attachments/204445/maya_publish_asset_original.png?AWSAccessKeyId=AKIAJNSFWOZ6ZS23BMKQ&Expires=1407398080&Signature=3lpDqFfUqpKyJ39JNMImFlWxv6s%3D&response-content-disposition=filename%3D%22maya_publish_asset.png%22&response-content-type=image%2Fpng)
 
+##### Fredrik Averpil
+
+![](https://dl.dropbox.com/s/cpewg5zef6frmy5/reference1.png)
+
 ## Requirements
 
 - visualise where resulting files will end up
