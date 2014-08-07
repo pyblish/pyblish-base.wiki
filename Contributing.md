@@ -11,6 +11,7 @@ Contributions are submitted by forking the repository and submitting a pull-requ
 
 - See also [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
 - See also [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
+- See also [Checking out Pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
 
 ### How can I get involved?
 
