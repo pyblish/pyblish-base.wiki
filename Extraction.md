@@ -4,11 +4,11 @@
 
 [![][p1]](selection) ![][line] [![][p2]](validation) ![][line] [![][p3]](extraction) ![][line] [![][p4]](conform)
 
-[p1]: https://dl.dropbox.com/s/wtyd69li3nhgtsx/process_01_off.png
-[p2]: https://dl.dropbox.com/s/wcxdgazd067ha5s/process_03_off.png
-[p3]: https://dl.dropbox.com/s/eov2cikcbqlibo2/process_05.png
-[p4]: https://dl.dropbox.com/s/zw610hc4af6l342/process_07_off.png
-[line]: https://dl.dropbox.com/s/wuj2r9rgb2npqdo/process_02.png
+[p1]: https://github.com/abstractfactory/publish/blob/master/images/process/process_01_off.png
+[p2]: https://github.com/abstractfactory/publish/blob/master/images/process/process_03_off.png
+[p3]: https://github.com/abstractfactory/publish/blob/master/images/process/process_05.png
+[p4]: https://github.com/abstractfactory/publish/blob/master/images/process/process_07_off.png
+[line]: https://github.com/abstractfactory/publish/blob/master/images/process/process_02.png
 
 Extraction involves physically writing both resource and metadata to a publicly accessible location from a host application, so that it may be further processed by surrounding pipeline tools.
 
