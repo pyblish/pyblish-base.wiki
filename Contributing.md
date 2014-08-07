@@ -10,7 +10,7 @@ This project is being written in Python and as such follows the PEP08 and Google
 Contributions are submitted by forking the repository and submitting a pull-request.
 
 - See also [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
-- See also [Checking out Pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
+- See also [Checking out pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
 - See also [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
 
 ### How can I get involved?
