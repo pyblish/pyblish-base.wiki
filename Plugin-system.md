@@ -2,7 +2,11 @@
 
 Plug-ins are minimal implementations of abstract classes provided by Publish. Each plug-in is optional and discovered at run-time and adds to the overall behaviour and potential of Publish.
 
-## Overview
+- [Overview](#overview)
+ - [Architecture](#architecture)
+ - [Incompatible plug-ins](#incompatible-plug-ins)
+
+# Overview
 
 The idea of plug-ins is to allow for an initial set of features provided by us developers to be extended by a third-party and to facilitate the sharing of extensions.
 
