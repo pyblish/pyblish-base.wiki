@@ -58,4 +58,5 @@ plugins/
 Selectors = ^select_.*\.py$
 Validators = ^validate_.*\.py$
 Extractors = ^extract_.*\.py$
+Conforms = ^conform_.*\.py$
 ```
