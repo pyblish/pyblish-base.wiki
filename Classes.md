@@ -1,4 +1,4 @@
-![](http://www.killerguides.net/blog/wp-content/uploads/30605.jpg)
+[[/images/family.jpg]]
 
 Outgoing data may take one of several forms - e.g. geometry, animation, shader, texture.
 

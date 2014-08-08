@@ -1,4 +1,4 @@
-![](https://dl.dropbox.com/s/2w80xigjkn0twqk/what-is-publishing3.png)
+[[/images/what-is-publishing3.png]]
 
 ```
 1. Data is produced by artists and technical directors.

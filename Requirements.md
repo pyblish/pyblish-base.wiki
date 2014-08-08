@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/requirements.png)
+[[/images/requirements.png]]
 
 High-level design requirements of Publish.
 

@@ -1,4 +1,4 @@
-![](http://trojan-killer.net/wp-content/uploads/You-shall-not-pass.jpg)
+[[/images/tests.jpg]]
 
 Publish is developed in a [test-driven development][tdd] style. As such, for each major aspect of Publish, one or more tests are constructed prior to starting any development. When development finishes, tests are expected to run.
 

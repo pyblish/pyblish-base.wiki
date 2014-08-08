@@ -1,4 +1,4 @@
-![](http://abstractfactory.io/blog/wp-content/uploads/2014/03/pipiobjectmodel_communityOfObjects-624x449.jpg)
+[[/images/object-model.jpg]]
 
 ## Domain language
 

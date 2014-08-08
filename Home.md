@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/abstractfactory/publish/master/images/home.jpg)
+[[/images/home.jpg]]
 
 ### Publish
 

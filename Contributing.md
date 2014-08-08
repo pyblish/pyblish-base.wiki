@@ -1,4 +1,4 @@
-![](http://www.etonline.com/photo/2014/04/24075713/640_captain_america_the_winter_soldier_2014-wide.jpg)
+[[/images/contributing2.jpg]]
 
 This project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
 

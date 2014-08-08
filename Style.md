@@ -1,4 +1,4 @@
-![](http://fashionsrevenge.files.wordpress.com/2010/12/frederik-lieberath_artwear-2-600x363.jpg)
+[[/images/style.jpg]]
 
 Publish facilitates a few contrasting methods of working in production.
 

@@ -1,4 +1,4 @@
-![](http://stitchedupderbystickers.com/wp-content/uploads/2012/10/scope.view.jpg)
+[[/images/scope.jpg]]
 
 The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
