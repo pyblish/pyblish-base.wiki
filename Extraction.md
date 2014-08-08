@@ -1,5 +1,3 @@
-## Extraction
-
 [[/images/extraction.png]]
 
 Extraction involves physically writing both resource and metadata to a publicly accessible location from a host application, so that it may be further processed by surrounding pipeline tools.
