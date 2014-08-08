@@ -1,3 +1,5 @@
+![](https://dl.dropbox.com/s/2ygoh866a92ccr8/plugin2.jpg)
+
 Plug-ins are minimal implementations of abstract classes provided by Publish. Each plug-in is optional and discovered at run-time and adds to the overall behaviour and potential of Publish.
 
 ## Overview
