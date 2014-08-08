@@ -25,6 +25,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Extraction](architecture,-extraction)
  - [Plug-in system](plugin-system)
  - [Object Model](object-model)
+ - [Configuration](configuration)
 - [Examples](examples)
 - [Integrations](integrations)
 - [Contributing](contributing)
