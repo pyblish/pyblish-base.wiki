@@ -44,6 +44,10 @@ Development practices include Test-Driven Development and Domain-Driven Design.
 - See also [DDD][]
 - See also [Agile Development][]
 
+### UML
+
+For UML, it is recommended that you use [UMLet](http://www.umlet.com/)
+
 [TDD]: http://en.wikipedia.org/wiki/Test-driven_development
 [DDD]: http://en.wikipedia.org/wiki/Domain-driven_design
 [Agile Development]: http://en.wikipedia.org/wiki/Agile_software_development
