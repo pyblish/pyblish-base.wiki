@@ -20,6 +20,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Classes](classes)
 - [Tests](tests)
 - [Architecture](architecture)
+ - [Plug-in system](plug-in-system)
  - [Object Model](object-model)
  - [Selection](architecture,-selection)
  - [Validation](architecture,-validation)
