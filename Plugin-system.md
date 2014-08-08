@@ -60,3 +60,7 @@ Validators = ^validate_.*\.py$
 Extractors = ^extract_.*\.py$
 Conforms = ^conform_.*\.py$
 ```
+
+## Incompatible plug-ins
+
+Some plug-ins may use modules only available within a host; such as the `maya.cmds` of Autodesk Maya. These are simply discarded upon discovery. Another reason for discarding a plug-in may be to an incompatible or incomplete interface.
