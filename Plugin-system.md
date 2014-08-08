@@ -1,1 +1,59 @@
-system here
+Plug-ins are minimal implementations of abstract classes provided by Publish. Each plug-in is optional and discovered at run-time and adds to the overall behaviour and potential of Publish.
+
+## Overview
+
+The idea of plug-ins is to allow for an initial set of features provided by us developers to be extended by a third-party and to facilitate the sharing of extensions.
+
+## Architecture
+
+```bash
+# Plug-in Interface
+ _______________
+| <<Validator>> |
+|---------------|
+| families      o
+| hosts         o
+| version       o
+|---------------|
+| process()     o
+| fix()         o
+|_______________|
+```
+
+Plug-ins are stored in a flat directory, e.g.
+
+```
+validators/
+    validate_something.py
+    validate_something_else.py
+```
+
+Multiple directories are added via the API.
+
+```python
+# API
+>>> import publish.plugin
+>>> import publish.abstract
+>>> publish.plugin.register_plugin_path(validators_path)
+>>> validators = plugins.discover(type='validators')
+>>> for validator in validators:
+...     assert issubclass(validator, publish.abstract.Validator)
+```
+
+All plugins prefixed "validate_" will get picked up by the discovery mechanism as a plug-in for validators. Once picked up, it will be checked for consistency with the above interface. The same goes for other plug-ins:
+
+```bash
+# Example layout
+plugins/
+    validate_something.py
+    select_something.py
+    extract_something.py
+    conform_something.py
+```
+
+```bash
+# Lookup patterns
+Selectors = ^select_.*\.py$
+Validators = ^validate_.*\.py$
+Extractors = ^extract_.*\.py$
+```
