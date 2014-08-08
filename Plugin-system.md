@@ -42,7 +42,7 @@ Multiple directories are added via the API.
 ...     assert issubclass(validator, publish.abstract.Validator)
 ```
 
-All plugins prefixed "validate_" will get picked up by the discovery mechanism as a plug-in for validators. Once picked up, it will be checked for consistency with the above interface. The same goes for other plug-ins:
+All plugins prefixed *"validate_"* will get picked up by the discovery mechanism as a plug-in for validators. Once picked up, it will be checked for consistency with the above interface. The same goes for other plug-ins:
 
 ```bash
 # Example layout
