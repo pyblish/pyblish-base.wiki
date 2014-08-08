@@ -4,6 +4,7 @@
 
 | Name         | Description
 |--------------|----------------
+| *Filter*     | Superclass to processing elements Selection, Validation, Extraction and Conform
 | *Context*    | Container of zero or more Instances
 | *Instance*   | Container of selected items and their respective configuration
 | *Selection*  | Filter/distillation of data -> subset of data
