@@ -1,5 +1,3 @@
-## Process
-
 [[/images/process.jpg]]
 
 Resources pass through four stages; selection, validation, extraction and conform.
