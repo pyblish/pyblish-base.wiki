@@ -13,7 +13,7 @@ Industries:
 - Film
 - Visualisation
 
-- See also [Style](style)
+See also [Style](style)
 
 ## Illustration
 
