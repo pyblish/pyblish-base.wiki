@@ -1,5 +1,7 @@
 [[/images/style.jpg]]
 
+[[TOC]]
+
 Publish facilitates a few contrasting methods of working in production.
 
 ```bash
