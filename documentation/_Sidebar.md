@@ -1,4 +1,4 @@
 And a 
 
-- Sidebar
+- [Sidebar](documentation/test2)
 - Here
