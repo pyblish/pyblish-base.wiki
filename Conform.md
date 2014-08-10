@@ -1,5 +1,3 @@
-## Conform
-
 [[/images/conform.png]]
 
 The act of organising output after having left host application.

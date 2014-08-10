@@ -1,5 +1,3 @@
-## Process
-
 [[/images/process.jpg]]
 
 Resources pass through four stages; selection, validation, extraction and conform.
@@ -11,10 +9,10 @@ Resources pass through four stages; selection, validation, extraction and confor
 
 The process may look something like this.
 
-![](https://dl.dropbox.com/s/t5fxeqwaz7afxcr/uml_process.png)
+[[/images/uml_process.png]]
 
 Whereas the majority of the process is dependent on each individual HOST.
 
-![](https://dl.dropbox.com/s/f2jze1xna0rva3a/uml_separation.png)
+[[/images/uml_separation.png]]
 
 #### [Next: Contributing >>](contributing)

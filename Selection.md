@@ -1,5 +1,3 @@
-## Selection
-
 [[/images/selection.png]]
 
 Identifying what to publish, and how to do it.
