@@ -1,5 +1,3 @@
-## Validation
-
 [[/images/validation.jpg]]
 
 Validation is the main ingredient of publishing and represents the act of ensuring a common set of standards upon common sets of data.
