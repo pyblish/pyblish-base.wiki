@@ -17,7 +17,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Extraction](extraction)
  - [Conform](conform)
 - [Use-case](use-case)
-- [Classes](classes)
+- [Family](family)
 - [Tests](tests)
 - [Architecture](architecture)
  - [Selection](architecture,-selection)
