@@ -2,7 +2,7 @@
 
 High-level design requirements of Publish.
 
-- [`REQ01`][] RESOURCE MAY be validated
+- ~~[`REQ01`][] RESOURCE MAY be validated~~
 - [`REQ02`][] POSITIONING MUST be configurable
 - [`REQ03`][] RESOURCE MAY be validated individually
 - [`REQ04`][] RESOURCE MAY be configured prior to being published
@@ -16,6 +16,7 @@ High-level design requirements of Publish.
 - [`REQ12`][] APP MAY be used as a Python library
 - [`REQ13`][] Working file MAY be partially published.
 - [`REQ14`][] APP MUST be installable via pip
+- [`REQ15`][] Extraction must be configurable
 
 For a description on specific words, see [Glossary](glossary)
 
