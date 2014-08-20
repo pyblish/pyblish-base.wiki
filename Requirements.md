@@ -17,6 +17,7 @@ High-level design requirements of Publish.
 - [ ] `REQ13` [Working file MAY be partially published.][`REQ13`]
 - [ ] `REQ14` [APP MUST be installable via pip][`REQ14`]
 - [x] `REQ15` [Extraction must be configurable][`REQ15`]
+- [ ] `REQ16` [PLUGIN must be editable whilst host is running (Hot-swapping)][`REQ16`]
 
 For a description on specific words, see [Glossary](glossary)
 
