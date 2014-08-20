@@ -2,21 +2,21 @@
 
 High-level design requirements of Publish.
 
-- ~~[`REQ01`][] RESOURCE MAY be validated~~
-- [`REQ02`][] POSITIONING MUST be configurable
-- [`REQ03`][] RESOURCE MAY be validated individually
-- [`REQ04`][] RESOURCE MAY be configured prior to being published
-- [`REQ05`][] CONFORM MUST be configurable
-- [`REQ06`][] APP MUST run as separate process
-- [`REQ07`][] APP MUST run under Python 2.7
-- [`REQ08`][] APP MUST run under PyQt5.x
-- [`REQ09`][] APP MAY communicate with HOST via interprocess communication
-- [`REQ10`][] APP MUST support arbitrary sources of selection
-- [`REQ11`][] APP MAY be used as a command-line interface
-- [`REQ12`][] APP MAY be used as a Python library
-- [`REQ13`][] Working file MAY be partially published.
-- [`REQ14`][] APP MUST be installable via pip
-- ~~[`REQ15`][] Extraction must be configurable~~
+- [x] `REQ01` [RESOURCE MAY be validated][`REQ01`]
+- [ ] `REQ02` [POSITIONING MUST be configurable][`REQ02`]
+- [ ] `REQ03` [INSTANCE MAY be validated individually][`REQ03`]
+- [ ] `REQ04` [INSTANCE MAY be configured prior to being published][`REQ04`]
+- [ ] `REQ05` [CONFORM MUST be configurable][`REQ05`]
+- [ ] `REQ06` [APP MUST run as separate process][`REQ06`]
+- [ ] `REQ07` [APP MUST run under Python 2.7][`REQ07`]
+- [ ] `REQ08` [APP MUST run under PyQt5.x][`REQ08`]
+- [ ] `REQ09` [APP MAY communicate with HOST via interprocess communication][`REQ09`]
+- [ ] `REQ10` [APP MUST support arbitrary sources of selection][`REQ10`]
+- [ ] `REQ11` [APP MAY be used as a command-line interface][`REQ11`]
+- [ ] `REQ12` [APP MAY be used as a Python library][`REQ12`]
+- [ ] `REQ13` [Working file MAY be partially published.][`REQ13`]
+- [ ] `REQ14` [APP MUST be installable via pip][`REQ14`]
+- [x] `REQ15` [Extraction must be configurable][`REQ15`]
 
 For a description on specific words, see [Glossary](glossary)
 
