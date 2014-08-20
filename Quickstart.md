@@ -154,6 +154,7 @@ Finally, "vendor" is just another word for "packages that are included but not d
 [`vendor`]: https://github.com/abstractfactory/publish/tree/master/publish/vendor
 [`__init__.py`]: https://github.com/abstractfactory/publish/tree/master/publish/__init__.py
 [`abstract.py`]: https://github.com/abstractfactory/publish/tree/master/publish/abstract.py
+[`domain.py`]: https://github.com/abstractfactory/publish/tree/master/publish/domain.py
 [`config.json`]: https://github.com/abstractfactory/publish/tree/master/publish/config.json
 [`config.py`]: https://github.com/abstractfactory/publish/tree/master/publish/config.py
 [`main.py`]: https://github.com/abstractfactory/publish/tree/master/publish/main.py
