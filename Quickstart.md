@@ -50,6 +50,7 @@ Within the [`publish`][] subdirectory, there are a number of modules relevant to
 - [ ] [[/images/octicon-file-directory.png]] [`vendor`][]
 - [ ] [[/images/octicon-file.png]] [`__init__.py`][]
 - [ ] [[/images/octicon-file.png]] [`abstract.py`][]
+- [ ] [[/images/octicon-file.png]] [`domain.py`][]
 - [ ] [[/images/octicon-file.png]] [`config.json`][]
 - [ ] [[/images/octicon-file.png]] [`config.py`][]
 - [ ] [[/images/octicon-file.png]] [`main.py`][]
@@ -70,6 +71,12 @@ Go on, have a look at it, it's very short.
 The function illustrates the complete process of Publish; starting from Selection, to Validation, Extraction and ending with Conform.
 
 - See also **[Process](process)**
+
+### [[/images/octicon-file.png]] [`domain.py`][]
+
+The name "domain" in this context merely means "specific" and represents the highest-level, aside from an API, implementations of Publish. As an example, in an asset management system, `Entity` may be the super-class of `Shot` and `Sequence`. `Shot` and `Sequence` are domain objects, in the feature film domain and applies mainly to feature film or anything with shots and sequences. `Level` however is associated with the games, as opposed to the film domain. Yet they both inherit from `Entity`.
+
+We'll pin-point the meaning of it as we go and I'll (or you'll!) try and keep this wiki as accurate and current as possible.
 
 ### [[/images/octicon-file.png]] [`config.py`][]
 
