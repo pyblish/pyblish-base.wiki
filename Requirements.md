@@ -17,7 +17,7 @@ High-level design requirements of Publish.
 - [ ] `REQ13` [Working file MAY be partially published.][`REQ13`]
 - [ ] `REQ14` [APP MUST be installable via pip][`REQ14`]
 - [x] `REQ15` [Extraction must be configurable][`REQ15`]
-- [ ] `REQ16` [PLUGIN must be editable whilst host is running (Hot-swapping)][`REQ16`]
+- [x] `REQ16` [PLUGIN must be editable whilst host is running (hot-swapping)][`REQ16`]
 
 For a description on specific words, see [Glossary](glossary)
 
@@ -176,5 +176,11 @@ $ pip install publish
 Instances may be extracted from HOST under various formats; including images, geometry or arbitrary variables such as position or motion vector data.
 
 For example, the user MUST be able to specify an extraction of geometry as a Maya scene file, or an animation in the Alembic format.
+
+### `REQ16`
+
+**Hot-swapping**
+
+This works due to how the plugins are loaded via the `imp` module. It always reloads, even though it's already loaded as opposed to the standard import mechanism which only imports the first time.
 
 #### [Next: Definition >>](definition)
