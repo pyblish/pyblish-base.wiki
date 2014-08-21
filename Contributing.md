@@ -13,6 +13,10 @@ Contributions are submitted by forking the repository and submitting a pull-requ
 - See also [Checking out pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
 - See also [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
 
+Communication is typically centralised in Issues, where Markdown is the main method used for formatting.
+
+- See also [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+
 ### How can I get involved?
 
 I'm glad you asked! First thing to do would be to have a look at what we've been working on in this Wiki and to try and get an understanding of things. If the project or end-result should interest you, we invite you to get in contact with us.
