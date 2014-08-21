@@ -26,6 +26,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Plug-in system](plugin-system)
  - [Object Model](object-model)
  - [Configuration](configuration)
+ - [Flow Graph](flow-graph)
 - [Examples](examples)
 - [Integrations](integrations)
 - [Contributing](contributing)
