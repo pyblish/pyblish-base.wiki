@@ -226,11 +226,13 @@ The bold files are the complete documentation at this point. Do get acquainted w
 
 An initial logo has also been added, based on the conversation in Issue #10.
 
-[[/images/logo-long_256.png]]
+[[/images/logo-long.png]]
 
 # Conclusion
 
 These are some quite big changes, but hopefully for the better. Take a few moments to let it sink in, then let me know what you think. My goal is for this to remain the overall layout for the foreseeable future, so let's make sure we've got everything considered and that everyone is happy!
+
+Some minor changes, #44 as been addressed and properties are now back to how they were before.
 
 [docs]: https://github.com/mottosso/publish/tree/master/docs
 [Napoleon]: http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html
