@@ -195,6 +195,8 @@ We should strive to have tests that touch at least every part of our code *once*
 
 [coveralls.io](https://coveralls.io/) then is another web-service that wraps this up into an automated procedure that runs every time we push to the main repo. For this, we get a shiny badge on the front page saying how much of our code is being covered in tests.
 
+(At the time of this writing, that number is 77%. Not great, but a good start)
+
 # ReadTheDocs.org
 
 Preliminary documentation has been uploaded to ReadTheDocs.
