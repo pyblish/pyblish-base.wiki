@@ -54,9 +54,9 @@ The plugin could then use this information to make a connection to Asana and tra
 
 ### Users
 
-![](https://dl.dropbox.com/s/09b1daq2t0e60tn/asana4.png?dl=0)
-
 Asana, like Shotgun et. al. operates on the assumption that users are logged in. For Publish to make alterations to a project in Asana, it must have access to.
+
+![](https://dl.dropbox.com/s/09b1daq2t0e60tn/asana4.png?dl=0)
 
 ### Project Overview
 
