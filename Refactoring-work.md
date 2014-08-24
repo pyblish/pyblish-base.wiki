@@ -10,7 +10,7 @@ Here are some highlights (click to jump down).
 - [Plugins are generators](#plugin-generators)
 - [Goodbye `domain.py`and `abstract.py`](#goodbye-domainpy-and-abstractpy)
 - [Separated integration and resources](#separated-integration-and-resources)
-- [Code quality statistics](#code-quality)
+- [Code Quality](#code-quality)
 - [ReadTheDocs.org](#readthedocsorg)
 - [Logo](#logo)
 - [Conclusion](#conclusion)
