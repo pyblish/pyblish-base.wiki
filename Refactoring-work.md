@@ -225,7 +225,6 @@ The bold files are the complete documentation at this point. Do get acquainted w
 
 These are some quite big changes, but hopefully for the better. If you have anything you'd like to add or subtract, now is the time.
 
-Best,
 Marcus
 
 [docs]: https://github.com/mottosso/publish/tree/master/docs
