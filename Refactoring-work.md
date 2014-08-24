@@ -226,7 +226,7 @@ The bold files are the complete documentation at this point. Do get acquainted w
 
 An initial logo has also been added, based on the conversation in Issue #10.
 
-[[/images/logo_small.png]]
+[[/images/logo-long_256.png]]
 
 # Conclusion
 
