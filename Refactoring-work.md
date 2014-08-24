@@ -2,6 +2,8 @@ Hi all,
 
 Today I'm going to be laying forth some changes to the layout of our code in an effort to simplify and make room for our upcoming GUI development.
 
+https://github.com/mottosso/publish
+
 Here are some highlights (click to jump down).
 
 - [Code divided between *backend* and *frontend*](#backend-versus-frontend)
