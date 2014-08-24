@@ -191,7 +191,7 @@ Travis is a web-service that will run upon each push to the main repository. It 
 
 [coverage.py][] is a module that checks how much of our code is being touched by our tests. E.g. if a tests runs `publish.main.publish_all`, then those lines of code will be considered *covered*. So it goes for every single line that we make.
 
-We should strive to have tests that touch at least every part of our code. Some parts will be touched multiple times, and that is fine (it won't be considered *more covered* or anything).
+We should strive to have tests that touch at least every part of our code *once*. Some parts will be touched multiple times, and that is fine (it won't be considered *more covered* or anything).
 
 [coveralls.io](https://coveralls.io/) then is another web-service that wraps this up into an automated procedure that runs every time we push to the main repo. For this, we get a shiny badge on the front page saying how much of our code is being covered in tests.
 
