@@ -12,6 +12,7 @@ Here are some highlights (click to jump down).
 - [Separated integration and resources](#separated-integration-and-resources)
 - [Code quality statistics](#code-quality)
 - [ReadTheDocs.org](#readthedocsorg)
+- [Logo](#logo)
 - [Conclusion](#conclusion)
 
 # Backend versus Frontend
@@ -220,6 +221,12 @@ Documentation is stored [here][docs] and looks like this:
  - [ ] ![file][] requirements.txt
 
 The bold files are the complete documentation at this point. Do get acquainted with it, the formatting-style is called ReST. Markdown is unfortunately not supported, nor suitable, for the automatic generation of documentation from doc-strings, hence ReST and not Markdown.
+
+# Logo
+
+An initial logo has also been added, based on the conversation in Issue #10.
+
+[[/images/logo_small.png]]
 
 # Conclusion
 
