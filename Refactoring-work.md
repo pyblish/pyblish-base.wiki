@@ -6,10 +6,10 @@ Here are some highlights (click to jump down).
 
 - [Code divided between *backend* and *frontend*](#backend-versus-frontend)
 - [Plugins are generators](#plugin-generators)
-- [Good bye `domain.py`and `abstract.py`](#good-bye-domain.py-and-abstract.py)
+- [Good bye `domain.py`and `abstract.py`](#good-bye-domainpy-and-abstractpy)
 - [Separated integration and resources](#separating-integration-and-resources)
 - [Code quality statistics](#code-quality)
-- [ReadTheDocs.org](#readthedocs.org)
+- [ReadTheDocs.org](#readthedocsorg)
 
 # Backend versus Frontend
 
