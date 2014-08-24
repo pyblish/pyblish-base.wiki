@@ -176,8 +176,8 @@ At the end of the day, this will allow us to better focus our efforts in integra
 In addition to changes, there are some additions as well.
 
 - [Travis-ci](#travis)
-- Coveralls
-- ReadTheDocs
+- [Coveralls](#coveralls)
+- [ReadTheDocs](#readthedocsorg)
 
 #### Travis
 
