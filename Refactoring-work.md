@@ -12,6 +12,7 @@ Here are some highlights (click to jump down).
 - [Separated integration and resources](#separated-integration-and-resources)
 - [Code quality statistics](#code-quality)
 - [ReadTheDocs.org](#readthedocsorg)
+- [Conclusion](#conclusion)
 
 # Backend versus Frontend
 
@@ -219,6 +220,13 @@ Documentation is stored [here][docs] and looks like this:
  - [ ] ![file][] requirements.txt
 
 The bold files are the complete documentation at this point. Do get acquainted with it, the formatting-style is called ReST. Markdown is unfortunately not supported, nor suitable, for the automatic generation of documentation from doc-strings, hence ReST and not Markdown.
+
+# Conclusion
+
+These are some quite big changes, but hopefully for the better. If you have anything you'd like to add or subtract, now is the time.
+
+Best,
+Marcus
 
 [docs]: https://github.com/mottosso/publish/tree/master/docs
 [Napoleon]: http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html
