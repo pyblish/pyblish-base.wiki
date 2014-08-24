@@ -214,7 +214,7 @@ Documentation is stored [here][docs] and looks like this:
  - [ ] ![file][] **reference.rst**
  - [ ] ![file][] requirements.txt
 
-The bold files are the complete documentation at this point. Do get acquainted with it, the style is called ReST. Markdown is unfortunately not supported, nor suitable, for the automatic generation of documentation from doc-strings, hence ReST and not Markdown.
+The bold files are the complete documentation at this point. Do get acquainted with it, the formatting-style is called ReST. Markdown is unfortunately not supported, nor suitable, for the automatic generation of documentation from doc-strings, hence ReST and not Markdown.
 
 [docs]: https://github.com/mottosso/publish/tree/master/docs
 [Napoleon]: http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html
