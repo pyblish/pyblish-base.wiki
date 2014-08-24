@@ -54,25 +54,55 @@ Now that plugins are responsible for distinguishing between compatible instances
 
 A generator will return results from a loop before the loop as finished running, so that we may choose to act upon results, or exceptions, as they are happening.
 
+#### For example
+
+With a regular method, all instances would be processed, before returning control back to the caller.
+
 ```python
-for instance, error in process('validators', context):
-    print "This instance was just processed: {0}".format(instance)
-    print "And it has this error (if any): {0}".format(error)
+print "Processing.."
+process('validators', context)
+print "Done!"
 ```
 
-It does mean a more complex use, as we can't simply do this anymore:
+But this is no good in case we want users to stay updated with what is happening, or if we wanted to run multiple processes at the same time, like long-running extractors. And what if something goes wrong, after which we didn't want to continue? Or when we would like a validator to be skipped in case another validator has finished - like checking for inverted normals when it first turns out that the mesh doesn't exist to begin with?
+
+We can instead make `process()` into a generator.
+
+```python
+>>> generator = process('validators', context)
+
+# At this point, no processing has actually taken place,
+# we have just instantiated a Python generator. From here
+# we can run each instance independently.
+
+>>> instance, error = next(generator)  # Process only the first instance
+>>> print instance
+Instance('publish_SEL')
+>>> print error  # Did anything go wrong?
+None
+>>> # All is good!
+>>> instance, error = next(generator)  # Run next instance
+>>> ...
+```
+
+A more practical use might look like this:
+
+```python
+for instance, error in process('validators', context):
+    print "This is the instance: ", instance
+    print "And this is any error it throws: ", error
+```
+
+Which looks just like any regular for-loop. :) However, it isn't all rainbows. For example, we can't simply do this anymore:
 
 ```python
 process('selectors', context)
 process('validators', context)
+process('extractors', context)
 ...
 ```
 
-As the result would just return a generator without it actually having done anything. For it to perform on a single instance at a time, you can use `next()`
-
-```python
-instance, error = next(process('validators', context)
-```
+As the result would just return a bunch of generator without actually having done any processing.
 
 At the end of the day, using generator will allow plugins to be responsible for choosing which instances to process and at the same time provide enough flexibility for us to get an overview of what it happening from the outside. To the implementer of each plugin, it will also mean finer control over how and where to throw exceptions, at the one-off cost of understanding the Python generators.
 
