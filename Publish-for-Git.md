@@ -1,3 +1,6 @@
+# ![](https://dl.dropbox.com/s/jkx9hyokp809t9a/git-publish.png?dl=0)
+
+
 Publish for Git is about running validations upon each commit or push, either directly after or before.
 
 Git already has a mechanism for running tests at certain points during commit, push or pull called "[hooks][]". Hooks can be both a shell or Python script and could potentially run any number of tests upon the code being committed.
