@@ -1,4 +1,4 @@
-![](https://dl.dropbox.com/s/pomzxzfgo1qpbjw/asana-publish.png?dl=0)
+[[/images/asana-publish.png]]
 
 Hi all,
 
