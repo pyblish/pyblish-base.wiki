@@ -31,6 +31,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [Integrations](integrations)
  - [Publish for Asana](publish-for-asana)
  - [Publish for Git](publish-for-git)
+ - [Publish for Maya](publish-for-maya)
 - [Contributing](contributing)
 - [FAQ](faq)
 - [Glossary](glossary)
