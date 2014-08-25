@@ -28,9 +28,10 @@ class ConformWithAsana(Conform):
         asana_api = asana.AsanaAPI(key='053518495319875')
 
         for instance in context:
-             asana_api.update_task(instance.config.get('asanaRef'),
-                                   notes='{instance} was just published!'.format(
-                                       instance=instance.name))
+             asana_api.update_task(
+                 instance.config.get('asanaRef'),
+                 notes='{instance} was just published!'.format(
+                     instance=instance.name))
 ```
 
 ### Project Overview
