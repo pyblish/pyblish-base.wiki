@@ -1,5 +1,4 @@
-# ![](https://dl.dropbox.com/s/jkx9hyokp809t9a/git-publish.png?dl=0)
-
+# [[/images/git-publish.png]]
 
 Publish for Git is about running validations upon each commit or push, either directly after or before.
 
