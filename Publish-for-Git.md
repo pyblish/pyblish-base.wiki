@@ -1,6 +1,6 @@
 # [[/images/git-publish.png]]
 
-Publish for Git is about running validations upon each commit or push, either directly after or before.
+Publish for Git is about running validations upon each commit, push, pull or merge, either directly after or before.
 
 Git already has a mechanism for running tests at certain points during commit, push or pull called "[hooks][]". Hooks can be both a shell or Python script and could potentially run any number of tests upon the code being committed.
 
