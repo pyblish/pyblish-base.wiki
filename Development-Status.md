@@ -1,4 +1,4 @@
-This project got started on the 29 July, 2014 and is currently going through a requirements gathering phase.
+This project got started on the 29 July, 2014 and is currently being hacked and slashed!
 
 | Phase                         | Description
 | ------------------------------|------------
