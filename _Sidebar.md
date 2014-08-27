@@ -50,5 +50,3 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Installing](installing)
  - [Publishing your first scene](publishing-your-first-scene)
  - [Creating your first plugin](creating-your-first-plugin)
-
-- [Temp](temp)
