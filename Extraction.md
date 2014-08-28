@@ -13,13 +13,13 @@ workspace/
     published/
         ...
         140801_1823_1734/
-            140801_1823_1734.ma
-            140801_1823_1734.mb
-            140801_1823_1734.obj
+            instance_name.ma
+            instance_name.mb
+            instance_name.obj
         140801_1824_2516/
-            140801_1824_2516.ma
-            140801_1824_2516.mb
-            140801_1824_2516.obj
+            instance_name.ma
+            instance_name.mb
+            instance_name.obj
 
 ```
 
