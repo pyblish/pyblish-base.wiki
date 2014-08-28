@@ -26,7 +26,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Object Model](object-model)
  - [Configuration](configuration)
  - [Flow Graph](flow-graph)
- - [Namespace Packages](namespace-packages)
 - [Examples](examples)
 - [Integrations](integrations)
  - [Pyblish for Asana](pyblish-for-asana)
