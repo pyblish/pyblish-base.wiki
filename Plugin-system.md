@@ -1,6 +1,6 @@
 [[/images/plugin2.jpg]]
 
-Plug-ins are minimal implementations of abstract classes provided by Publish. Each plug-in is optional and discovered at run-time and adds to the overall behaviour and potential of Publish.
+Plug-ins are minimal implementations of abstract classes provided by Pyblish. Each plug-in is optional and discovered at run-time and adds to the overall behaviour and potential of Pyblish.
 
 - [Overview](#overview)
  - [Architecture](#architecture)
@@ -38,12 +38,12 @@ Multiple directories are added via the API.
 
 ```python
 # API
->>> import publish.plugin
->>> import publish.abstract
->>> publish.plugin.register_plugin_path(validators_path)
+>>> import pyblish.plugin
+>>> import pyblish.abstract
+>>> pyblish.plugin.register_plugin_path(validators_path)
 >>> validators = plugins.discover(type='validators')
 >>> for validator in validators:
-...     assert issubclass(validator, publish.abstract.Validator)
+...     assert issubclass(validator, pyblish.abstract.Validator)
 ```
 
 All plugins prefixed *"validate_"* will get picked up by the discovery mechanism as a plug-in for validators. Once picked up, it will be checked for consistency with the above interface. The same goes for other plug-ins:

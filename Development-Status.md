@@ -9,4 +9,4 @@ This project got started on the 29 July, 2014 and is currently being hacked and 
 | 4. Agnosticism                | It's meant to run on more then Maya, isolate dependencies
 | 5. Polish                     | Make pretty
 
-[req]: https://github.com/abstractfactory/publish/wiki/Requirements
+[req]: https://github.com/abstractfactory/pyblish/wiki/Requirements

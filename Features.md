@@ -2,7 +2,7 @@
 # This page isn't ready yet for the public eye. Help us improve upon it!
 ```
 
-- Partial publish
+- Partial pyblish
 - Nested validators
 - Project is pure-Python, but hosts may be of any language (due to ipc)
 
@@ -20,7 +20,7 @@ Discard children when parent fails; for example, if a model doesn't have a shade
 
 ##### Image sequences
 
-Support the notion of publishing image sequences for review. An image sequence selection may co-exist with other selections, such as rigs or models, to facilitate for turntables and feature-previews of published assets.
+Support the notion of publishing image sequences for review. An image sequence selection may co-exist with other selections, such as rigs or models, to facilitate for turntables and feature-previews of pyblished assets.
 
 ##### Overrides
 

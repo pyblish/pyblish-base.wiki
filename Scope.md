@@ -1,10 +1,10 @@
 [[/images/scope.jpg]]
 
-The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Publish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
+The idea of *publishing* is typically deeply nested in surrounding production concerns. The idea with *Pyblish* is to try and isolate *one* concern that a can peacefully co-exist with external elements; i.e. Quality Assurance.
 
 ## Target audience
 
-Publish is targeted at small development teams looking for faster and higher quality throughput and large development teams looking for alternatives to an existing pipeline in open source quality assurance for content.
+Pyblish is targeted at small development teams looking for faster and higher quality throughput and large development teams looking for alternatives to an existing pipeline in open source quality assurance for content.
 
 Industries:
 
@@ -20,7 +20,7 @@ See also
 ## Illustration
 
 Below is an illustration of where, within a creation >> export
-process, Publish fits in.
+process, Pyblish fits in.
 
 ```bash
 
@@ -35,12 +35,12 @@ process, Publish fits in.
         |   | # It may be valid when, say, it doesn't exceed 3
         |   | # meters in height.
         |   v
-Publish |   # ------------------------------------------------------
+Pyblish |   # ------------------------------------------------------
         |   |
         |   | Save files
         |   | # Once validated, data is extracted and saved relative
         |   | # your working file.
-        |   | # E.g. /workspace/published/140801_1458_1312
+        |   | # E.g. /workspace/pyblished/140801_1458_1312
         |   |
         |   v
         |   # ------------------------------------------------------
@@ -48,7 +48,7 @@ Publish |   # ------------------------------------------------------
             | Organise files
             | # From here, you are expected to properly organise
             | # your files.
-            | # E.g. /project/spiderman/assets/Peter/published/v001
+            | # E.g. /project/spiderman/assets/Peter/pyblished/v001
             |
             v
 ```

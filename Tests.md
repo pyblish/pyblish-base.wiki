@@ -1,19 +1,19 @@
 [[/images/tests.jpg]]
 
-Publish is developed in a [test-driven development][tdd] style. As such, for each major aspect of Publish, one or more tests are constructed prior to starting any development. When development finishes, tests are expected to run.
+Pyblish is developed in a [test-driven development][tdd] style. As such, for each major aspect of Pyblish, one or more tests are constructed prior to starting any development. When development finishes, tests are expected to run.
 
 - Current tests
  - [Publishing a model][model]
  - [Publishing a rig][rig]
  - [Publishing a shot][shot]
 
-[model]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_asset_test
-[rig]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/associated_assets_test
-[shot]: https://github.com/abstractfactory/publish/tree/master/resources/tests/full/individual_shot_test
+[model]: https://github.com/abstractfactory/pyblish/tree/master/resources/tests/full/individual_asset_test
+[rig]: https://github.com/abstractfactory/pyblish/tree/master/resources/tests/full/associated_assets_test
+[shot]: https://github.com/abstractfactory/pyblish/tree/master/resources/tests/full/individual_shot_test
 
 ### What is a test?
 
-A test is meant to be a plausible scenario, captured in the form of a WORKSPACE. The idea is for Publish to be successfully run within any test. Tests are expected to highlight expected behaviour much faster than an implementation.
+A test is meant to be a plausible scenario, captured in the form of a WORKSPACE. The idea is for Pyblish to be successfully run within any test. Tests are expected to highlight expected behaviour much faster than an implementation.
 
 ### Writing tests
 
@@ -45,14 +45,14 @@ If tests involve a greater portion of resources, such as multiple assets and sho
 # Minimal fixture
 project/
     my_test.ma
-    published/
+    pyblished/
         v001/
 
 # Small fixture
 project/
     scenes/
         my_test.ma
-    published/
+    pyblished/
         v001/
 
 # Full project fixture
@@ -62,7 +62,7 @@ project/
             maya/
                 scenes/
                     my_test.ma
-                published/
+                pyblished/
                     v001/
         Harry/
         MaryJane/
@@ -73,6 +73,6 @@ project/
 
 #### Examples
 
-See the [tests](https://github.com/abstractfactory/publish/tree/master/resources/tests) directory for examples on how tests look and for guidance on how to write your own tests.
+See the [tests](https://github.com/abstractfactory/pyblish/tree/master/resources/tests) directory for examples on how tests look and for guidance on how to write your own tests.
 
 [tdd]: http://en.wikipedia.org/wiki/Test-driven_development

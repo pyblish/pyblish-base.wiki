@@ -38,9 +38,9 @@ In software development, black box testing is:
 
 > Internal system design is not considered in this type of testing. Tests are based on requirements and functionality.
 
-To us, this means tests constructed outside of the domain of each producer; such as ensuring that the scale of a geometric model falls within reasonable bounds of a given project, or that the range being published matches that of the range registered with a particular shot.
+To us, this means tests constructed outside of the domain of each producer; such as ensuring that the scale of a geometric model falls within reasonable bounds of a given project, or that the range being pyblished matches that of the range registered with a particular shot.
 
-These are the most common form of testing done in content creation and corresponds to the [validators](validation) of Publish.
+These are the most common form of testing done in content creation and corresponds to the [validators](validation) of Pyblish.
 
 #### Unit-testing
 

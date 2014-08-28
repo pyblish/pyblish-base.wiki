@@ -1,8 +1,8 @@
-A use case is a list of steps defining interactions between an USER and a SYSTEM to achieve a goal. Publish is developed to match these use-cases.
+A use case is a list of steps defining interactions between an USER and a SYSTEM to achieve a goal. Pyblish is developed to match these use-cases.
 
 ```bash
 #  USER:   You
-#  SYSTEM: Publish, the application
+#  SYSTEM: Pyblish, the application
 #  HOST:   Content creation application; e.g. Maya
 ```
 
@@ -12,7 +12,7 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 # Publishing onto a publicly visible location.
 1.1: USER selects INSTANCES
 1.2: USER runs SYSTEM
-1.3: USER initiates publish
+1.3: USER initiates pyblish
 1.4: SYSTEM performs validation
 1.5: Validation passes
 1.6: SYSTEM performs export
@@ -22,13 +22,13 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 **Use-case 2 - Animation**
 
 ```bash
-# An artist publishes an animation. In this scenario,
+# An artist pyblishes an animation. In this scenario,
 # the artist has already performed work; an existing
-# version of the instance has already been published.
+# version of the instance has already been pyblished.
 2.1: USER selects INSTANCES
 2.2: USER configure INSTANCES
 2.3: USER runs SYSTEM
-2.4: USER initiates publish
+2.4: USER initiates pyblish
 2.5: SYSTEM performs validation
 2.6: Validation passes
 2.7: SYSTEM performs export
@@ -41,7 +41,7 @@ A use case is a list of steps defining interactions between an USER and a SYSTEM
 # Validation fails
 3.1: USER selects INSTANCES
 3.2: USER runs SYSTEM
-3.3: USER initiates publish
+3.3: USER initiates pyblish
 3.4: SYSTEM performs validation
 3.5: Validation fails
 3.6: SYSTEM reports failure

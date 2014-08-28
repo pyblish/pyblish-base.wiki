@@ -40,7 +40,7 @@ This is bound to flex as code starts coming in, but the proposed contribution wo
 
 ### Practices
 
-Publish follows an agile development method; starting out with a minimal set of very focused features, and iteratively growing until living up to stakeholder requirements.
+Pyblish follows an agile development method; starting out with a minimal set of very focused features, and iteratively growing until living up to stakeholder requirements.
 
 Development practices include Test-Driven Development and Domain-Driven Design.
 

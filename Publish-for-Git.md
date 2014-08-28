@@ -1,12 +1,12 @@
-# [[/images/git-publish.png]]
+# [[/images/git-pyblish.png]]
 
-Publish for Git is about running validations upon each commit, push, pull or merge, either directly after or before.
+Pyblish for Git is about running validations upon each commit, push, pull or merge, either directly after or before.
 
 Git already has a mechanism for running tests at certain points during commit, push or pull called "[hooks][]". Hooks can be both a shell or Python script and could potentially run any number of tests upon the code being committed.
 
 # The Problem
 
-However, it doesn't provide any one particular method of writing tests. This can make it tricky to expand upon the technique with for example a GUI. Using Publish, tests can be written into the plug-in architecture and thus provide users with some additional benefits:
+However, it doesn't provide any one particular method of writing tests. This can make it tricky to expand upon the technique with for example a GUI. Using Pyblish, tests can be written into the plug-in architecture and thus provide users with some additional benefits:
 
 1. Mandatory or optional tests controlled by each user.
 1. A graphical overview of how things are going.
@@ -25,7 +25,7 @@ class ValidateLatestCommit(Validator):
     hosts = ['git']
 
 class ValidateCommit(Validator):
-    # Ensure code passes standard Python tests and Publish validations
+    # Ensure code passes standard Python tests and Pyblish validations
     families = ['before-commit']
     hosts = ['git']
 

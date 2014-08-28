@@ -1,53 +1,53 @@
-I just came across an interesting feature of Python that I'd never heard about before and figure I'd initiate a discussion about the prospect of using it for Publish.
+I just came across an interesting feature of Python that I'd never heard about before and figure I'd initiate a discussion about the prospect of using it for Pyblish.
 
 # The Problem
 
 The problem is related to dividing our project into individual repositories and thus ending up with lots of top-level packages on the users file-system. For example, if we split up the project without making it a namespace package, it may look something like this:
 
-- [ ] ![dir][] publish
-- [ ] ![dir][] publishmaya
-- [ ] ![dir][] publishhoudini
-- [ ] ![dir][] publishasana
+- [ ] ![dir][] pyblish
+- [ ] ![dir][] pyblishmaya
+- [ ] ![dir][] pyblishhoudini
+- [ ] ![dir][] pyblishasana
 
 ```python
-import publish.backend
-import publishmaya
-import publishasana
+import pyblish.backend
+import pyblishmaya
+import pyblishasana
 ```
 
 To install, we could do
 
 ```bash
-$ pip install publish
-$ pip install publish-maya
+$ pip install pyblish
+$ pip install pyblish-maya
 ```
 
 # The Solution
 
-- [ ] ![dir][] publish.main
-- [ ] ![dir][] publish.maya
-- [ ] ![dir][] publish.houdini
-- [ ] ![dir][] publish.asana
+- [ ] ![dir][] pyblish.main
+- [ ] ![dir][] pyblish.maya
+- [ ] ![dir][] pyblish.houdini
+- [ ] ![dir][] pyblish.asana
 
-If we instead split Publish up as a namespace package, we could get the same benefits as with separated repositories and instead end up with:
+If we instead split Pyblish up as a namespace package, we could get the same benefits as with separated repositories and instead end up with:
 
 ```python
-import publish.main
-import publish.maya
-import publish.asana
+import pyblish.main
+import pyblish.maya
+import pyblish.asana
 ```
 
-That is, maintaining everything within a single namespace - `publish`
+That is, maintaining everything within a single namespace - `pyblish`
 
 Development, distribution and installation works similarly.
 
 ```bash
-$ pip install publish.main
-$ pip install publish.maya
-$ pip install publish.asana
+$ pip install pyblish.main
+$ pip install pyblish.maya
+$ pip install pyblish.asana
 ```
 
-With the added benefit of opening up for using "publish.main" or similar as opposed to "pypublish" as "publish" is already occupied.
+With the added benefit of opening up for using "pyblish.main" or similar as opposed to "pypyblish" as "pyblish" is already occupied.
 
 # How it works
 
@@ -66,23 +66,23 @@ A namespace package is..
 Which in practice means that we can do:
 
 ```bash
-$ pip install publish.main
+$ pip install pyblish.main
 ```
 
 At this point, we've got what we would expect:
 
 ```python
->>> import publish.main
+>>> import pyblish.main
 ```
 
 Which, when installed, looks like this:
 
 - [ ] ![dir][] `site-packages`
-  - [ ] ![dir][] `publish`
+  - [ ] ![dir][] `pyblish`
     - [ ] ![dir][] `main`
       - [ ] ![file][]` __init__.py`
 
-> Note that there is no ![file][] `__init__.py` in ![dir][] `publish`.
+> Note that there is no ![file][] `__init__.py` in ![dir][] `pyblish`.
 [dir]: https://cloud.githubusercontent.com/assets/2152766/4041935/76446912-2cfd-11e4-8f04-df5e00e861ff.png
 [file]: https://cloud.githubusercontent.com/assets/2152766/4041938/82aabf1c-2cfd-11e4-8625-490f55adccab.png
 
@@ -90,26 +90,26 @@ Which, when installed, looks like this:
 However, we can't do:
 
 ```python
->>> import publish.maya
+>>> import pyblish.maya
 ImportError("No module named maya")
 ```
 
 Until we do:
 
 ```bash
-$ pip install publish.maya
+$ pip install pyblish.maya
 ```
 
-Which installs an additional sub-package of `publish`, as such:
+Which installs an additional sub-package of `pyblish`, as such:
 
 ```python
->>> import publish.maya
+>>> import pyblish.maya
 ```
 
 So now the install looks like this:
 
 - [ ] ![dir][] `site-packages`
-  - [ ] ![dir][] `publish`
+  - [ ] ![dir][] `pyblish`
     - [ ] ![dir][] `main`
       - [ ] ![file][]` __init__.py`
     - [ ] ![dir][] `maya`

@@ -1,4 +1,4 @@
-Selection is the process of retrieving a (sub)set of data to operate the publish operation on.
+Selection is the process of retrieving a (sub)set of data to operate the pyblish operation on.
 
 ### Creating a Selection
 Creating a Selection is done by a stack of Selectors that perform alterations to the Selection in an ordered 
@@ -12,7 +12,7 @@ Or more related to a DCC (eg. *Maya*):
 
 1. **ADD**: All meshes in scene
 2. **REMOVE**: Hidden nodes from current selection.
-3. **ADD**: All nodes with tagged as "force publish"
+3. **ADD**: All nodes with tagged as "force pyblish"
 
 ## Selection Type
 It's hard to define a single type of Selection that fits all publishing situations and especially hard (if not impossible) to support multiple applications. Therefore we introduce a **type** of selection to be configured combined with proprietary Selectors.
@@ -21,7 +21,7 @@ The above exmaples would respectively be related to a *FileSelection* and a *May
 The user is free and encouraged to implement custom Selection types and Selectors when required (eg. to add support for another application).
 
 ### Adding a new Selection type
-Creating a new type is the first step to introducing *publish* to a new application. The Selection type you'll define describes a singular way to how you want to access data throughout the validation and extraction components you create that go along with it.
+Creating a new type is the first step to introducing *pyblish* to a new application. The Selection type you'll define describes a singular way to how you want to access data throughout the validation and extraction components you create that go along with it.
 
 All you need to do is inherit from Selection and define your type. The core functionality of a Selection class operates just like a [python set](https://docs.python.org/2/library/sets.html) (it's secretly a subclass of *set*!). We inherit from set because we consider the data to consist of uniquely identifyable resources.
 

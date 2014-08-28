@@ -1,6 +1,6 @@
 [[/images/style.jpg]]
 
-Publish facilitates a few contrasting methods of working in production.
+Pyblish facilitates a few contrasting methods of working in production.
 
 ```bash
 # Legend
@@ -17,7 +17,7 @@ Publish facilitates a few contrasting methods of working in production.
 
 ### Overview
 
-In feature film, there is a very large amount of divide-and-conquer of resources - heads are literally separated from their bodies. In commercial work however, it is possible to spend the entirety of a project within a single application, such as Autodesk Maya, and as such not require various output formats or conversions between software. Neither is it uncommon for a project in visualisation to spend the entirety of their time working on a single image. Publish must facilitate for these concerns.
+In feature film, there is a very large amount of divide-and-conquer of resources - heads are literally separated from their bodies. In commercial work however, it is possible to spend the entirety of a project within a single application, such as Autodesk Maya, and as such not require various output formats or conversions between software. Neither is it uncommon for a project in visualisation to spend the entirety of their time working on a single image. Pyblish must facilitate for these concerns.
 
 ##### Feature film
 
@@ -48,7 +48,7 @@ For reference, here are the following supported styles of working. Styles are no
     spiderman/
         scenes/
            my_scene_v001.ma
-        publishes/
+        pyblishes/
            v001/
 ```
 
@@ -65,7 +65,7 @@ This style is suited for when a project consists of a single asset or an equally
         maya/
             scenes/
                 Peter/
-            published/
+            pyblished/
                 Peter/
                     v001/
 ```
@@ -81,11 +81,11 @@ In [monolithic](#monolithic), data is restricted to the confines of a single WOR
         assets/
             characters/
                 Peter/
-        published/
+        pyblished/
             Peter/  # Peter exists in two branches
 ```
 
-A branched development style is valid, yet more difficult to customise and encapsulate due to the fact that no relation exists between your working directory and the directory in which you store published resources. The relation will have to be made explicit and out-of-band.
+A branched development style is valid, yet more difficult to customise and encapsulate due to the fact that no relation exists between your working directory and the directory in which you store pyblished resources. The relation will have to be made explicit and out-of-band.
 
 ```python
 >>> workspace_path = os.getcwd()
@@ -93,6 +93,6 @@ A branched development style is valid, yet more difficult to customise and encap
 >>> intersection_path = workspace_path
 >>> for i in xrange(3):
 ...     intersection_path = os.path.dirname(intersection_path)
->>> # Compose published path (by convention)
->>> publish_path = os.path.join(intersection_path, 'published')
+>>> # Compose pyblished path (by convention)
+>>> pyblish_path = os.path.join(intersection_path, 'pyblished')
 ```

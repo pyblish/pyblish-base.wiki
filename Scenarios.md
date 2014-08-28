@@ -15,7 +15,7 @@ to commit his work for review by peers.
 
 ```bash
 # Publishing multiple INSTANCES
-2.1: User configures INSTANCES to be published
+2.1: User configures INSTANCES to be pyblished
 2.2: User runs APP
-2.3: User publishes
+2.3: User pyblishes
 ```

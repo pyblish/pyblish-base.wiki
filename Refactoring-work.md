@@ -2,7 +2,7 @@ Hi all,
 
 Today I'm going to be laying forth some changes to the layout of our code in an effort to simplify and make room for our upcoming GUI development.
 
-https://github.com/mottosso/publish
+https://github.com/mottosso/pyblish
 
 Here are some highlights (click to jump down).
 
@@ -19,7 +19,7 @@ Here are some highlights (click to jump down).
 
 Borrowed from web-development terminology and inspired by [the limetext repo][limetext], the top-most layout looks like this
 
-- [ ] ![folder][] publish
+- [ ] ![folder][] pyblish
  - [ ] ![folder][] backend
  - [ ] ![folder][] frontend
  - [ ] ![folder][] vendor
@@ -46,7 +46,7 @@ The goal is for `frontend` to have access to everything `backend`, but not the o
          ^           |
   _______|___________|_____
  |                         |
- |        publish          |
+ |        pyblish          |
  |_________________________|
 ```
 
@@ -81,7 +81,7 @@ We can instead make `process()` into a generator.
 
 >>> instance, error = next(generator)  # Process only the first instance
 >>> print instance
-Instance('publish_SEL')
+Instance('pyblish_SEL')
 >>> print error  # Did anything go wrong?
 None
 >>> # All is good!
@@ -145,30 +145,30 @@ After some thought, it became clear to me that most everything in these two modu
  - [ ] ![file][] ~~domain.py~~
  - [ ] ![file][] plugin.py
 
-The number of import statements went down, encapsulation went up and implementing a plugin has been reduced to merely importing `publish.plugin`.
+The number of import statements went down, encapsulation went up and implementing a plugin has been reduced to merely importing `pyblish.plugin`.
 
 Not  to mention getting rid of the ambiguity of the two terms "domain" and "abstract".
 
 # Separated integration and resources
 
-I'd like to propose keeping a *main* repo for Publish clean of host dependencies, and instead store those within separate repositories, like this:
+I'd like to propose keeping a *main* repo for Pyblish clean of host dependencies, and instead store those within separate repositories, like this:
 
-- [ ] [publish-maya](https://github.com/abstractfactory/publish-maya)
-- [ ] [publish-nuke](https://github.com/abstractfactory/publish-nuke)
-- [ ] [publish-houdini](https://github.com/abstractfactory/publish-houdini)
+- [ ] [pyblish-maya](https://github.com/abstractfactory/pyblish-maya)
+- [ ] [pyblish-nuke](https://github.com/abstractfactory/pyblish-nuke)
+- [ ] [pyblish-houdini](https://github.com/abstractfactory/pyblish-houdini)
 
 This way, we do not only allow ourselves a clean codebase that is easier to understand and develop, especially for those without access to all of our supported hosts, but it also lets us maintain separate issues and documentation and wiki for each host, along with isolating developers only interested in particular hosts.
 
-As this does introduce a change in the high-level interface for Publish as a whole, you must therefore:
+As this does introduce a change in the high-level interface for Pyblish as a whole, you must therefore:
 
-1. Pull [publish-maya][maya]
+1. Pull [pyblish-maya][maya]
 2. Update your PYTHONPATH
 
-Down the line, their installation would follow Publish, allowing users to only install for hosts they are interested in.
+Down the line, their installation would follow Pyblish, allowing users to only install for hosts they are interested in.
 
 ```bash
-$ pip install pypublish
-$ pip install pypublish-maya
+$ pip install pypyblish
+$ pip install pypyblish-maya
 ```
 
 At the end of the day, this will allow us to better focus our efforts in integrating various hosts along with keeping our main efforts isolated and independent.
@@ -183,15 +183,15 @@ In addition to changes, there are some additions as well.
 
 #### Travis
 
-[![Build Status](https://travis-ci.org/mottosso/publish.svg?branch=master)](https://travis-ci.org/mottosso/publish)
+[![Build Status](https://travis-ci.org/mottosso/pyblish.svg?branch=master)](https://travis-ci.org/mottosso/pyblish)
 
-Travis is a web-service that will run upon each push to the main repository. It will run all of our tests along with installing Publish from PyPI. If it succeeds, it will highlight our "badge" and pass along coverage information to coveralls.
+Travis is a web-service that will run upon each push to the main repository. It will run all of our tests along with installing Pyblish from PyPI. If it succeeds, it will highlight our "badge" and pass along coverage information to coveralls.
 
 #### Coveralls
 
-[![Coverage Status](https://coveralls.io/repos/mottosso/publish/badge.png?branch=master)](https://coveralls.io/r/mottosso/publish?branch=master)
+[![Coverage Status](https://coveralls.io/repos/mottosso/pyblish/badge.png?branch=master)](https://coveralls.io/r/mottosso/pyblish?branch=master)
 
-[coverage.py][] is a module that checks how much of our code is being touched by our tests. E.g. if a tests runs `publish.main.publish_all`, then those lines of code will be considered *covered*. So it goes for every single line that we make.
+[coverage.py][] is a module that checks how much of our code is being touched by our tests. E.g. if a tests runs `pyblish.main.pyblish_all`, then those lines of code will be considered *covered*. So it goes for every single line that we make.
 
 We should strive to have tests that touch at least every part of our code *once*. Some parts will be touched multiple times, and that is fine (it won't be considered *more covered* or anything).
 
@@ -203,7 +203,7 @@ We should strive to have tests that touch at least every part of our code *once*
 
 Preliminary documentation has been uploaded to ReadTheDocs.
 
-- [publish.readthedocs.org](http://publish.readthedocs.org)
+- [pyblish.readthedocs.org](http://pyblish.readthedocs.org)
 
 If you've wondered about the particular style with which I usually comment my code, this is the reason. The style is called [Napoleon][] is and the one I recommend using. By following this, or any, convention, ReadTheDocs, or more exactly [sphinx][] can make assumptions about our doc-strings so as to better populate the automated documentation, such as formatting arguments and return-values of methods or classes.
 
@@ -234,11 +234,11 @@ These are some quite big changes, but hopefully for the better. Take a few momen
 
 Some minor changes, #44 as been addressed and properties are now back to how they were before.
 
-[docs]: https://github.com/mottosso/publish/tree/master/docs
+[docs]: https://github.com/mottosso/pyblish/tree/master/docs
 [Napoleon]: http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html
 [sphinx]: http://sphinx-doc.org/
 [coverage.py]: http://nedbatchelder.com/code/coverage/
-[maya]: https://github.com/abstractfactory/publish-maya
+[maya]: https://github.com/abstractfactory/pyblish-maya
 [limetext]: https://github.com/limetext/lime
 [folder]: https://cloud.githubusercontent.com/assets/2152766/4022925/ead80d90-2b65-11e4-812c-64ce9e8be076.png
 [file]: https://cloud.githubusercontent.com/assets/2152766/4022926/00cc3568-2b66-11e4-877f-375f46581d6e.png

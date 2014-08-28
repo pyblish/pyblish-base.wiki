@@ -1,11 +1,11 @@
 [[/images/requirements.png]]
 
-High-level design requirements of Publish.
+High-level design requirements of Pyblish.
 
 - [x] `REQ01` [RESOURCE MAY be validated][`REQ01`]
 - [ ] `REQ02` [POSITIONING MUST be configurable][`REQ02`]
 - [ ] `REQ03` [INSTANCE MAY be validated individually][`REQ03`]
-- [ ] `REQ04` [INSTANCE MAY be configured prior to being published][`REQ04`]
+- [ ] `REQ04` [INSTANCE MAY be configured prior to being pyblished][`REQ04`]
 - [ ] `REQ05` [CONFORM MUST be configurable][`REQ05`]
 - [ ] `REQ06` [APP MUST run as separate process][`REQ06`]
 - [ ] `REQ07` [APP MUST run under Python 2.7][`REQ07`]
@@ -14,7 +14,7 @@ High-level design requirements of Publish.
 - [x] `REQ10` [APP MUST support arbitrary sources of selection][`REQ10`]
 - [ ] `REQ11` [APP MAY be used as a command-line interface][`REQ11`]
 - [x] `REQ12` [APP MAY be used as a Python library][`REQ12`]
-- [ ] `REQ13` [Working file MAY be partially published.][`REQ13`]
+- [ ] `REQ13` [Working file MAY be partially pyblished.][`REQ13`]
 - [ ] `REQ14` [APP MUST be installable via pip][`REQ14`]
 - [x] `REQ15` [Extraction must be configurable][`REQ15`]
 - [x] `REQ16` [PLUGIN must be editable whilst host is running (hot-swapping)][`REQ16`]
@@ -52,20 +52,20 @@ INSTANCES MAY pass through validations, prior to being extracted and conformed. 
 Positioning means to move files from one location to another. Typically this means from the local file-system onto a shared resource. Positioning MUST be configurable in that it may facilitate multiple end-points; e.g. arbitrary absolute paths.
 
 ```bash
-/home/user/.workspace/tmp_publish_maya_fd35fs31.ma -> /server/published/Asset1.ma
+/home/user/.workspace/tmp_pyblish_maya_fd35fs31.ma -> /server/pyblished/Asset1.ma
 ```
 
 ### `REQ03`
 
 **Selective validation**
 
-USER may choose to validate individual instances on-demand. A typical use-case may be to validate only certain INSTANCES prior to being ready to publish a larger set of INSTANCES, so as to divide-and-conquer the number of steps needed to fix an entire scene.
+USER may choose to validate individual instances on-demand. A typical use-case may be to validate only certain INSTANCES prior to being ready to pyblish a larger set of INSTANCES, so as to divide-and-conquer the number of steps needed to fix an entire scene.
 
 ### `REQ04`
 
 **Instance configuration**
 
-What and how to publish is determined prior to launching Publish. This is so that settings remain persistent across sessions and persist on a per-instance basis. The alternative to this approach is for the tool to remember settings.
+What and how to pyblish is determined prior to launching Pyblish. This is so that settings remain persistent across sessions and persist on a per-instance basis. The alternative to this approach is for the tool to remember settings.
 
 ### `REQ05`
 
@@ -77,7 +77,7 @@ Conform includes POSITIONING and TRANSFORMATION. Allow USER to configure where R
 
 **Inter-process communication**
 
-One of the goals of Publish is to facilitate its use in a multitude of software, with as little customisation made per host as possible. That is why it will run in a separate process, communicating with hosts over TCP/IP using the ZeroMQ library.
+One of the goals of Pyblish is to facilitate its use in a multitude of software, with as little customisation made per host as possible. That is why it will run in a separate process, communicating with hosts over TCP/IP using the ZeroMQ library.
 
 See also [ZeroMQ](http://zeromq.org)
 
@@ -91,7 +91,7 @@ Other versions may be supported as well, but this remains the only requirement a
 
 **Sources of selection**
 
-[Selection](selection) = determining what to publish and how to publish it. In the case of Autodesk Maya, selection may take the form of selection sets and attached attributes for identification of instances and configuration respectively. However the exact method of selecting and configuring instances MUST remain configurable.
+[Selection](selection) = determining what to pyblish and how to pyblish it. In the case of Autodesk Maya, selection may take the form of selection sets and attached attributes for identification of instances and configuration respectively. However the exact method of selecting and configuring instances MUST remain configurable.
 
 ```python
 # Example
@@ -127,15 +127,15 @@ For batch, distribution or testing.
 
 ```bash
 # Batch
-$ publish my_working_file.ma
-$ publish my_other_working_file.ma
+$ pyblish my_working_file.ma
+$ pyblish my_other_working_file.ma
 
 # Distribution
-$ send {'command': 'publish', 'path': '/path/to/my_working_file.ma'}
+$ send {'command': 'pyblish', 'path': '/path/to/my_working_file.ma'}
 
 # Testing
-$ publish my_working_file.ma --test
-Result /publishes/140802_1134_4265
+$ pyblish my_working_file.ma --test
+Result /pyblishes/140802_1134_4265
 ```
 
 ### `REQ12`
@@ -144,19 +144,19 @@ Result /publishes/140802_1134_4265
 
 ```python
 # Example
->>> selection = publish.parse_selection()
->>> valid = publish.validate(selection)
+>>> selection = pyblish.parse_selection()
+>>> valid = pyblish.validate(selection)
 >>> if valid:
-...     extracted = publish.extract(selection)
-...     publish.conform(extracted)
+...     extracted = pyblish.extract(selection)
+...     pyblish.conform(extracted)
 
 # Convenience
->>> publish.publish()
+>>> pyblish.pyblish()
 ```
 
 ### `REQ13`
 
-**Partial publish**
+**Partial pyblish**
 
 In cases where a resource is ready for use but not complete, some contents of a working file may not yet be ready for public exposure but make sense to persist in a working file during development. The idea is to allow there to be a mess, at the Artists/TDs discretion, as long as the output is clean. The alternative is to enforce that a working file is clean prior to publishing, which may cause temporary files to be written out in the process as a means of keeping work-in-progress content in his scene.
 
@@ -166,7 +166,7 @@ In cases where a resource is ready for use but not complete, some contents of a 
 
 ```bash
 # Example
-$ pip install publish
+$ pip install pyblish
 ```
 
 ### `REQ15`

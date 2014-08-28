@@ -29,9 +29,9 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Namespace Packages](namespace-packages)
 - [Examples](examples)
 - [Integrations](integrations)
- - [Publish for Asana](publish-for-asana)
- - [Publish for Git](publish-for-git)
- - [Publish for Maya](publish-for-maya)
+ - [Pyblish for Asana](pyblish-for-asana)
+ - [Pyblish for Git](pyblish-for-git)
+ - [Pyblish for Maya](pyblish-for-maya)
 - [Contributing](contributing)
 - [FAQ](faq)
 - [Glossary](glossary)
@@ -39,7 +39,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Community**
 
 - [tech-artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091)
-- [gamedev.net](http://www.gamedev.net/topic/659366-publish-an-open-source-pipeline-tool/)
+- [gamedev.net](http://www.gamedev.net/topic/659366-pyblish-an-open-source-pipeline-tool/)
 - [python-inside-maya](https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs)
 - [Conversation](conversation)
  - [Robert Kist](robert-kist)

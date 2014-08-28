@@ -20,7 +20,7 @@ Definitions for specific uses of words found throughout this Wiki.
 > Means mandatory
 
 ##### APP
-> Publish, the application
+> Pyblish, the application
 
 ##### SELECTION
 > Part of publishing process

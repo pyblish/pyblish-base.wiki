@@ -5,7 +5,7 @@
 #   ASSET:     specialisation of resource, e.g. character, vehicle, rig
 #   PHASE:     development stage
 #   HOST:      source application; e.g. Maya, Houdini
-#   APP:       the Publish tool/software/application
+#   APP:       the Pyblish tool/software/application
 
 # Language
 #   MUST:      denotes a mandatory action or implementation

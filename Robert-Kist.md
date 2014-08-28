@@ -9,7 +9,7 @@ As TheMaxx says, plugin driven is the way to go. We have a similar tool, based o
 However we found that users use the tool in both ways described above. Because they use them in different scenarios.
 Scenario 1: the artist just wants to finish up an asset and fix errors one by one. In this case running all the checks is not always useful, especially if your checking process takes long (i.e. longer than 30 seconds!). Artists prefer a quick tool where they can check-fix-check-fix-check-fix until they fixed all the errors.
 
-Scenario 2 occurs when submitting assets for review, delivery, publish or any other workflow milestones. In this case the check is mandatory, and it must take as long as it takes. Having a "check farm", like some clients do, can be useful. Also ensure you have an override mechanism. Especially in games there are often exceptions, but they must be okay-ed by a higher authority.
+Scenario 2 occurs when submitting assets for review, delivery, pyblish or any other workflow milestones. In this case the check is mandatory, and it must take as long as it takes. Having a "check farm", like some clients do, can be useful. Also ensure you have an override mechanism. Especially in games there are often exceptions, but they must be okay-ed by a higher authority.
 
 We also find it useful to have "fix" buttons that try to automatically fix errors. However checking itself should just do that: check. But never fix, unless the user approves.
 Having documentation available how to fix reported errors is also very important. People also need to be able to view checklists, so they understand, what to do and what not to do while working. We also have a function to select the asset and the problem (e.g. select verts, polies, etc.)

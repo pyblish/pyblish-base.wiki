@@ -10,7 +10,7 @@ workspace/
         ...
         scene_file_v082.ma
         scene_file_v083.ma
-    published/
+    pyblished/
         ...
         140801_1823_1734/
             140801_1823_1734.ma

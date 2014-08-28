@@ -14,7 +14,7 @@ Also [*Depends*](http://www.dependsworkflow.net/) seems to make good use of a no
 
 ###Workflow
 
-To set up *Publish* for your new publishing situation you'll have to define the *Graph* that'll be run to *Select, Validate and Extract*. For example this could be a simplified situation:
+To set up *Pyblish* for your new publishing situation you'll have to define the *Graph* that'll be run to *Select, Validate and Extract*. For example this could be a simplified situation:
 
 | Graph |
 | -------------- |
