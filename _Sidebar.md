@@ -4,7 +4,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [What is publishing?](what-is-publishing)
 - [Scope](scope)
-- [Types](types)
 - [Requirements](Requirements)
 - [Features](features)
 - [Assumptions](assumptions)
