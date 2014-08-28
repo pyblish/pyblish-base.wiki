@@ -2,15 +2,6 @@
 
 Pyblish is developed in a [test-driven development][tdd] style. As such, for each major aspect of Pyblish, one or more tests are constructed prior to starting any development. When development finishes, tests are expected to run.
 
-- Current tests
- - [Publishing a model][model]
- - [Publishing a rig][rig]
- - [Publishing a shot][shot]
-
-[model]: https://github.com/abstractfactory/pyblish/tree/master/resources/tests/full/individual_asset_test
-[rig]: https://github.com/abstractfactory/pyblish/tree/master/resources/tests/full/associated_assets_test
-[shot]: https://github.com/abstractfactory/pyblish/tree/master/resources/tests/full/individual_shot_test
-
 ### What is a test?
 
 A test is meant to be a plausible scenario, captured in the form of a WORKSPACE. The idea is for Pyblish to be successfully run within any test. Tests are expected to highlight expected behaviour much faster than an implementation.
