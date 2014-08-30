@@ -14,8 +14,8 @@ High-level design requirements of Pyblish.
 - [x] `REQ10` [APP MUST support arbitrary sources of selection][`REQ10`]
 - [ ] `REQ11` [APP MAY be used as a command-line interface][`REQ11`]
 - [x] `REQ12` [APP MAY be used as a Python library][`REQ12`]
-- [ ] `REQ13` [Working file MAY be partially pyblished.][`REQ13`]
-- [ ] `REQ14` [APP MUST be installable via pip][`REQ14`]
+- [x] `REQ13` [Working file MAY be partially pyblished.][`REQ13`]
+- [x] `REQ14` [APP MUST be installable via pip][`REQ14`]
 - [x] `REQ15` [Extraction must be configurable][`REQ15`]
 - [x] `REQ16` [PLUGIN must be editable whilst host is running (hot-swapping)][`REQ16`]
 
