@@ -3,10 +3,10 @@
 High-level design requirements of Pyblish.
 
 - [x] `REQ01` [RESOURCE MAY be validated][`REQ01`]
-- [ ] `REQ02` [POSITIONING MUST be configurable][`REQ02`]
+- [x] `REQ02` [POSITIONING MUST be configurable][`REQ02`]
 - [ ] `REQ03` [INSTANCE MAY be validated individually][`REQ03`]
-- [ ] `REQ04` [INSTANCE MAY be configured prior to being pyblished][`REQ04`]
-- [ ] `REQ05` [CONFORM MUST be configurable][`REQ05`]
+- [x] `REQ04` [INSTANCE MAY be configured prior to being pyblished][`REQ04`]
+- [x] `REQ05` [CONFORM MUST be configurable][`REQ05`]
 - [ ] `REQ06` [APP MUST run as separate process][`REQ06`]
 - [ ] `REQ07` [APP MUST run under Python 2.7][`REQ07`]
 - [ ] `REQ08` [APP MUST run under PyQt5.x][`REQ08`]
