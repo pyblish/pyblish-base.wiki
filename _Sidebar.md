@@ -26,7 +26,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Object Model](object-model)
  - [Configuration](configuration)
  - [Flow Graph](flow-graph)
-- [Examples](examples)
 - [Integrations](integrations)
  - [Pyblish for Asana](pyblish-for-asana)
  - [Pyblish for Git](pyblish-for-git)
