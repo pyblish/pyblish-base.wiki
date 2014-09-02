@@ -30,6 +30,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
  - [Pyblish for Asana](pyblish-for-asana)
  - [Pyblish for Git](pyblish-for-git)
  - [Pyblish for Maya](pyblish-for-maya)
+ - [Pyblish with OM](pyblish-with-open-metadata)
 - [Contributing](contributing)
 - [FAQ](faq)
 - [Glossary](glossary)
