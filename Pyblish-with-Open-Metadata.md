@@ -4,8 +4,8 @@ Open Metadata is a decentralised, pure-Python metadata storage library. It enabl
 
 # The Problem
 
-No asset is an island. Along with every export from any host, a number of data-points may naturally be associated. Such as whom made the export, at what time the export was made along with its intent. Additional data may also be extracted so as to eliminate dependencies from binaries - such as frame ranges, camera exposure and focal length and contained assets.
+No asset is an island. Along with every publish, a number of data-points may be naturally associated. Such as whom made the publish, at what time the publish was made along with its intent in the form of a comment. Additional data may also be extracted so as to eliminate dependencies from binaries - such as frame ranges, camera exposure, transformation, and focal length and contained assets within the scene.
 
 # Architecture
 
-Integration take the form of Conform plugins. After each successfully extracted instance will get its associated data persisted onto disk along with the publish.
+Integration takes the form of Conform plugins. After each successfully extracted instance will get its associated data persisted onto disk along with the publish.
