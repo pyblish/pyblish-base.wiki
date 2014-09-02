@@ -88,6 +88,6 @@ These data members are assumed and included.
 | Data                  | Description
 |-----------------------|-------------------------------------------
 | current_file          | Current working file
-| workspace             | Higher-level directory of current file
+| workspace_dir         | Higher-level directory of current file
 | user                  | Currently logged on user
 | cwd                   | Current working directory (of Python interpreter)
