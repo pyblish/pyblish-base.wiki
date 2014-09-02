@@ -2,9 +2,24 @@ Safe-keeping a few responses from Robert Kist at Tech-artists.org.
 
 http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development/page3
 
+Points:
+
+1. Artists prefer a quick test-fix-test-fix tool
+2. Final submissions may take long and that's ok, they are mandatory.
+3. Checking should never automatically fix, fix should be a separate, voluntary process.
+
 ---
 
-As TheMaxx says, plugin driven is the way to go. We have a similar tool, based on Python with runs modularized checks in Max and Maya, and then records them in a DB. We've been using this for a few years now and it works very well. 
+**TheMaxx**: We have a scene validation tool that is plugin driven, so we can add new tests simply by creating a class and the tool will pick it up. As mentioned, it simply reports all errors instead of stopping at the first. It also keep track of what object or sub-object had the issue so the user can click the error line and it selects the object. There is also a repair tool that follows this same design, except it is aimed at things it can actually fix, e.g. construction history.
+
+We have a third tool for organizing scenes, e.g. naming, layers, grouping, etc. This one is tricky and can be slow on large scenes. We have defined some very specific and sometimes illogical rules for how things are organized in the scene.
+
+The reason we split these up is that some operations can be slow on large scenes or completely unnecessary.
+
+
+I did have a question, how is any of this going to be useful outside of maya? or max? or whatever? To do any meaningful checks on the content, you're going to need to be within the app in some fashion.
+
+**Robert Kist**: As TheMaxx says, plugin driven is the way to go. We have a similar tool, based on Python with runs modularized checks in Max and Maya, and then records them in a DB. We've been using this for a few years now and it works very well. 
 
 However we found that users use the tool in both ways described above. Because they use them in different scenarios.
 Scenario 1: the artist just wants to finish up an asset and fix errors one by one. In this case running all the checks is not always useful, especially if your checking process takes long (i.e. longer than 30 seconds!). Artists prefer a quick tool where they can check-fix-check-fix-check-fix until they fixed all the errors.
