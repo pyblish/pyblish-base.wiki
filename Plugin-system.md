@@ -68,3 +68,26 @@ Conforms = ^conform_.*\.py$
 ## Incompatible plug-ins
 
 Some plug-ins may use modules only available within a host; such as the `maya.cmds` of Autodesk Maya. These are simply discarded upon discovery. Another reason for discarding a plug-in may be due to an incompatible or incomplete interface.
+
+## Attributes
+
+Some attributes are included and assumed throughout plugins.
+
+| Attribute             | Description
+|-----------------------|------------------------------------------
+| family
+| hosts
+| version
+| requires
+
+
+## Data
+
+These data members are assumed and included.
+
+| Data                  | Description
+|-----------------------|-------------------------------------------
+| current_file          | Current working file
+| workspace             | Higher-level directory of current file
+| user                  | Currently logged on user
+| cwd                   | Current working directory (of Python interpreter)
