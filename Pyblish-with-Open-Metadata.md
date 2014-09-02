@@ -4,7 +4,9 @@ Open Metadata is a decentralised, pure-Python metadata storage library. It enabl
 
 # The Problem
 
-No asset is an island. Along with every publish, a number of data-points may be naturally associated. Such as whom made the publish, at what time the publish was made along with its intent in the form of a comment. Additional data may also be extracted so as to eliminate dependencies from binaries - such as frame ranges, camera exposure, transformation, and focal length and contained assets within the scene.
+No asset is an island. Along with every publish, a number of data-points may be naturally associated. Such as whom made the publish, at what time the publish was made along with its intent in the form of a comment. 
+
+Additional data may also be extracted so as to eliminate dependencies from binaries - such as frame ranges, camera exposure, transformation, and focal length and contained assets within the scene.
 
 # Architecture
 
