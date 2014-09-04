@@ -23,4 +23,4 @@ workspace/
 
 ```
 
-#### [Next: Conform >>](conform)
+#### [[Next: Conform >>|conform]]

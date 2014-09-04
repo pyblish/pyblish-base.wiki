@@ -4,11 +4,11 @@
 
 Feature film-strength quality assurance for content; built for platform, software and language agnosticism. Free, community-driven and licensed under LGPLv3.
 
-- [Development Status](development-status)
-- [Development Scope](scope)
-- [Use-case](use-case)
-- [Technology](technology)
-- [Get involved](contributing)
+- [[Development Status|development-status]]
+- [[Development Scope|scope]]
+- [[Use-case|use-case]]
+- [[Technology|technology]]
+- [[Get involved|contributing]]
 
 We've also just recently popped open a Google Group especially for Pyblish, so if you have any questions, suggestions or feedback this is the place to go. Otherwise, you're very welcome to keep posting on Tech-Artist.org.
 
@@ -27,4 +27,4 @@ We've also just recently popped open a Google Group especially for Pyblish, so i
 - [tokejepsen](https://github.com/tokejepsen)
 - [bigroy](https://github.com/bigroy)
 
-#### [Next: What is publishing? >>](what-is-publishing)
+#### [[Next: What is publishing? >>|what-is-publishing]]

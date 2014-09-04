@@ -6,7 +6,7 @@ Plug-ins are minimal implementations of abstract classes provided by Pyblish. Ea
  - [Architecture](#architecture)
  - [Incompatible plug-ins](#incompatible-plug-ins)
 
-Here is a [Yapsy evaluation](yapsy), a plugin framework for Python.
+Here is a [[Yapsy evaluation|yapsy]], a plugin framework for Python.
 
 # Overview
 

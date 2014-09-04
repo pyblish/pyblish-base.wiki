@@ -11,7 +11,7 @@ With Pyblish, these faults can be caught and remedied before it has a chance to 
 1. Ensure that no faults are present in output.
 1. Help artists position content where it belong within a pipeline.
 1. Automate the way in which content is extracted from Maya.
-1. Notify others of changes or updates to content via third-party integrations such as [Asana](pyblish-for-asana).
+1. Notify others of changes or updates to content via third-party integrations such as [[Asana|pyblish-for-asana]].
 
 # Architecture
 

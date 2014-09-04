@@ -2,10 +2,10 @@
 
 Resources pass through four stages; selection, validation, extraction and conform.
 
-- [Selection](selection)
-- [Validation](validation)
-- [Extraction](extraction)
-- [Conform](conform)
+- [[Selection|selection]]
+- [[Validation|validation]]
+- [[Extraction|extraction]]
+- [[Conform|conform]]
 
 The process may look something like this.
 
