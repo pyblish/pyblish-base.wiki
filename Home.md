@@ -10,8 +10,9 @@ Feature film-strength quality assurance for content; built for platform, softwar
 - [Technology](technology)
 - [Get involved](contributing)
 
-Until we've got a dedicated forum/mailing list, we invite you to our post on Tech-artists where we interact with other artists and developers.
+We've also just recently popped open a Google Group especially for Pyblish, so if you have any questions, suggestions or feedback this is the place to go. Otherwise, you're very welcome to keep posting on Tech-Artist.org.
 
+- [Usergroup](https://groups.google.com/forum/#!forum/pyblish)
 - [Tech-Artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development)
 
 ##### Contributors
@@ -26,4 +27,4 @@ Until we've got a dedicated forum/mailing list, we invite you to our post on Tec
 - [tokejepsen](https://github.com/tokejepsen)
 - [bigroy](https://github.com/bigroy)
 
-#### [[Next: What is publishing? >>|what-is-publishing]]
+#### [Next: What is publishing? >>](what-is-publishing)
