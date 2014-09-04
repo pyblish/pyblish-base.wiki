@@ -25,7 +25,7 @@ You can reach the project manager here: marcus@abstractfactory. Otherwise, you a
 
 If you're interested in working with us or any open-source project, read this book! It's free!
 
-[![](https://dl.dropbox.com/s/etr1c2tp3menyst/producingoss.gif)][producingoss]
+[[[/images/producingoss.gif]]][producingoss]
 
 - See also [Producing OSS][producingoss]
 
