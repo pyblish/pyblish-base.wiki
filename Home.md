@@ -26,4 +26,4 @@ Until we've got a dedicated forum/mailing list, we invite you to our post on Tec
 - [tokejepsen](https://github.com/tokejepsen)
 - [bigroy](https://github.com/bigroy)
 
-#### [Next: What is publishing? >>](what-is-publishing)
+#### [[Next: What is publishing? >>|what-is-publishing]]
