@@ -39,10 +39,10 @@ $ git clone https://github.com/abstractfactory/pyblish-maya.git
 
 And again, append this path to your PYTHONPATH as well. In addition, append the inner directory `pythonpath` as well. This is what will append a file-menu item to your Maya File menu so that you can publish.
 
-```cmd
+```bash
 # For example
-$ setx PYTHONPATH=%PYTHONPATH%;c:/github\pyblish-maya
-$ setx PYTHONPATH=%PYTHONPATH%;c:/github\pyblish-maya/pyblish_maya/pythonpath
+$ setx PYTHONPATH=%PYTHONPATH%;c:/github/pyblish-maya
+$ setx PYTHONPATH=%PYTHONPATH%;c:/github/pyblish-maya/pyblish_maya/pythonpath
 ```
 
 # Testing things out
@@ -54,15 +54,15 @@ Congrats! Your developer environment is now complete and we can test things out.
 The next step is to run the included test scene. Within Maya, browse to:
 
 ```bash
-c:\github\pyblish-maya\tests\multiple_selection_test\maya
+c:/github/pyblish-maya/tests/multiple_selection_test/maya
 ```
 
-And open up `scenes\v001.ma`
+And open up `scenes/v001.ma`
 
 In the scene, you'll find a low-res character. This is Peter. We'll be publishing Peter, but the first thing you'll need to do is go to your File menu and set your project to:
 
 ```bash
-c:\github\pyblish-maya\tests\multiple_selection_test\maya
+c:/github/pyblish-maya/tests\multiple_selection_test/maya
 ```
 
 And finally, File -> Publish.
@@ -72,7 +72,7 @@ And finally, File -> Publish.
 At this point, you should have a published Peter in your project. Have a look at:
 
 ```bash
-c:\github\pyblish-maya\tests\multiple_selection_test\maya\published
+c:/github/pyblish-maya/tests/multiple_selection_test/maya/published
 ```
 
 It will use the current date and the name of the instance to position the output of your publish. But how does it know to do this? And why does it need to publish onto your project? How can that work with applications that doesn't have a definition of "project" the same way that Maya does?
@@ -87,10 +87,10 @@ Extractors do the heavy lifting of actually exporting information from an applic
 
 ```bash
 # For example, if you are working in a file here
-c:\projects\spiderman\my_working_file.ma
+c:/projects/spiderman/my_working_file.ma
 
 # Then published files may end up here
-c:\projecta\spiderman\published\my_publish.ma
+c:/projects/spiderman/published/my_publish.ma
 ```
 
 This is because Extractors doesn't know any better. Their sole responsibility is to successfully get information out of an application and onto disk. "Then how do I get files to where I want them?" you may ask.
