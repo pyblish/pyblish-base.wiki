@@ -8,7 +8,7 @@ Before we start, here's what you'll need:
 
 Via the command-line, browse to a directory in which you'd like to install Pyblish and run the following command:
 
-```
+```bash
 $ cd github
 $ git clone https://github.com/abstractfactory/pyblish.git
 ```
@@ -17,14 +17,14 @@ Typically, when installing a Python library it would appear together with your o
 
 ```bash
 # For example
-c:\Python27\Lib\site-packages\pyblish
+c:/Python27/Lib/site-packages/pyblish
 ```
 
 But since this is the developer installation of Pyblish, we'll have to expose the library on our own. To do this, append the repository you just downloaded above to your PYTHONPATH environment variable. If you haven't got a PYTHONPATH variable, simply create one.
 
 ```bash
 # For example
-$ setx PYTHONPATH=%PYTHONPATH%;c:\github\pyblish
+$ setx PYTHONPATH=%PYTHONPATH%;c:/github/pyblish
 ```
 
 > For help with adding environment variables on Windows, see here: http://www.computerhope.com/issues/ch000549.htm
@@ -39,10 +39,10 @@ $ git clone https://github.com/abstractfactory/pyblish-maya.git
 
 And again, append this path to your PYTHONPATH as well. In addition, append the inner directory `pythonpath` as well. This is what will append a file-menu item to your Maya File menu so that you can publish.
 
-```bash
+```cmd
 # For example
-$ setx PYTHONPATH=%PYTHONPATH%;c:\github\pyblish-maya
-$ setx PYTHONPATH=%PYTHONPATH%;c:\github\pyblish-maya\pyblish_maya\pythonpath
+$ setx PYTHONPATH=%PYTHONPATH%;c:/github\pyblish-maya
+$ setx PYTHONPATH=%PYTHONPATH%;c:/github\pyblish-maya/pyblish_maya/pythonpath
 ```
 
 # Testing things out
