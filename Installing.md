@@ -4,7 +4,7 @@ Before we start, here's what you'll need:
 - Python 2.7
 - Git
 
-### Installing Pyblish
+# Installing Pyblish
 
 Via the command-line, browse to a directory in which you'd like to install Pyblish and run the following command:
 
