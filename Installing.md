@@ -67,7 +67,7 @@ c:\github\pyblish-maya\tests\multiple_selection_test\maya
 
 And finally, File -> Publish.
 
-### Breaking it down
+# Breaking it down
 
 At this point, you should have a published Peter in your project. Have a look at:
 
