@@ -21,6 +21,19 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 > If this isn't the results you've got, head on over to [[Troubleshooting|end-user-troubleshooting]] and we'll try and get things sorted.
 
+For a gold start, run the included test-suite.
+
+```cmd
+$ cd c:\Python27\Lib\site-packages\pyblish
+$ python -m pyblish.vendor.nose --verbose --exclude=vendor --with-doctest
+The data() interface works ... ok
+Config works as expected ... ok
+Main interface works ... ok
+...
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.071s
+```
 # Integrations
 
 You've just installed Pyblish, but Pyblish isn't much without any of its integrations. Head on over to our Autodesk Maya integration for further instructions on how to get setup.
