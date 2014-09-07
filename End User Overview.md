@@ -1,4 +1,4 @@
-> Pyblish is a feature film-strength quality assurance framework for content. You use it to increase the value of content produced by artists within your organisation.
+Pyblish is a feature film-strength quality assurance framework for content.
 
 # Overview
 
