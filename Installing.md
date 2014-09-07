@@ -1,3 +1,5 @@
+[[/images/logo_small.png]]
+
 Let's get Pyblish installed!
 
 # Installation
