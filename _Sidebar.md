@@ -37,16 +37,23 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Community**
 
-- [tech-artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091)
-- [gamedev.net](http://www.gamedev.net/topic/659366-pyblish-an-open-source-pipeline-tool/)
-- [python-inside-maya](https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs)
+- [Usergroup][]
+- [tech-artists.org][tech]
+- [gamedev.net][gamedev]
+- [python-inside-maya][python]
 - [[Conversation|conversation]]
  - [[Robert Kist|robert-kist]]
+
+[Usergroup]: https://groups.google.com/forum/#!forum/pyblish
+[python]: https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs
+[gamedev]: http://www.gamedev.net/topic/659366-pyblish-an-open-source-pipeline-tool
+[tech]: http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091
 
 **End-user Documentation**
 
 - [[Overview|end-user-overview]]
-- [[The Pyblish Process|end-user-pyblish-process]]
-- [[How Plugins Work|end-user-how-plugins-work]]
+- [[How it works|end-user-how-it-works]]
+ - [[The Pyblish Process|end-user-pyblish-process]]
+ - [[How Plugins Work|end-user-how-plugins-work]]
 - [[Tutorials|tutorials]]
  - [[Tutorial 1 - Installing|installing]]
