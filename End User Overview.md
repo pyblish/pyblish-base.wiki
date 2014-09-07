@@ -22,4 +22,8 @@ When validating data, the state of each file may come as less of a surprise to t
 
 This works both ways, a new artists sharing his work with others must first become comfortable with the conventions already in place. Traditionally, this is a process of trail and error where an artist must study the implicit conventions of others and continually make improvements upon his work until it conforms to the overall quality produced by his peers. This comes at a cost not only to himself, but to others who discover the flaws and send it back. A process known as "passing shit downstream". With Pyblish, this can be drastically reduced and artist, both veteran or novice, can confidently provide others with content living up to par with the organisation.
 
+# Learn more
+
+To learn more about how all of this is made possible, follow me!
+
 ### [[Next - Tutorial 1 - Installation>>>|installing]]
