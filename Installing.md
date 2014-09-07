@@ -21,7 +21,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 > If this isn't the results you've got, head on over to [[Troubleshooting|end-user-troubleshooting]] and we'll try and get things sorted.
 
-For a gold start, run the included test-suite.
+For a gold star, run the included test-suite.
 
 ```cmd
 $ cd c:\Python27\Lib\site-packages\pyblish
