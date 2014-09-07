@@ -10,7 +10,7 @@ $ pip install pyblish
 To test things out, let's try and import our newly installed package.
 
 ```python
-Python 2.7.7 (default, Jun  1 2014, 14:21:57) [MSC v.1500 64 bit (AMD64)] on win32
+Python 2.7.7 (default, Jun  1 2014, 14:21:57)
 Type "help", "copyright", "credits" or "license" for more information.
 >>> import pyblish
 >>> pyblish.version
