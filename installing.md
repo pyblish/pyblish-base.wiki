@@ -1,22 +1,32 @@
-The integration runs on-top of the main Pyblish Python library which we can install via the command-line. Browse to a directory in which you'd like to install Pyblish and run the following command:
+Let's get Pyblish installed!
+
+# Installation
 
 ```bash
-$ cd github
-$ git clone https://github.com/abstractfactory/pyblish.git
+# Pyblish is a regular Python package, available on PyPI
+$ pip install pyblish
 ```
 
-Typically, when installing a Python library it would appear together with your other Python libraries within `site-packages`.
+To test things out, let's try and import our newly installed package.
 
-```bash
-# For example
-c:/Python27/Lib/site-packages/pyblish
+```python
+Python 2.7.7 (default, Jun  1 2014, 14:21:57) [MSC v.1500 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import pyblish
+>>> pyblish.version
+'0.1.16'
 ```
 
-But since this is the developer installation of Pyblish, we'll have to expose the library on our own. To do this, append the repository you just downloaded above to your PYTHONPATH environment variable. If you haven't got a PYTHONPATH variable, simply create one.
+> If this isn't the results you've got, head on over to [[Troubleshooting|end-user-troubleshooting]] and we'll try and get things sorted.
 
-```bash
-# For example
-$ setx PYTHONPATH=%PYTHONPATH%;c:/github/pyblish
-```
+# Integrations
 
-> For help with adding environment variables on Windows, see here: http://www.computerhope.com/issues/ch000549.htm
+Congratulations! You've just installed Pyblish. But Pyblish isn't much without any of its integrations. We've been busy with our Autodesk Maya integration thus far, we've got more in mind, but if you've got another integration in mind, do let us know and we'll get you set up on making your very own integration for your favourite software package!
+
+[![](https://github.com/abstractfactory/pyblish/wiki/images/maya-pyblish.png)][maya]
+
+[maya]: https://github.com/abstractfactory/pyblish-maya
+
+# Learn more
+
+- [[Architecture|end-user-architecture]]
