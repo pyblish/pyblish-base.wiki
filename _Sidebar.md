@@ -45,6 +45,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **End-user Documentation**
 
+- [[Overview|end-user-overview]]
 - [[Tutorials|tutorials]]
  - [[Quickstart|quickstart]]
  - [[Installing|installing]]
