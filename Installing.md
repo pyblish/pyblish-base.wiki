@@ -34,6 +34,9 @@ Main interface works ... ok
 ----------------------------------------------------------------------
 Ran 25 tests in 0.071s
 ```
+
+Unless it said anything except how many tests it ran, you're good to go!
+
 # Integrations
 
 You've just installed Pyblish, but Pyblish isn't much without any of its integrations. Head on over to our Autodesk Maya integration for further instructions on how to get setup.
