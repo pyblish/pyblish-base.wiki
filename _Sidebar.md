@@ -43,7 +43,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Conversation|conversation]]
  - [[Robert Kist|robert-kist]]
 
-**Documentation**
+**End-user Documentation**
 
 - [[Tutorials|tutorials]]
  - [[Quickstart|quickstart]]
