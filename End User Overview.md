@@ -2,7 +2,7 @@ Pyblish is a feature film-strength quality assurance framework for content. You 
 
 # Overview
 
-Benefits:
+Some of the immediate benefits of using Pyblish are
 
 - Higher quality content
 - Lower iteration times
