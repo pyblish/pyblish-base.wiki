@@ -2,7 +2,7 @@
 
 # Installation
 
-Let's get Pyblish installed!
+The best way to learn anything is to try things out. So let's get Pyblish installed!
 
 ```bash
 # Pyblish is a regular Python package, available on PyPI
