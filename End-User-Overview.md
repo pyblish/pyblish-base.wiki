@@ -10,7 +10,7 @@ Some of the immediate benefits of using Pyblish are
 - Lower iteration times
 - Lower learning curve both incoming and outgoing content
 
-> #### High Quality
+> #### Higher Quality
 
 When looking out over your content, it can be difficult to know what quality standards it all falls under. Some files may have been perfected while others may be haphazardly put together by an intern. Passing data through validations is one way of reducing the range of quality differences throughout your library of content.
 
