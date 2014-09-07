@@ -1,8 +1,8 @@
 [[/images/pyblish_install.png]]
 
-Let's get Pyblish installed!
-
 # Installation
+
+Let's get Pyblish installed!
 
 ```bash
 # Pyblish is a regular Python package, available on PyPI
