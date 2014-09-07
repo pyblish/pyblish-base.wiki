@@ -31,6 +31,11 @@ This works both ways, a new artists sharing his work with others must first beco
 
 # Learn more
 
-To learn more about how all of this is made possible, follow me!
+- [[How it all works|end-user-how-pyblish-works]]
+- [[Configuring Pyblish|end-user-configuration]]
+- [[Extending Pyblish|end-user-plugins]]
+- [[Contributing to Pyblish|end-user-contributing]]
+
+To get started, follow me!
 
 ### [[Installation >>|installing]]
