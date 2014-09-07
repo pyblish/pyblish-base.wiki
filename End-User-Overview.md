@@ -1,3 +1,5 @@
+[[/images/logo.png]]
+
 Pyblish is a feature film-strength quality assurance framework for content.
 
 # Overview
