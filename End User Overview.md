@@ -1,5 +1,7 @@
 Pyblish is a feature film-strength quality assurance framework for content. You use it to increase the value or content produced by artists within your organisation.
 
+# Overview
+
 Benefits:
 
 - Higher quality content
@@ -19,3 +21,5 @@ Sending content back to the artist responsible for creating it is a major time s
 When validating data, the state of each file may come as less of a surprise to the artist making use of it. Traditionally, handing data from one artist to another typically involves an ad-hoc process of one explaining his methods and conventions to the other so that the content can be continued upon. With Pyblish, an organisation can pre-define conventions upon each category of content so as to minimise the amount of new information present within each file.
 
 This works both ways, a new artists sharing his work with others must first become comfortable with the conventions already in place. Traditionally, this is a process of trail and error where an artist must study the implicit conventions of others and continually make improvements upon his work until it conforms to the overall quality produced by his peers. This comes at a cost not only to himself, but to others who discover the flaws and send it back. A process known as "passing shit downstream". With Pyblish, this can be drastically reduced and artist, both veteran or novice, can confidently provide others with content living up to par with the organisation.
+
+### [[Next - Tutorial 1 - >>>|installation]]
