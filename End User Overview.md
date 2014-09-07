@@ -7,12 +7,17 @@ Pyblish is a feature film-strength quality assurance framework for content.
 Some of the immediate benefits of using Pyblish are
 
 - Higher quality content
+- Greater reuse
 - Lower iteration times
 - Lower learning curve both incoming and outgoing content
 
 > #### Higher Quality
 
 When looking out over your content, it can be difficult to know what quality standards it all falls under. Some files may have been perfected while others may be haphazardly put together by an intern. Passing data through validations is one way of reducing the range of quality differences throughout your library of content.
+
+> #### Greater reuse
+
+Traditionally, as projects come and go, you tend to end up with a rather large library of assets. Unfortunately, most of these assets are often tightly tailored to their parent project and rarely usable once complete. But when content from Project A looks and works similar to Project B, it isn't too far of a stretch to imagine it fitting in with Project C, D and E as well.
 
 > #### Iteration Time
 
