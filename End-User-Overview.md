@@ -8,15 +8,15 @@ Some of the immediate benefits of using Pyblish are
 - Lower iteration times
 - Lower learning curve both incoming and outgoing content
 
-### High Quality
+> ### High Quality
 
 When looking out over your content, it can be difficult to know what quality standards it all falls under. Some files may have been perfected while others may be haphazardly put together by an intern. Passing data through validations is one way of reducing the range of quality differences throughout your library of content.
 
-### Iteration Time
+> ### Iteration Time
 
 Sending content back to the artist responsible for creating it is a major time sink. Due to data being validated prior to being passed on using Pyblish, this can be reduced drastically and artists can share content effortlessly and with confident that it will work.
 
-### Learning Curve
+> ### Learning Curve
 
 When validating data, the state of each file may come as less of a surprise to the artist making use of it. Traditionally, handing data from one artist to another typically involves an ad-hoc process of one explaining his methods and conventions to the other so that the content can be continued upon. With Pyblish, an organisation can pre-define conventions upon each category of content so as to minimise the amount of new information present within each file.
 
