@@ -9,7 +9,7 @@ Some of the immediate benefits of using Pyblish are
 - Higher quality content
 - Greater reuse
 - Lower iteration times
-- Lower learning curve both incoming and outgoing content
+- Shortened learning curve
 
 > #### Higher Quality
 
