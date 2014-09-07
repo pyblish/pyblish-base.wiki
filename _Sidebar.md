@@ -47,7 +47,4 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[Overview|end-user-overview]]
 - [[Tutorials|tutorials]]
- - [[Quickstart|quickstart]]
- - [[Installing|installing]]
- - [[Publishing your first scene|publishing-your-first-scene]]
- - [[Creating your first plugin|creating-your-first-plugin]]
+ - [[Tutorial 1 - Installing|installing]]
