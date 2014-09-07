@@ -26,4 +26,4 @@ This works both ways, a new artists sharing his work with others must first beco
 
 To learn more about how all of this is made possible, follow me!
 
-### [[Installation >>>|installing]]
+### [[Installation >>|installing]]
