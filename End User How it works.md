@@ -8,8 +8,8 @@ Plugins are categorised by four distinct processes.
 
 - [ ] [*Selection*](#selection)
 - [ ] [*Validation*](#validation)
-- [ ] [*Extraction*(#extraction)
-- [ ] [*Conform*(#conform)
+- [ ] [*Extraction*](#extraction)
+- [ ] [*Conform*](#conform)
 
 #### Selection
 
