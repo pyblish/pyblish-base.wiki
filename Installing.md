@@ -54,4 +54,4 @@ If you have any other integrations in mind, do let us know and we'll get you set
 - [[Extending Pyblish|end-user-plugins]]
 - [[Contributing to Pyblish|end-user-contributing]]
 
-### [[How it all works >>|end-user-how-pyblish-works]]
+### [[How it all works >>|end-user-how-it-works]]
