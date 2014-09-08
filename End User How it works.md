@@ -37,6 +37,10 @@ Once our `Sphere` resides on disk, it is time for the final step of publishing -
 
 **Conform** is the process of integrating the extracted content into the rest of your pipeline. This includes placing the files where you typically store this kind of data, spheres in this case, and possibly register the event with a central database, such as an online task tracking solution.
 
+# Context vs. Instance
+
+Earlier, I briefly mentioned something called "The Context". 
+
 # Integrations
 
 Now that we know a little bit about the process and how plugins work, let's talk about the integrations.
