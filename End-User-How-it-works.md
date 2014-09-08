@@ -6,10 +6,10 @@ This means that everything it does is done by plugins and that the surrounding l
 
 Plugins are categorised by four distinct processes.
 
-- [ ] Selection
-- [ ] Validation
-- [ ] Extraction
-- [ ] Conform
+- [ ] [*Selection*](#selection)
+- [ ] [*Validation*](#validation)
+- [ ] [*Extraction*(#extraction)
+- [ ] [*Conform*(#conform)
 
 #### Selection
 
