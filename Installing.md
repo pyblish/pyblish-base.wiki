@@ -49,7 +49,7 @@ If you have any other integrations in mind, do let us know and we'll get you set
 
 # Learn more
 
-- [[How it all works|end-user-how-pyblish-works]]
+- [[How it all works|end-user-how-it-works]]
 - [[Configuring Pyblish|end-user-configuration]]
 - [[Extending Pyblish|end-user-plugins]]
 - [[Contributing to Pyblish|end-user-contributing]]
