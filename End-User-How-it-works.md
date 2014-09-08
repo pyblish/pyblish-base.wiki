@@ -4,6 +4,8 @@ Pyblish is a plugin-based framework, which means that everything that it does is
 
 Plugins are categorised into the four distinct processes; Selection, Validation, Extraction and Conform.
 
+![](https://dl.dropbox.com/s/cc7ykxejnwzkdpu/process2.png?dl=0)
+
 **Selection** is the process of gathering information about the content you wish to publish. This information may be things such as the currently logged on user, the time of day and, perhaps most importantly, which part of a working file you are interested in sharing with others.
 
 For example, if your working file contains a `Cube`, `Sphere` and `Torus`, you may wish to see the `Sphere` published.
