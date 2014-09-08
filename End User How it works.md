@@ -1,4 +1,6 @@
-Pyblish is a plugin-based framework, which means that everything that it does is done by plugins. The surrounding code simply finds them and triggers them at the opportune time. Let's have a look at how it does this.
+Pyblish is a plugin-based framework. 
+
+This means that everything it does is done by plugins and that the surrounding code simply finds them and triggers them at the opportune time. Let's have a look at how it does this.
 
 # Process
 
