@@ -19,7 +19,9 @@ Each process runs one after another, in this exact order.
 
 For example, if your working file contains a `Cube`, `Sphere` and `Torus`, you may wish to see the `Sphere` published.
 
-This information is collected into something called "The Context". The context represents the information that will be passed on to subsequent plugins, such as Validation.
+Each publishable element within your scene is called an `Instance`. An instance is an *instantiation* of content. That is, once a file is loaded into a program, the file has become an instance.
+
+In this case, our `Cube`, `Sphere` and `Torus` are all instances. These instances are then collected into a `Context`. The context is singular throughout the lifespan of a single publish and represents all knowledge Pyblish has about your workspace.
 
 #### Validation
 
@@ -38,10 +40,6 @@ Once our `Sphere` resides on disk, it is time for the final step of publishing -
 #### Conform
 
 **Conform** is the process of integrating the extracted content into the rest of your pipeline. This includes placing the files where you typically store this kind of data, spheres in this case, and possibly register the event with a central database, such as an online task tracking solution.
-
-# Context vs. Instance
-
-Earlier, I briefly mentioned something called "The Context". 
 
 # Integrations
 
