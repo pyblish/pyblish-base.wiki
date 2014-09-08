@@ -53,10 +53,12 @@ Other integrations, such as Asana, are software-neutral and offer users the opti
 
 [[/images/openmetadata-pyblish.png]]
 
-Another software-neutral integration is one for Open Metadata, with which users are given the option to persist additional data to their publishes, such as who did what, when and arbitrary metadata useful in further automation of the output.
+Another software-neutral integration is one for Open Metadata, with which users are given the option to persist additional data to their publishes, such as who did what and when along arbitrary metadata useful in further automation of the output.
 
 All of these integrations however operate under the same premise that all features are hosted within plugins and that you are free to either use, modify or extend them to fit your unique circumstances.
 
 # Conclusion
 
+Pyblish is a plugin-based framework. Here to provide you with benefits typically only available to large visual effects or game organisations, open source and free, built by artists, for artists.
 
+### [[Configuring Pyblish >>|end-user-configuring-pyblish]]
