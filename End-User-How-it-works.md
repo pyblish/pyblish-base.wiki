@@ -61,4 +61,4 @@ All of these integrations however operate under the same premise that all featur
 
 Pyblish is a plugin-based framework. Here to provide you with benefits typically only available to large visual effects or game organisations, open source and free, built by artists, for artists.
 
-### [[Next - Configuring Pyblish >>|end-user-configuring-pyblish]]
+### [[Tutorial 1 - Installing >>|installing]]
