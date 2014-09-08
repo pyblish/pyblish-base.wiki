@@ -11,6 +11,8 @@ Plugins are categorised by four distinct processes.
 3. [*Extraction*](#extraction)
 4. [*Conform*](#conform)
 
+Each process runs one after another, in this exact order.
+
 #### Selection
 
 **Selection** is the process of gathering information about the content you wish to publish. This information may be things such as the currently logged on user, the time of day and, perhaps most importantly, which part of a working file you are interested in sharing with others.
