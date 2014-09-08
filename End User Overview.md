@@ -38,4 +38,4 @@ This works both ways, a new artists sharing his work with others must first beco
 
 To get started, follow me!
 
-### [[Installation >>|installing]]
+### [[How it all works >>|end-user-how-it-works]]
