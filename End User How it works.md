@@ -6,7 +6,7 @@ Plugins are categorised into the four distinct processes; Selection, Validation,
 
 **Selection** is the process of gathering information about the content you wish to publish. This information may be things such as the currently logged on user, the time of day and, perhaps most importantly, which part of a working file you are interested in sharing with others.
 
-For example, if your working file contains a `Cube`, `Sphere` and `Torus`, you may wish the `Sphere` to be published.
+For example, if your working file contains a `Cube`, `Sphere` and `Torus`, you may wish to see the `Sphere` published.
 
 This information is collected into something called "The Context". The context represents the information that will be passed on to subsequent plugins, such as Validation.
 
