@@ -2,7 +2,7 @@
 
 ### Pyblish
 
-Feature film-strength quality assurance for content; built for platform, software and language agnosticism. Free, community-driven and licensed under LGPLv3.
+Feature film-strength quality assurance framework for content; built for platform, software and language agnosticism. Free, community-driven and licensed under LGPLv3.
 
 - [[Development Status|development-status]]
 - [[Development Scope|scope]]
