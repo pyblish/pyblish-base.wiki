@@ -17,6 +17,8 @@ Each process runs one after another, in this exact order.
 
 **Selection** is the process of gathering information about the content you wish to publish. This information may be things such as the currently logged on user, the time of day and, perhaps most importantly, which part of a working file you are interested in sharing with others.
 
+> Publishing is synonymous with Sharing
+
 For example, if your working file contains a `Cube`, `Sphere` and `Torus`, you may wish to see the `Sphere` published.
 
 Each publishable element within your scene is called an `Instance`. An instance is an *instantiation* of content. That is, once a file is loaded into a program, the file has become an instance.
