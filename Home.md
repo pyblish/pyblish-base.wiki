@@ -15,6 +15,10 @@ We've also just recently popped open a Google Group especially for Pyblish, so i
 - [Usergroup](https://groups.google.com/forum/#!forum/pyblish)
 - [Tech-Artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development)
 
+The Freenode isn't active, but kept here for future reference.
+
+- [FreeNode.net](https://webchat.freenode.net/?channels=%23pyblish)
+
 ##### Contributors
 
 - [mottosso](https://github.com/mottosso)
