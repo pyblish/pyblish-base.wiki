@@ -1,3 +1,5 @@
+[[/images/how-it-works.png]]
+
 Pyblish is a plugin-based framework. 
 
 This means that everything it does is done by plugins and that the surrounding library simply finds and triggers them at the opportune time. Let's have a look at how it does this.
