@@ -30,4 +30,5 @@ Environment variable PYTHONPATH not defined
 [set]: http://ss64.com/nt/set.html
 [setx]: http://ss64.com/nt/setx.html
 
-Note that programs won't see a change in environment until it has been restarted. This is the same for any platform.
+Note that programs won't see a change in environment until it has been restarted. For more help, see here: 
+http://www.computerhope.com/issues/ch000549.htm
