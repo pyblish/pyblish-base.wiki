@@ -73,49 +73,10 @@ As you'll see, this isn't your typical Maya instance with nodes being exported. 
 Now we need our extractor.
 
 ```python
-class ExtractDocument(plugin.Extractor):
-    def process_instance(self, instance):
-        content = instance.data('document_content')
-        name = instance.data('document_name')
-        
-        # Since we aren't in Maya or anything, let's use the Current
-        # Working Directory as parent to our document.
-        parent_dir = instance.context.data('cwd')
-
-        # The current working directory is being added to the context by
-        # one of the included selector plugins. Now let's write the
-        # document to disk.
-        path = os.path.join(parent_dir, name)
-
-        with open(path, 'w') as f:
-            f.write(content)
-```
-
-And that's it. This extractor will keep overwriting the same file over and over, each time it is run, and it will save the file right next to wherever you first launched the script from.
-
-```python
-# Full example
 import os
-import pyblish.backend.plugin
-
-context = pyblish.backend.plugin.Context()
-instance = context.create_instance(name='MyInstance')
-instance.set_data('family', value='my_family')
-instance.set_data('document_content', 'Hello World!')
-instance.set_data('document_name', 'MyDocument.txt')
-
-
-class ValidateMyInstance(pyblish.backend.plugin.Validator):
-    family = ['my_family']
-    hosts = ['*']
-
-    def process_instance(self, instance):
-        print "Validating instance: %s" % instance
-        assert instance.data('family') == 'my_family'
-
 
 class ExtractDocument(pyblish.backend.plugin.Extractor):
-    family = ['my_family']
+    families = ['my_family']
     hosts = ['*']
 
     def process_instance(self, instance):
@@ -133,17 +94,10 @@ class ExtractDocument(pyblish.backend.plugin.Extractor):
         with open(path, 'w') as f:
             print "Writing message to %s" % path
             f.write(content)
-
-
-for type in ('selectors', 'validators', 'extractors', 'conforms'):
-    for plugin in pyblish.backend.plugin.discover(type):
-        plugin().process_all(context)
-
-    if type == 'validators':
-        # Run our mocked up plugin once validators kick in
-        ValidateMyInstance().process_all(context)
-
-    if type == 'extractors':
-        ExtractDocument().process_all(context)
-
 ```
+
+And that's it. This extractor will keep overwriting the same file over and over, each time it is run, and it will save the file right next to wherever you first launched the script from.
+
+Full example [here][full].
+
+[full]: https://gist.github.com/mottosso/124d376c46853a574c0a
