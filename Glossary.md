@@ -8,6 +8,9 @@ Definitions for specific uses of words found throughout this Wiki.
 ##### family
 > Defines a family/group/class to which an instance or validations/tests apply. E.g. a character model coming out of Maya may be associated with the family "model". Each family then represents a particular behaviour; such as how to extract and which validations apply
 
+##### Wrapper/Bootstrapper
+> A pre-launch script to initiate an environment prior to running an application. The script can modify the environment in such as way so as to make project- or application-specific resources available to it and it alone. Examples include exposing Maya scripts to Maya, but keep them hidden from Houdini, and vice versa.
+
 ## Specifications
 
 ##### REQ
