@@ -1,6 +1,6 @@
 [[/images/logo_small.png]]
 
-Pyblish is a plug-in driven quality assurance framework for content.
+Pyblish is a plug-in driven automation framework for content.
 
 # Overview
 
