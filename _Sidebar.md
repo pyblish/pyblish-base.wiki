@@ -2,6 +2,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Table of contents**
 
+- [[Home|home]]
 - [[What is publishing?|what-is-publishing]]
 - [[Scope|scope]]
 - [[Requirements|Requirements]]
