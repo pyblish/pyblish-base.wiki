@@ -12,7 +12,7 @@ I'll be presenting some source code below, you can either copy paste it as we go
 - [Mocking plugins](#mocking-plugins)
 - [Conclusion](#conclusion)
 - [Nail on the head](#nail-on-the-head)
-- [Source code][full]
+- [**Source code**][full]
 
 ### Mocking instances
 
