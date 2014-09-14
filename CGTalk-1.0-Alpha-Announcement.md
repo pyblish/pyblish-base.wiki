@@ -8,18 +8,12 @@ We're calling it Pyblish.
 
 [[/images/logo_macaw_small.png]]
 
-We've just reached our 1.0 Alpha milestone and wanted to share it with everyone. Since its inception a little over a month ago, it's currently seeing over [3500 downloads per month from PyPI][downloads], we've got [9 contributors][contrib] at both high-end feature film and AAA game facilities with lots of room for more!
+We've just reached our 1.0 Alpha milestone and wanted to share it with everyone. Since its inception a little over a month ago, it's currently seeing over [3500 downloads per month from PyPI][downloads], we've got [9+ contributors][contrib] at both high-end feature film and AAA game facilities with lots of room for more!
 
-Head over to our Pyblish Guide for help getting started.
+Head over to our Pyblish Guide for help getting started. You can also follow the initial, and still ongoing conversations taking place at tech-artists.org. And finally, visit our growing usergroup to directly interact with users and developers of Pyblish.
 
 - [The Guide](http://www.pyblish.com)
-
-Or visit our usergroup if you'd like to interact with users and developers.
-
 - [Usergroup](https://groups.google.com/forum/#!forum/pyblish)
-
-You can also follow the initial, and still ongoing conversations taking place here.
-
 - [Tech-artists.org](http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development)
 
 To get started with contributing, feel free to email me directly or post here on CGTalk and I'll guide you through the process and introduce you to the team!
