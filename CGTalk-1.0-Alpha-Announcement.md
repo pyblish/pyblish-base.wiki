@@ -1,12 +1,13 @@
 ### Pyblish 1.0 Alpha
 
+[[/images/logo_macaw_small.png]]
+
 Hello World,
 
 Me and a few pipeline developers across the planet have been busy working on an open-source publishing framework for feature film, commercial and game productions. 
 
 We're calling it Pyblish.
 
-[[/images/logo_macaw_small.png]]
 
 We've just reached our 1.0 Alpha milestone and wanted to share it with everyone. Since its inception a little over a month ago, it's currently seeing over [3500 downloads per month from PyPI][downloads], we've got [9+ contributors][contrib] at both high-end feature film and AAA game facilities with lots of room for more!
 
