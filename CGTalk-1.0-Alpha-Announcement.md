@@ -24,6 +24,8 @@ You can also follow the initial, and still ongoing conversations taking place he
 
 To get started with contributing, feel free to email me directly or post here on CGTalk and I'll guide you through the process and introduce you to the team!
 
+- [marcus@abstractfactory.io](mailto:marcus@abstractfactory.io)
+
 > Abstract Factory Ltd. and Contributors
 
 [downloads]: https://pypi.python.org/pypi/pyblish
