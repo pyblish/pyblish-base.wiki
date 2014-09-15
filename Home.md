@@ -1,7 +1,3 @@
----
-layout: default
----
-
 [[/images/home.jpg]]
 
 ### Pyblish
