@@ -2,16 +2,18 @@
 
 This project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
 
-- See also [Anaconda](https://github.com/DamnWidget/anaconda)
-- See also [pyflakes](https://pypi.python.org/pypi/pyflakes)
-- See also [PEP08](http://legacy.python.org/dev/peps/pep-0008/)
-- See also [Napoleon](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
+See also
+
+- [Anaconda](https://github.com/DamnWidget/anaconda)
+- [pyflakes](https://pypi.python.org/pypi/pyflakes)
+- [PEP08](http://legacy.python.org/dev/peps/pep-0008/)
+- [Napoleon](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
 
 Contributions are made by forking the repository and submitting a pull-request.
 
-- See also [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
-- See also [Checking out pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
-- See also [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
+- [Working with pull-requests](https://help.github.com/articles/using-pull-requests)
+- [Checking out pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
+- [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
 
 Communication is typically centralised in Issues, where Markdown is the main method used for formatting.
 
