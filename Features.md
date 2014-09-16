@@ -1,37 +1,142 @@
-```bash
-# This page isn't ready yet for the public eye. Help us improve upon it!
-```
+Current End-User Features:
 
-- Partial pyblish
-- Nested validators
-- Project is pure-Python, but hosts may be of any language (due to ipc)
+- Software Agnostic
+- Standalone Support
+- Partial Publishing
+- Bi-directional Publishing
+- Detailed Error Summary
+- Quick Publish
+- Per Process Plugins
+- Per User/Organisation Plugins
+- Per Environment Plugins
 
-Output:
+Planned End-User Features:
 
-- Geometry
-- Rig
-- Image sequence
-- Render scene
-- Shader
+- Background Publishing
+- Distributed Publishing
+- Concurrent/Multiprocessor Publishing
+- Scheduled Validation
+- Optional Plugins
+- Override Plugins
+- Nested Plugins
+- Repair
+- WIP Validation
+- Comments
 
-##### Nested validators
+Current Developer Features:
 
-Discard children when parent fails; for example, if a model doesn't have a shader, it isn't necessary to check whether the shader is blue.
+- Killer Documentation
+- Standard PEP08
+- Native Python 2.6 - 2.7
+- LGPLv3
+- Extensible
+- Plug-in based
+- Hot Swapping
 
-##### Image sequences
+### Software Agnostic
 
-Support the notion of publishing image sequences for review. An image sequence selection may co-exist with other selections, such as rigs or models, to facilitate for turntables and feature-previews of pyblished assets.
+Runs with any software that supports any of the following languages.
 
-##### Overrides
+C, PHP, Python, Lua, and Haxe, C++, C#, CL, Delphi, Erlang, F#, Felix, Haskell, Java, Objective-C, Ruby, Ada, Basic, Clojure, Go, Haxe, Node.js, ooc, Perl, or Scala.
 
-When including hierarchy, allow for specialised attributes to override traversal to, for example, limit depth or breadth.
+This includes Autodesk Maya, 3ds, Houdini, Softimage, Nuke, Photoshop, Zbrush
 
-```bash
-# Example
-characters/
-    Peter/
-        geometry/
-        debug/
-           .attribute_exclude  # Debug directory, and all of its
-                               # content will be excluded.
-```
+### Standalone Support
+
+Run Pyblish without host, perform publishing on plain files and folders or register human events with central databases.
+
+### Background Publishing
+
+Run publishing in the background, so that you can continue working.
+
+### Distributed Publishing
+
+Send your publish onto the farm, leaving your workstation free for duty.
+
+### Concurrent Publishing
+
+Run supported plugins concurrently, speeding up the overall time it takes to perform a publish.
+
+### Partial Publishing
+
+Publish only part of your working file, in cases where you have items used during development (fixtures) that isn't meant for sharing with others.
+
+### Scheduled Validation
+
+Schedule validation at a customisable time-increment and have Pyblish notify you when any errors are introduced.
+
+### Bi-Directional Publishing
+
+Publish both outgoing and incoming content, opening up doors  for shot-building and scene loaders.
+
+### Optional Plugins
+
+Tag some plugins as optional, allowing the user to bypass these at will. 
+
+### Override Plugins
+
+Upon being granted access by a higher authority, bypass any plugin at run-time.
+
+### Nested Plugins
+
+Create hierarchies for plugins so as to cancel children upon parent failure. E.g. validating shader color can safely be skipped if it turns out the shader doesn't exist to begin with.
+
+### Repair
+
+Implement counter-measures in your validators to automatically repair any errors found.
+
+### Detailed Error Summary
+
+It's important for users to receive as much information about why content is invalid, and that's exactly what they're getting.
+
+### WIP Validation
+
+Run validation upon your scene at any time to find out what you have left to do before your content is valid.
+
+### Quick Publish
+
+Options are optional and once set-up doesn't need to be re-set and can merely be re-used for the next publish; reducing a publishing operation into a single command.
+
+### Comments
+
+Add comments to your publish, persisted by a backend of your choice (such as Shotgun, FTrack, Open Metadata or Asana)
+
+### Per process plugins
+
+Available plugins can b exposed on per-process basis, so that your initial instance of Maya discovers one set of plugins, while the other doesn't.
+
+### Per user/organisation plugins
+
+Configure available plugins on a perusers/organisations basis.
+
+### Per environment plugins
+
+Configure available plugins via your environment, facilitating bootstrappers/wrappers in picking up plugins based on e.g. project/shot/level.
+
+### Killer Documentation
+
+Without documentation, source code is legacy before it hits its release date.
+
+### Standard PEP08
+
+Many libraries out there flux on their conformity to PEP08. Pyblish is built using the pyflakes linter and follows PEP08 rigorously.
+
+### Native Python 2.6 - 2.7
+
+For hosts that supports Python 2.6 or 2.7, integration is effortless.
+
+### LGPLv3
+
+Which means its free and open source, allowing you to use it in your own products.
+
+### Extensible
+
+Pyblish extends itself via the same conventions used when you extend upon it.
+
+### Plug-in Based
+
+Write your own processing on outgoing or incoming content.
+
+### Plugin Hot Swapping
+
+Update plugins without restarting your host
