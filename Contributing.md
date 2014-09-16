@@ -1,6 +1,6 @@
 [[/images/contributing2.jpg]]
 
-## On becoming a contributor to Pyblish
+## Becoming a contributor to Pyblish
 
 This project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
 
