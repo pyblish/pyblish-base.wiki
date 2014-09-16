@@ -2,8 +2,6 @@
 
 This project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
 
-See also:
-
 - [Anaconda](https://github.com/DamnWidget/anaconda)
 - [pyflakes](https://pypi.python.org/pypi/pyflakes)
 - [PEP08](http://legacy.python.org/dev/peps/pep-0008/)
@@ -16,8 +14,6 @@ Contributions are made by forking the repository and submitting a pull-request.
 - [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
 
 Communication is typically centralised in Issues, where Markdown is the main method used for formatting.
-
-See also:
 
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
