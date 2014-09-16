@@ -138,7 +138,7 @@ Pyblish extends itself via the same conventions used when you extend upon it.
 
 Write your own processing on outgoing or incoming content.
 
-### Plugin Hot Swapping
+### Hot Swapping
 
 Update plugins without restarting your host
 
