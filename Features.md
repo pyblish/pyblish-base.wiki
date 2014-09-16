@@ -1,37 +1,37 @@
 Current End-User Features:
 
-- Software Agnostic
-- Standalone Support
-- Partial Publishing
-- Bi-directional Publishing
-- Detailed Error Summary
-- Quick Publish
-- Per Process Plugins
-- Per User/Organisation Plugins
-- Per Environment Plugins
+- [Software Agnostic](#Software-Agnostic)
+- [Standalone Support](#Standalone-Support)
+- [Partial Publishing](#Partial-Publishing)
+- [Bi-directional Publishing](#Bi-directiona- Publishing)
+- [Detailed Error Summary](#Detailed-Error-Summary)
+- [Quick Publish](#Quick-Publish)
+- [Per Process Plugins](#Per-Process-Plugins)
+- [Per User/Organisation Plugins](#Per-User/Organisation-Plugins)
+- [Per Environment Plugins](#Per-Environment-Plugins)
 
 Planned End-User Features:
 
-- Background Publishing
-- Distributed Publishing
-- Concurrent/Multiprocessor Publishing
-- Scheduled Validation
-- Optional Plugins
-- Override Plugins
-- Nested Plugins
-- Repair
-- WIP Validation
-- Comments
+- [Background Publishing](#Background-Publishing)
+- [Distributed Publishing](#Distributed-Publishing)
+- [Concurrent/Multiprocessor Publishing](#Concurrent-Multiprocessor Publishing)
+- [Scheduled Validation](#Scheduled-Validation)
+- [Optional Plugins](#Optional-Plugins)
+- [Override Plugins](#Override-Plugins)
+- [Nested Plugins](#Nested-Plugins)
+- [Repair](#Repair)
+- [WIP Validation](#WIP-Validation)
+- [Comments](#Comments)
 
 Current Developer Features:
 
-- Killer Documentation
-- Standard PEP08
-- Native Python 2.6 - 2.7
-- LGPLv3
-- Extensible
-- Plug-in based
-- Hot Swapping
+- [Killer Documentation](#Killer-Documentation)
+- [Standard PEP08](#Standard-PEP08)
+- [Native Python 2.6 - 2.7](#Native-Python-2.6-2.7)
+- [LGPLv3](#LGPLv3)
+- [Extensible](#Extensible)
+- [Plug-in based](#Plug-in-based)
+- [Hot Swapping](#Hot-Swapping)
 
 ### Software Agnostic
 
