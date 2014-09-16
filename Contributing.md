@@ -2,7 +2,7 @@
 
 This project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
 
-See also
+See also:
 
 - [Anaconda](https://github.com/DamnWidget/anaconda)
 - [pyflakes](https://pypi.python.org/pypi/pyflakes)
@@ -17,7 +17,9 @@ Contributions are made by forking the repository and submitting a pull-request.
 
 Communication is typically centralised in Issues, where Markdown is the main method used for formatting.
 
-- See also [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+See also:
+
+- [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
 
 ### How can I get involved?
 
