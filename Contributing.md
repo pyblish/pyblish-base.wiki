@@ -2,12 +2,16 @@
 
 ## Becoming a contributor to Pyblish
 
-This project is being written in Python and as such follows the PEP08 and Google doc-string conventions; Napoleon. It is recommended to work with a linter such as pyflakes.
+This project is being written in Python and as such follows the [PEP08][] and Google doc-string conventions; [Napoleon][Napoleon]. It is recommended to work with a linter such as [pyflakes][].
 
 - [Anaconda](https://github.com/DamnWidget/anaconda)
-- [pyflakes](https://pypi.python.org/pypi/pyflakes)
-- [PEP08](http://legacy.python.org/dev/peps/pep-0008/)
-- [Napoleon](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
+- [pyflakes][]
+- [PEP08][]
+- [Napoleon][]
+
+[pyflakes]: https://pypi.python.org/pypi/pyflakes
+[Napoleon]: http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html
+[PEP08]: http://legacy.python.org/dev/peps/pep-0008/
 
 Contributions are made by forking the repository and submitting a pull-request.
 
