@@ -15,7 +15,7 @@ Planned End-User Features:
 - [Background Publishing](#background-publishing)
 - [Command-line Support](#command-line-support)
 - [Distributed Publishing](#distributed-publishing)
-- [Concurrent/Multiprocessor Publishing](#concurrent-multiprocessor-publishing)
+- [Concurrent/Multiprocessor Publishing](#concurrent-publishing)
 - [Scheduled Validation](#scheduled-validation)
 - [Optional Plugins](#optional-plugins)
 - [Override Plugins](#override-plugins)
