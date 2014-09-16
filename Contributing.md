@@ -37,13 +37,6 @@ As a side-note, the following book is very helpful in getting started with open 
 
 [producingoss]: http://producingoss.com/
 
-### Tutorial
-
-This is bound to flex as code starts coming in, but the proposed contribution workflow is as follows:
-
-1. Get to know us and the project, that's where this Wiki comes in
-1. Join the project, by sharing your insights in issues of via pull-requests
-
 ### Practices
 
 As Pyblish develops, we're gradually transitioning into a Test-Driven Development (TDD) style, which may be familiar to most. For new features however it is best to start out with a Documentation-Driven Development style, also known as README-Driven Development.
