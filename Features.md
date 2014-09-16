@@ -13,6 +13,7 @@ Current End-User Features:
 Planned End-User Features:
 
 - [Background Publishing](#Background-Publishing)
+- [Command-line Support](#command-line-support)
 - [Distributed Publishing](#Distributed-Publishing)
 - [Concurrent/Multiprocessor Publishing](#Concurrent-Multiprocessor Publishing)
 - [Scheduled Validation](#Scheduled-Validation)
@@ -140,3 +141,7 @@ Write your own processing on outgoing or incoming content.
 ### Plugin Hot Swapping
 
 Update plugins without restarting your host
+
+### Command-line Support
+
+Run Pyblish from your command-line, publishing assets without opening a host.
