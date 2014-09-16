@@ -3,11 +3,11 @@ Current End-User Features:
 - [Software Agnostic](#software-agnostic)
 - [Standalone Support](#standalone-support)
 - [Partial Publishing](#partial-publishing)
-- [Bi-directional Publishing](#bi-directiona- publishing)
+- [Bi-directional Publishing](#bi-directional-publishing)
 - [Detailed Error Summary](#detailed-error-summary)
 - [Quick Publish](#quick-publish)
 - [Per Process Plugins](#per-process-plugins)
-- [Per User/Organisation Plugins](#per-user/organisation-plugins)
+- [Per User/Organisation Plugins](#per-user-organisation-plugins)
 - [Per Environment Plugins](#per-environment-plugins)
 
 Planned End-User Features:
@@ -15,7 +15,7 @@ Planned End-User Features:
 - [Background Publishing](#background-publishing)
 - [Command-line Support](#command-line-support)
 - [Distributed Publishing](#distributed-publishing)
-- [Concurrent/Multiprocessor Publishing](#concurrent-multiprocessor Publishing)
+- [Concurrent/Multiprocessor Publishing](#concurrent-multiprocessor-publishing)
 - [Scheduled Validation](#scheduled-validation)
 - [Optional Plugins](#optional-plugins)
 - [Override Plugins](#override-plugins)
