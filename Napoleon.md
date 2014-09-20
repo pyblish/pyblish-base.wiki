@@ -9,7 +9,7 @@ Napoleon is an asset framework for Pyblish and defines families offering..
 [Vyrsion]: http://vyrsion.com
 [Assyt]: http://assyt.com
 
-## In this package
+### In this package
 
 Hosts:
 
