@@ -63,3 +63,4 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Tutorial 1 - Installing|installing]]
 - [[Tutorial 2 - Mocking Pyblish|end-user-mocking-pyblish]]
 - [[Tutorial 3 - Per project configuration|end-user-per-project-configuration]]
+- [[Tutorial 4 - Terminal|Terminal]]
