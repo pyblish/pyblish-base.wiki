@@ -68,3 +68,4 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Extensions**
 
 - [[Napoleon|Napoleon]]
+- [[Package Control|package-control]]
