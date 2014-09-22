@@ -7,6 +7,7 @@ We'll start by publishing without from the command-line, without a host. We'll u
 Let's dig in. Copy-paste this into a new file.
 
 ```python
+# select_files.py
 import os
 import pyblish
 
@@ -14,12 +15,9 @@ class SelectFiles(pyblish.Selector):
     hosts = ['python']
 
     def process_context(self, context):
-        # Create a designated instance for our tutorial.
         file_names = context.create_instance(name='FileNames')
 
-        # Look for files within the current working directory.
         for file_name in os.getcwd():
-            # Add each file to the instance.
             file_names.add(os.path.join(os.getcwd(), file_name))
 ```
 
@@ -36,6 +34,7 @@ c:\my_plugins\select_files.py
 For our next magic trick, we'll create a plug-in to take these files and look at their size.
 
 ```python
+# validate_file.py
 import os
 import pyblish
 
@@ -47,6 +46,25 @@ class SelectFiles(pyblish.Selector):
         for file_name in instance:
             stat = os.stat(file_name)
             size = stat.st_size
+            assert size < 100  # bytes
 ```
+
+Save this file in the same directory as your last plug-in. Make sure to prefix it with *"validate_"*. For exam
+
+```bat
+c:\my_plugins\validate_files.py
+```
+
+### A Perfect Execution
+
+Before we get into exactly what it is that you've done, let's keep the pedal on the metal and run the plug-ins you just crafted.
+
+```bash
+$ pyblish --plugin-path=c:\my_plugins publish
+```
+
+### A Journey to the Center of Pyblish
+
+You've just created two plug-ins or Pyblish. Before we move on to actually using them
 
 [works]: #how-it-works
