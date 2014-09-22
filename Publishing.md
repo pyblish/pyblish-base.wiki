@@ -20,16 +20,32 @@ class SelectFiles(pyblish.Selector):
         # Look for files within the current working directory.
         for file_name in os.getcwd():
             # Add each file to the instance.
-            file_names.add(file_name)
+            file_names.add(os.path.join(os.getcwd(), file_name))
 ```
 
-Save this file somewhere on your hard-drive. For the sake of this tutorial, I'll assume you've saved it here:
+Save it somewhere on your hard-drive. For the sake of this tutorial, I'll assume you've saved it here:
 
 ```bat
 c:\my_plugins\select_files.py
 ```
 
-> Ensure you prefix the file with "selector_". I'll explain more about why this is important a little later.
+> The name of this file is important, it must be prefixed with *"select_"*. 
 
+### Validate files
+
+For our next magic trick, we'll create a plug-in to take these files and look at their size.
+
+```python
+import os
+import pyblish
+
+class SelectFiles(pyblish.Selector):
+    hosts = ['python']
+
+    def process_instance(self, instance):
+        for file_name in instance:
+            stat = os.stat(file_name)
+            size = stat.st_size
+```
 
 [works]: #how-it-works
