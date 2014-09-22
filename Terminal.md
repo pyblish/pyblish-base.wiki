@@ -10,23 +10,17 @@ You can access Pyblish from the command-line by typing `pyblish`.
 $ pyblish
 ```
 
-Doing so will provide you with some instruction on how the `cli` works, but stick with me and I'll give you the gentle introduction. The next thing you'll need to do is tell `pyblish` what you would like to do. Let's try publishing.
+Once you've called the command, it will print a set of useful information for you, including at which paths it is looking for plugins along with which plugins it will end up using.
 
-```bash
-$ pyblish publish
-```
-
-`publish` is a *sub-command* of of `pyblish`, which means it comes with its own helpful documentation and flags. Once complete, it will have printed some useful information for you.
-
-```bash
-Pyblish 1.0.1 - publish
+```bat
+Pyblish 1.0.3 - publish
 
 Custom data @ C:\Users\marcus\Desktop\data.yaml
 Custom configuration @ C:\Users\marcus\Desktop\config.yaml
 
 Available plugin paths:
-    - C:\Users\marcus\Desktop\github\pyblish\pyblish/plugins
-    - c:/offline_plugins
+    - C:\Users\marcus\Desktop\github\pyblish\pyblish\plugins
+    - c:\offline_plugins
 
 Available plugins:
     - ExtractReversedFiles
@@ -36,7 +30,28 @@ Available plugins:
     - SelectCurrentUser
     - ValidateNamingConvention
     - ValidateFiles
+```
 
+Some important points to take away from this;
+
+1. It shows you which, if any, custom data has been passed to the context during execution, along with custom configuration file. The configuration file may influence from which plug-in paths plugins are being discovered.
+2. It then prints each path it will look within when discovering plug-ins.
+3. Followed by the actual plugins found. Keep in mind that not all of these plug-ins may actually process, as it depends on their compatibility with the corresponding instances.
+
+```bash
+$ pyblish --help
+```
+`--help` is a flag and passing it to `pyblish` will have it print some documentation for us on how the `cli` works, but stick with me and I'll give you the gentle introduction. 
+
+In addition to passing flags, you can pass commands. Let's try the `publish` command.
+
+```bash
+$ pyblish publish
+```
+
+This command will perform a publish. The main difference in output from this command to just calling `pyblish` is at the bottom.
+
+```bash
 SelectCurrentDate...
 SelectCurrentWorkingDirectory...
 SelectFiles...
@@ -49,46 +64,21 @@ ExtractReversedFiles...
                                                                Time taken: 0.05s
 ```
 
-Don't worry if this isn't the exact results you are getting, the gist of it should however remain the same.
+You'll notice that each of the plugins found are listed once more, but this time, it is their execution along with any potential messages they produce that is being listed. 
 
-### The gist of it
+> "But", you may ask, "..what exactly did we publish?"
 
-- The `pyblish` version number and sub-command
-- Custom data
-- Custom config
-- Available paths
-- Available plugins
-- Plugins
-
-Let's go through these one at a time.
-
-##### Version number
-
-At the very top, `pyblish` tell you which version of `pyblish` initiated the command. In our case, this is `1.0.1` and the sub-command is, as we would expect, `publish`.
-
-##### Custom data and config
-
-Right under that is an indication of where, if any, custom data and configuration resides. We'll head into a little bit more detail on these two later.
-
-##### Available paths and plugins
-
-Available paths and plugins provides you with an overview of which paths are being used for discovery and which plugins were ultimately found at these paths. You can think of it as an itinerary of a publish about to take place.
-
-##### Plugins
-
-Finally, each processed plugin is listed, along with any messages it produces which in this case are none.
-
-You may be wondering what actually happened. Did we make a publish? If so, what exactly did we publish? Well, truth be told we didn't actually publish anything. We merely told `pyblish` to publish the current working directory.
-
-Let's get to the bottom of this next.
+In short, nothing. Let's take a closer look.
 
 # Publishing
 
-Now that we've got our foothold on the command-line, let's try making a publish actually do something. In this chapter, we are going to:
+Now that we've got our foothold on the command-line, let's try making a publish actually do something.
 
-- Select files of a certain type
-- Validate that no file contains upper-case letters in its name
-- Copy the files to a new directory with their names reversed
-- Print a pretty message to the console about what just happened
+In this chapter, we will:
+
+1. Select files from a directory
+2. Validate that no file is above a certain size
+3. Compress files
+4. Print a message to the user about what has happened
 
 [works](#how-it-works)
