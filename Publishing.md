@@ -41,6 +41,7 @@ import pyblish
 
 class SelectFiles(pyblish.Selector):
     hosts = ['python']
+    families = ['*']
 
     def process_instance(self, instance):
         for file_name in instance:
