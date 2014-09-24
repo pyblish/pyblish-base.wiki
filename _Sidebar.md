@@ -69,3 +69,26 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[Napoleon|Napoleon]]
 - [[Package Control|package-control]]
+
+**API**
+
+- [[Context|api-context]]
+- [[Instance|api-instance]]
+- [[Plugin|api-plugin]]
+- [[Selector|api-selector]]
+- [[Validator|api-validator]]
+- [[Extractor|api-extractor]]
+- [[Conformer|api-conformer]]
+- [[discover|api-discover]]
+- [[plugin_paths|api-plugin_paths]]
+- [[registered_paths|api-registered_paths]]
+- [[configured_paths|api-configured_paths]]
+- [[environment_paths|api-environment_paths]]
+- [[register_plugin_path|api-register_plugin_path]]
+- [[deregister_plugin_path|api-deregister_plugin_path]]
+- [[deregister_all|api-deregister_all]]
+- [[plugins_by_family|api-plugins_by_family]]
+- [[plugins_by_host|api-plugins_by_host]]
+- [[instances_by_plugins|api-instances_by_plugin]]
+- [[config|api-config]]
+- [[log|api-log]]
