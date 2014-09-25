@@ -143,3 +143,62 @@ These validations failed:
 
 # Error: pyblish.main : Validation failed # 
 ```
+
+# Previous Logging
+
+```python
+# pyblish.main : Publishing everything.. # 
+# pyblish.backend.plugin : Registered paths: ['C:\\Users\\admin\\Documents\\GitHub\\pyblish-maya\\pyblish_maya\\plugins'] # 
+# pyblish.backend.plugin : Appending path from config: C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish-maya\pyblish_maya\plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# select_object_set.SelectObjectSet : Adding instance: publish_turntable_SEL # 
+# select_object_set.SelectObjectSet : Adding instance: publish_model_SEL # 
+# pyblish.backend.plugin : Registered paths: ['C:\\Users\\admin\\Documents\\GitHub\\pyblish-maya\\pyblish_maya\\plugins'] # 
+# pyblish.backend.plugin : Appending path from config: C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish-maya\pyblish_maya\plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# validate_naming_convention.ValidateNamingConvention : 	- publish_model_SEL # 
+# pyblish.backend.plugin : Registered paths: ['C:\\Users\\admin\\Documents\\GitHub\\pyblish-maya\\pyblish_maya\\plugins'] # 
+# pyblish.backend.plugin : Appending path from config: C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish-maya\pyblish_maya\plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# extract_as_obj.ExtractModelAsObj : 	- publish_model_SEL # 
+# extract_as_obj.ExtractModelAsObj : Extracting publish_model_SEL locally.. # 
+# extract_as_obj.ExtractModelAsObj : Moving publish_model_SEL relative working file.. # 
+# extract_as_obj.ExtractModelAsObj : No existing directory found, creating.. # 
+# extract_as_obj.ExtractModelAsObj : Clearing local cache.. # 
+# extract_as_obj.ExtractModelAsObj : Extraction successful. # 
+# extract_as_ma.ExtractModelAsMa : 	- publish_model_SEL # 
+# extract_as_ma.ExtractModelAsMa : Extracting publish_model_SEL locally.. # 
+# extract_as_ma.ExtractModelAsMa : Moving publish_model_SEL relative working file.. # 
+# extract_as_ma.ExtractModelAsMa : Existing directory found, merging.. # 
+# extract_as_ma.ExtractModelAsMa : Clearing local cache.. # 
+# extract_as_ma.ExtractModelAsMa : Extraction successful. # 
+# extract_alembic.ExtractAlembic : 	- publish_model_SEL # 
+c:\users\admin\appdata\local\temp\tmponmy9k
+# extract_alembic.ExtractAlembic : Extracting publish_model_SEL locally.. # 
+# extract_alembic.ExtractAlembic : Moving publish_model_SEL relative working file.. # 
+# extract_alembic.ExtractAlembic : Existing directory found, merging.. # 
+# extract_alembic.ExtractAlembic : Clearing local cache.. # 
+# extract_as_mb.ExtractModelAsMb : 	- publish_model_SEL # 
+# extract_as_mb.ExtractModelAsMb : Extracting publish_model_SEL locally.. # 
+# extract_as_mb.ExtractModelAsMb : Moving publish_model_SEL relative working file.. # 
+# extract_as_mb.ExtractModelAsMb : Existing directory found, merging.. # 
+# extract_as_mb.ExtractModelAsMb : Clearing local cache.. # 
+# extract_as_mb.ExtractModelAsMb : Extraction successful. # 
+# pyblish.backend.plugin : Registered paths: ['C:\\Users\\admin\\Documents\\GitHub\\pyblish-maya\\pyblish_maya\\plugins'] # 
+# pyblish.backend.plugin : Appending path from config: C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish-maya\pyblish_maya\plugins # 
+# pyblish.backend.plugin : Looking for plugins in: 
+C:\Users\admin\Documents\GitHub\pyblish\pyblish/plugins # 
+# Warning: pyblish.main : Nothing was conformed # 
+# pyblish.main : Finished successfully # 
+```
