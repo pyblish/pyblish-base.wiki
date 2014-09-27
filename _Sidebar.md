@@ -57,6 +57,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Extending Pyblish|end-user-plugins]]
 - [[Configuring Pyblish|end-user-configuring-pyblish]]
 - [[Contributing to Pyblish|contributing]]
+- [[IDs and Families|ids-and-families]]
 
 **Tutorials**
 
