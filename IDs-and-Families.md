@@ -10,7 +10,7 @@ For a plug-in to process a particular instance, Pyblish looks to their families.
 
 [[/images/identifier.png]]
 
-Similarly, for Pyblish to recognise an Instance from other nodes in your scene, each Instance needs something unique. And identifier. Such as the string `pyblish.instance`. When a node has been tagged with this identifier, Pyblish Selectors will be able to safely pick it up.
+Similarly, for Pyblish to recognise an Instance from other nodes in your scene, each Instance needs something unique. And identifier. Such as the string `pyblish.instance`. A node tagged with this identifier can be safely picked up by a Pyblish Selector.
 
 - More about Identifiers [here][id]
 
