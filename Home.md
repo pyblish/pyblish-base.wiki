@@ -25,7 +25,6 @@ The Freenode isn't active, but kept here for future reference.
 - [ljkart](https://github.com/ljkart)
 - [byron](https://github.com/Byron)
 - [madoodia](https://github.com/madoodia)
-- [fredrikaverpil](https://github.com/fredrikaverpil)
 - [danielo](mailto:danielottosson2@gmail.com)
 - [dmartinez](https://github.com/davidmartinezanim)
 - [tokejepsen](https://github.com/tokejepsen)
