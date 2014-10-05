@@ -162,13 +162,13 @@ At this point, we are guaranteed to never fail (is that such a bad thing?). Howe
 
 Edit the file John and paste this.
 
-```bash
+```bat
 Hello, I'm John
 ```
 
 Now edit the file Steve to say this.
 
-```bash
+```bat
 hello, I'm Steve
 ```
 
