@@ -152,6 +152,8 @@ Now let's run it.
 
 ```bash
 $ python ../getting_started.py
+Hello, I'm John
+Hello, I'm Steve
 ```
 
 ### Speak for Yourself
@@ -185,7 +187,7 @@ class SelectFiles(pyblish.Selector):
                 instance.set_data('content', f.read())
 ```
 
-In ValidateContent, besides making sure they both introduce themselves, also ensure they use title-case for their first word.
+In ValidateContent, besides making sure they both introduce themselves, also ensure they use the proper grammar.
 
 ```python
 # ...
@@ -196,10 +198,11 @@ class ValidateContent(pyblish.Validator):
         
         if not name in instance.data("content"):
             raise pyblish.ValidatorError(
-                    "%s didn't introduce himself" % name)
+                "%s didn't introduce himself" % name)
 
-        elif not word[0] == word[0].title():
-            raise pyblish.ValidationError("%s misspelt his introduction" % name)
+        elif not words[0] == words[0].title():
+            raise pyblish.ValidationError(
+                "%s misspelt his introduction" % name)
 
         else:
             print instance.data("content")
@@ -215,3 +218,10 @@ $ python ../getting_started.py
 
 ### Quality Control
 
+Let's take a breather and think about what we've accomplished so far. At this point, you've stumbled upon one of two important aspects of Pyblish; quality control.
+
+Running your script at this point reveals important information about Steve; he didn't live up to your requirements.
+
+In visual effects production, its equivalent may be that normals were inverted on geometry or that a critical part of a character setup is missing.
+
+By ensuring that data lives up to requirements, you not only heighten the quality of your content, you also facilitate automation. When you can guarantee the format of every file and content within each file, you can do some amazing things; such as automatically publish all shots using an updated portion of content, without human intervention.
