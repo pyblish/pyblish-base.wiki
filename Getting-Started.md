@@ -76,6 +76,8 @@ class SelectJohn(pyblish.Selector):
             instance.set_data('content', 'I am %s' % item)
 ```
 
+> Note that we use `process_context()` here, as opposed to `process_instance()`
+
 Let's add a friend.
 
 ```bash
