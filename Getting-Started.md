@@ -73,7 +73,7 @@ class SelectJohn(pyblish.Selector):
     def process_context(self, context):
         for item in os.listdir("/path/to/MyProject"):
             instance = pyblish.Instance(name=item, parent=context)
-            instance.set_data('content', 'I am %s' % instance.data('name'))
+            instance.set_data('content', 'I am %s' % item)
 ```
 
 Let's add a friend.
