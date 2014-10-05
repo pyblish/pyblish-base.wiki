@@ -7,7 +7,7 @@ john = pyblish.Instance(name="John")
 john.set_data('content', 'I am John')
 ```
 
-We've now created John. John is an instance. An "instance" is the in-memory representation of a file; almost like the opposite of one.
+We've now created John. John is an *instance*. An instance is the in-memory representation of a file; almost like the opposite of one.
 
 Let's make sure John introduces himself.
 
