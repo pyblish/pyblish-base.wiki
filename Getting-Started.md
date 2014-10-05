@@ -1,5 +1,3 @@
-### Getting started
-
 Type or paste this into an empty file.
 
 ```python
