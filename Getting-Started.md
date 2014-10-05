@@ -22,7 +22,8 @@ john.set_data("content", "Hello, I'm John)
 class ValidateContent(pyblish.Validator):
     def process_instance(self, instance):
         if not "John" in instance.data("content"):
-            raise pyblish.ValidatorError("John didn't introduce himself")
+            raise pyblish.ValidatorError(
+                "John didn't introduce himself")
         else:
             print instance.data("content")
 
@@ -53,7 +54,8 @@ class ValidateContent(pyblish.Validator):
     def process_instance(self, instance):
         name = instance.data("name")
         if not name in instance.data("content"):
-            raise pyblish.ValidatorError("%s didn't introduce himself" % name)
+            raise pyblish.ValidatorError(
+                "%s didn't introduce himself" % name)
         else:
             print instance.data("content")
 
@@ -135,7 +137,8 @@ class ValidateContent(pyblish.Validator):
     def process_instance(self, instance):
         name = instance.data("name")
         if not name in instance.data("content"):
-            raise pyblish.ValidatorError("%s didn't introduce himself" % name)
+            raise pyblish.ValidatorError(
+                "%s didn't introduce himself" % name)
         else:
             print instance.data("content")
 
@@ -192,7 +195,8 @@ class ValidateContent(pyblish.Validator):
         words = instance.data('content').split()
         
         if not name in instance.data("content"):
-            raise pyblish.ValidatorError("%s didn't introduce himself" % name)
+            raise pyblish.ValidatorError(
+                    "%s didn't introduce himself" % name)
 
         elif not word[0] == word[0].title():
             raise pyblish.ValidationError("%s misspelt his introduction" % name)
@@ -210,3 +214,4 @@ $ python ../getting_started.py
 ```
 
 ### Quality Control
+
