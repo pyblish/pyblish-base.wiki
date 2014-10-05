@@ -43,7 +43,8 @@ class ValidateContent(pyblish.Validator):
     def process_instance(self, instance):
         name = instance.data('name')
         if not name in instance.data('content'):
-            raise pyblish.ValidatorError("%s didn't introduce himself" % name)
+            raise pyblish.ValidatorError(
+                "%s didn't introduce himself" % name)
 
 ValidateContent().process_instance(john)
 ```
