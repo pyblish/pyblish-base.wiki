@@ -1,3 +1,7 @@
+# Goal
+
+To facilitate configurable plug-ins in a manner similar to arguments provided to any function or class. Being similar, we can utilise the automated documentation mechanisms of Sphinx along with providing uniform formatting and display of plug-in arguments in our own GUIs, so that users can know which attributes they can append to their instances in order to affects its output.
+
 Instances may contain data that affect the operation of a plug-in, similar to how the arguments of a function or method affects it's operation.
 
 ```python
