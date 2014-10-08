@@ -1,13 +1,13 @@
 Instances may contain data that affect the operation of a plug-in, similar to how the arguments of a function or method affects it's operation.
 
 ```python
->>> capture_plugin(width=500, height=256)
+>>> extract_review(width=500, height=256)
 ```
 
 These arguments may be documented in the docstring of a plug-in, similar to regular classes.
 
 ```python
-CapturePlugin(Extractor):
+class ExtractReview(Extractor):
     """Extract as image-sequence (png)
 
     Arguments:
