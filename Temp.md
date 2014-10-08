@@ -6,8 +6,7 @@ new_icon_path = os.path.join("z:\\",
                              "CharacterIcons",
                              pure_name + ".png")
 
-openFolderAction = QtGui.QAction(
-    "Open folder containing Character",
-    self,
-    triggered=lambda:self.open_folder_of_character(node))
+triggered = lambda:self.open_folder_of_character(node)
+openFolderAction = QtGui.QAction("Open folder containing Character",
+                                 self, triggered=triggered)
 ```
