@@ -53,6 +53,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **End-user Documentation**
 
 - [[Overview|end-user-overview]]
+- [[Getting Started|getting-started]]
 - [[How it works|end-user-how-it-works]]
 - [[Extending Pyblish|end-user-plugins]]
 - [[Configuring Pyblish|end-user-configuring-pyblish]]
