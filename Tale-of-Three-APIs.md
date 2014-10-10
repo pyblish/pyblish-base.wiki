@@ -12,7 +12,7 @@ Not really, but rather:
 
 [[/images/library-to-plugin-api.png]]
 
-The Pyblish library itself carries an interface that is exposed to plug-ins. This is the interface you can use from within your plug-ins during development and includes things such as methods, such as [Extractor.commit()][commit] on each corresponding superclass to helper functions exposed globally, such as [pyblish.api.format_filename][ff].
+The Pyblish library itself carries an interface that is exposed to plug-ins. This is the interface you can use from within your plug-ins during development and includes things such as methods on each corresponding superclass, such as [Extractor.commit()][commit], to helper functions exposed globally, such as [pyblish.api.format_filename][ff].
 
 [ff]: http://api.pyblish.com/#format-filename
 [commit]: http://api.pyblish.com/#pyblish.plugin.Extractor.commit
