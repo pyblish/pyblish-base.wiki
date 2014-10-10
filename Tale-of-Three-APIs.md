@@ -1,9 +1,5 @@
 In Pyblish, there are three APIs that are of interest to you while developing plug-ins.
 
-### The Good, the Bad and the Ugly
-
-Not really, but rather:
-
 1. [Library to Plug-in API](#library-to-plugin-api)
 2. [Plug-in to Library API](#plug-in-to-library-api)
 3. [Plug-in to Plug-in API](#plug-in-to-plug-in-api)
