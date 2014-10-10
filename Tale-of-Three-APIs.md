@@ -30,6 +30,8 @@ Conversely, each plug-in exposes certain attributes to the library. These are ma
 
 [[/images/plugin-to-plugin-api.png]]
 
-Finally, for plug-ins to coordinate with each other, they may pass data from one to another. It does this via it's [data member][data]
+Finally, for plug-ins to coordinate with each other, they may pass data from one to another. It does this via the [data member][data]. Each stage, selection, validation, extraction and conform, may pass data from one to the next. One common example is for extraction to pass its output-path, called "commit_dir", on to conform that can then use this path to copy the files from its temporary location into its final destination.
+
+Other data includes switches within the instance itself. For example, a Review family may include options for output resolution in pixels, or format such as whether to write a Quicktime or a plain png sequence.
 
 [data]: http://api.pyblish.com/#pyblish.plugin.AbstractEntity.data
