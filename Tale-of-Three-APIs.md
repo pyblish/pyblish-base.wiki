@@ -1,10 +1,10 @@
 In Pyblish, there are three APIs that are of interest to you while developing plug-ins.
 
-1. [Library to Plug-in API](#library-to-plugin-api)
-2. [Plug-in to Library API](#plug-in-to-library-api)
-3. [Plug-in to Plug-in API](#plug-in-to-plug-in-api)
+1. [Library to Plug-in](#library-to-plugin-api)
+2. [Plug-in to Library](#plug-in-to-library-api)
+3. [Plug-in to Plug-in](#plug-in-to-plug-in-api)
 
-#### Library to Plug-in API
+#### Library to Plug-in
 
 [[/images/library-to-plugin-api.png]]
 
@@ -13,7 +13,7 @@ The Pyblish library itself carries an interface that is exposed to plug-ins. Thi
 [ff]: http://api.pyblish.com/#format-filename
 [commit]: http://api.pyblish.com/#pyblish.plugin.Extractor.commit
 
-### Plug-in to Library API
+### Plug-in to Library
 
 [[/images/plugin-to-library-api.png]]
 
@@ -22,7 +22,7 @@ Conversely, each plug-in exposes certain attributes to the library. These are ma
 [families]: http://api.pyblish.com/#pyblish.plugin.Validator.families
 [process]: http://api.pyblish.com/#pyblish.plugin.Plugin.process_instance
 
-### Plug-in to Plug-in API
+### Plug-in to Plug-in
 
 [[/images/plugin-to-plugin-api.png]]
 
