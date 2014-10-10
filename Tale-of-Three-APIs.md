@@ -19,6 +19,9 @@ The Pyblish library itself carries an interface that is exposed to plug-ins. Thi
 
 Conversely, each plug-in exposes certain attributes to the library. These are mainly attributes for identifying the plug-in, such as [which families][families] it supports and it's [main processing method][process].
 
+Plug-ins are driven via the [Inversion-of-Control][ioc] pattern, which means it will only respond to implementations of "virtual" members; i.e. members designed for subclassing.
+
+[ioc]: http://en.wikipedia.org/wiki/Inversion_of_control
 [families]: http://api.pyblish.com/#pyblish.plugin.Validator.families
 [process]: http://api.pyblish.com/#pyblish.plugin.Plugin.process_instance
 
