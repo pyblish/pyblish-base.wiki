@@ -20,6 +20,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Family|family]]
 - [[Tests|tests]]
 - [[Architecture|architecture]]
+ - [[The Tale of Three APIs|Tale-of-Three-APIs]]
  - [[Selection|architecture,-selection]]
  - [[Validation|architecture,-validation]]
  - [[Extraction|architecture,-extraction]]
