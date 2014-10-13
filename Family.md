@@ -6,5 +6,5 @@ An instance is always of either 0 or 1 family, but a plug-in may support 0, 1, m
 
 [[/images/families.gif]]
 
-> In this illustration, a plug-in supports no family at first, but adds support for the **Red** family, followed by the **Green** and **Blue**.
+> In this illustration, a plug-in supports no family at first, but adds support for the **Red** family, followed by the **Green** and then **Blue**.
 
