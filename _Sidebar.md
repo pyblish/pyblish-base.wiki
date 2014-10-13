@@ -4,6 +4,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[Home|home]]
 - [[What is publishing?|what-is-publishing]]
+- [[Gameplan|gameplan]]
 - [[Scope|scope]]
 - [[Requirements|Requirements]]
 - [[Features|features]]
