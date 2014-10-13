@@ -1,11 +1,8 @@
-[[/images/family.jpg]]
+All instances belong to a family and it's family determines which plug-ins it is processed by. For example, a Character Model may be of family `characterModel`, thus any plug-in with support for `characterModel` will process this instance. Conversely, plug-ins without support for `characterModel` will *not* process the instance.
 
-Families determine what sort of filters are applied to outgoing data. E.g.
+An is always of either 0 or 1 family, but a plug-in may support multiple families.
 
-- Model
-- Point-cache
-- Animation
-- Rig
-- Shader
+[[/images/families.gif]]
 
-Each family features its own validators, selectors, extractors and conforms. E.g. a *model* is checked for normals and extracted from Maya via "Export selection" whereas *point-cache* is checked for length and sample-rate and may be extracted via Alembic.
+> In this illustration, a plug-in supports no family at first, but adds support for the **Red** family, followed by the **Green** and **Blue**.
+
