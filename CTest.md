@@ -19,3 +19,7 @@ Continuous testing results in linting for content. Content creators may work in 
 #### Test-driven development
 
 Testing opens up doors for new methods of working with content creation. Specifications can be mapped prior to commencing work, resulting in a faster time to market with greater confidence that the end result will work.
+
+### Problems
+
+"Content" is already associated with text and images. Though content, they breed other unrelated types of testing mind; such as sending an article to a number of readers to monitor their reaction.
