@@ -24,7 +24,7 @@ At the end of the day, we barely hit our mark, having taken a detour of great pr
 
 There are 2 important factors at play here. One is the severity in which an error occurred. The more severe an error is, the greater the angle at which it throws you off course. The other is how long it takes to discover an error. The longer it takes, the more difficult (expensive) the correction.
 
-Simply reducing the time it takes between making an error and finding the error, the length of our line can be greatly reduced.
+Simply reducing the time it takes between making an error and finding the error, corrections can be made swift and thus reducing the length of our line greatly.
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5264607/138b4320-7a34-11e4-84f7-19932f5f96ae.png)
 
@@ -33,3 +33,7 @@ And by reducing their severity, we're almost at an ideal length.
 ![image](https://cloud.githubusercontent.com/assets/2152766/5264623/27e6111a-7a34-11e4-89c0-8b2b91599698.png)
 
 And that's what we're here to help you do.
+
+### Prevention Versus Detection?
+
+Pyblish works by both preventing and detecting errors. Detection works like this; 
