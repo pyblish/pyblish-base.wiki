@@ -34,6 +34,4 @@ And by reducing their severity, we're almost at an ideal length.
 
 And that's what we're here to help you do.
 
-### Prevention Versus Detection?
-
-Pyblish works by both preventing and detecting errors. Detection works like this; 
+### [[Prevention Versus Detection >>|prevention-versus-detection]]
