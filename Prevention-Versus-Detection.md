@@ -1,0 +1,1 @@
+Detecting errors with Pyblish works by stepping in between the creation and authoring of content; by only *allowing* content to be authored if completely free from error. Detection works by providing artists with an intuitive interface when performing validation. If anything is off, artists will know what to do.
