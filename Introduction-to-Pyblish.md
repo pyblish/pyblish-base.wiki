@@ -6,7 +6,7 @@ Let's assume we're about to start a new project.
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5263965/b234dd52-7a2e-11e4-8c69-1648171955b6.png)
 
-In the centre, we have our goal and at the rim is our starting point. We're free to start at any point along the circumference and take any path we'd like in order to reach our goal, but ideally we'd head in as straight of a line as possible.
+In the centre, we have our goal and at the rim is our starting point. We're free to start at any point along the circumference and take any path we'd like in order to reach our goal, but ideally we'd head in as straight of a line as possible as it represents the quickest and most efficient way there.
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/5264288/70212aee-7a31-11e4-83a4-5e97dca91d32.png)
 
