@@ -1,6 +1,6 @@
 Hidden, underestimated yet always present, wreaking havoc on schedules and source of endless frustration, at the forefront of obstacles lie **the human error**™.
 
-### How it works
+### Human error, explained through graphics
 
 Let's assume we're about to start a new project.
 
