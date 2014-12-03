@@ -22,7 +22,7 @@ At the end of the day, we barely hit our mark, having taken a detour of great pr
 
 ### What happened?
 
-There are 2 important factors at play here. One is the severity in which an error occurred. The more severe an error is, the greater the angle at which it throws you off course. The other is how long it takes to discover an error. The longer it takes, the more difficult (expensive) the correction.
+There are 2 important factors at play here. One is the severity in which an error occurred. The more severe an error is, the greater the force at which it throws you off course. The other is how long it takes to discover an error. The longer it takes, the more difficult (expensive) the correction.
 
 Simply reducing the time it takes between making an error and finding the error, corrections can be made swift and thus reducing the length of our line (and with it the duration of our project) greatly.
 
