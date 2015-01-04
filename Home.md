@@ -4,6 +4,8 @@
 
 Pyblish is an error detection and prevention toolkit for visual effects pipelines, licensed under LGPL.
 
+> Note: This wiki is a playground for old, current and upcoming docs. For up-to-date documentation, head on to http://pyblish.com
+
 - [[Development Status|development-status]]
 - [[Development Scope|scope]]
 - [[Use-case|use-case]]
