@@ -19,28 +19,28 @@ The most important aspect of configuration is how you expose your plugins to you
 Exposing plug-ins via Python is known as *registering paths* and can be done like this:
 
 ```python
->>> import pyblish.backend.plugin
->>> pyblish.backend.plugin.register_plugin_path(r'c:\my_path')
+>>> import pyblish.api
+>>> pyblish.api.register_plugin_path(r'c:\my_path')
 ```
 
 You can manipulate the paths further with the following functions:
 
 ```python
->>> pyblish.backend.plugin.deregister_plugin_path(r'c:\my_path')
->>> pyblish.backend.plugin.deregister_all()
+>>> pyblish.api.deregister_plugin_path(r'c:\my_path')
+>>> pyblish.api.deregister_all()
 ```
 
 To inspect which paths are currently registered, you can use this:
 
 ```python
->>> pyblish.backend.plugin.registered_paths
+>>> pyblish.api.registered_paths
 ['c:\my_path']
 ```
 
 To inspect ALL paths exposed to Pyblish, including those added via PUBLISHPLUGINPATH and configuration, you can use this:
 
 ```python
->>> pyblish.backend.plugin.plugin_paths()
+>>> pyblish.api.plugin_paths()
 ['c:\my_path', 'c:\my_configured_path', 'c:\my_environment_path']
 ```
 
