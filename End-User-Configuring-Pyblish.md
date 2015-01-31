@@ -47,8 +47,8 @@ To inspect ALL paths exposed to Pyblish, including those added via PUBLISHPLUGIN
 This is can be great for debugging if you ever get lost in the midst of paths. You can also inspect configured paths individually:
 
 ```python
->>> pyblish.backend.config
->>> pyblish.backend.config.paths
+>>> pyblish.api.config
+>>> pyblish.api.config.paths
 ['c:\my_configured_path']
 ```
 
