@@ -17,6 +17,7 @@ Thus it is recommended to pull directly from source so as to reap the benefits o
 2. Type this in
 
   ```bash
+$ c:
 $ mkdir github  # Or whichever parent directory you prefer
 $ cd github
 $ git clone https://github.com/abstractfactory/pyblish.git
@@ -46,15 +47,15 @@ In order to make Maya aware of Pyblish, we have a number of options.
   ```python
 import os
 import sys
-base = r"z:\github"
+base = r"c:\github"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
-    library_path = os.path.join(base, repo)
-    sys.path.insert(0, library_path)
+    sys.path.insert(0, os.path.join(base, repo))
     os.environ["PYTHONPATH"] += ";" + os.path.join(base, repo)
-    
+
 
 # We'll need this for the GUI
 os.environ["PYTHONPATH"] += ";" + os.path.join(base, "python-qt5")
+os.environ["QML2_IMPORT_PATH"] = os.path.join(base, "python-qt5", "PyQt5", "qml")
 ```
 
   *Where `base` points to where you initially cloned the libraries.
@@ -94,3 +95,26 @@ pyblish_maya.setup()
 Click the option-box next to the `Publish` menu-item to make sure everything is working. You should be seeing a blank GUI, with a few plug-ins to the right.
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/6020724/4122c976-aba7-11e4-9513-58b0f40f9fc5.png)
+
+### FAQ
+
+> ImportError: DLL load failed: The specified module could not be found.
+
+The PyQt5 version you just installed was compiled with Visual Studio 2013 and thus requires that you also install the Microsoft Visual C++ 2013 Redistributable for 64-bit machines.
+
+If you don't have this installed, you might be seeing this error. 
+
+You can install it from here:
+
+- http://www.microsoft.com/en-us/download/details.aspx?id=40784
+
+This would install it into your local machine, but as we're interested in getting PyQt5 working from a networked location, we can't rely on local installs.
+
+In an upcoming version of the PyQt5 installation, this will no longer necessary, but until then you can insulate your installation by including the re-distributable manually.
+
+**Manually insulate your installation**
+
+1. Install the re-distributable
+2. Copy `c:\Windows\System32\msvcr120.dll` into the `PyQt5` directory of your `python-qt5` repository that we cloned above.
+
+You should now be able to run PyQt5 by simply including this repository onto your `PYTHONPATH`.
