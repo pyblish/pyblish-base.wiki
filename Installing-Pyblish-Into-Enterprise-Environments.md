@@ -33,7 +33,7 @@ $ git clone https://github.com/pyblish/pyblish-qml.git
 $ git clone https://github.com/pyqt/python-qt5.git
 ```
 
-# Step 2/3 - Exposing Python to Maya
+# Step 2/3 - Exposing Pyblish to Maya
 
 In order to make Maya aware of Pyblish, we have a number of options.
 
