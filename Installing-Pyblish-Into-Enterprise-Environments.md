@@ -114,6 +114,6 @@ In an upcoming version of the PyQt5 installation, this will no longer necessary,
 **Manually insulate your installation**
 
 1. Install the re-distributable
-2. Copy `c:\Windows\System32\msvcr120.dll` into the `PyQt5` directory of your `python-qt5` repository that we cloned above.
+2. Copy `c:\Windows\System32\msvcr120.dll` into the `PyQt5` directory of your `python-qt5` repository that we cloned above. E.g. `c:\github\python-qt5\PyQt5`
 
 You should now be able to run PyQt5 by simply including this repository onto your `PYTHONPATH`.
