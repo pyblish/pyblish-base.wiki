@@ -91,10 +91,9 @@ import pyblish_maya
 pyblish_maya.setup()
 ```
 2. Next time you run Maya, you should be seeing a `Publish` and `Validate` menu item in your File-menu.
+3. Click the option-box next to the `Publish` menu-item to make sure everything is working. You should be seeing a blank GUI, with a few plug-ins to the right.
 
-Click the option-box next to the `Publish` menu-item to make sure everything is working. You should be seeing a blank GUI, with a few plug-ins to the right.
-
-![image](https://cloud.githubusercontent.com/assets/2152766/6020724/4122c976-aba7-11e4-9513-58b0f40f9fc5.png)
+  ![image](https://cloud.githubusercontent.com/assets/2152766/6020724/4122c976-aba7-11e4-9513-58b0f40f9fc5.png)
 
 ### FAQ
 
