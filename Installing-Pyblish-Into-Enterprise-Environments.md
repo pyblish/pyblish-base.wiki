@@ -48,7 +48,10 @@ import os
 import sys
 base = r"z:\github"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
-    sys.path.insert(0, os.path.join(base, repo))
+    library_path = os.path.join(base, repo)
+    sys.path.insert(0, library_path)
+    os.environ["PYTHONPATH"] += ";" + os.path.join(base, repo)
+    
 
 # We'll need this for the GUI
 os.environ["PYTHONPATH"] += ";" + os.path.join(base, "python-qt5")
@@ -76,7 +79,7 @@ If your studio have a studio-wide `userSetup.py`, this would be the ideal place 
 
 ### Integrating Pyblish into Maya
 
-The integration takes the form of a File-menu item called "Pyblish".
+The integration is optional but may help your users to get publishing sooner. It takes the form of two file-menu items - "Pyblish" and "Validate".
 
 **To add the file-menu item**
 
