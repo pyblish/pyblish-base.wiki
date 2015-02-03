@@ -44,10 +44,14 @@ In order to make Maya aware of Pyblish, we have a number of options.
 2. Run this*
   
   ```python
+import os
 import sys
 base = r"z:\github"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
     sys.path.insert(0, os.path.join(base, repo))
+
+# We'll need this for the GUI
+os.environ["PYTHONPATH"] += ";" + os.path.join(base, "python-qt5")
 ```
 
   *Where `base` points to where you initially cloned the libraries.
@@ -69,3 +73,21 @@ You also have the option of making these additions permanent. This is recommende
 2. Add the above `sys.path` modifications into it.
 
 If your studio have a studio-wide `userSetup.py`, this would be the ideal place to store this in order to make Pyblish accessible by everyone sharing it.
+
+### Integrating Pyblish into Maya
+
+The integration takes the form of a File-menu item called "Pyblish".
+
+**To add the file-menu item**
+
+1. Append the following to our `userSetup.py`
+
+ ```python
+import pyblish_maya
+pyblish_maya.setup()
+```
+2. Next time you run Maya, you should be seeing a `Publish` and `Validate` menu item in your File-menu.
+
+Click the option-box next to the `Publish` menu-item to make sure everything is working. You should be seeing a blank GUI, with a few plug-ins to the right.
+
+![image](https://cloud.githubusercontent.com/assets/2152766/6020724/4122c976-aba7-11e4-9513-58b0f40f9fc5.png)
