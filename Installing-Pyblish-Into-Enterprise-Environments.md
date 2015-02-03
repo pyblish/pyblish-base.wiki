@@ -1,4 +1,6 @@
-This guide will take you through the installation of Pyblish on a networked location, in which each computer has access to the same Pyblish libraries.
+[[https://cloud.githubusercontent.com/assets/2152766/6023668/f504a28c-abbd-11e4-82a9-21535f998a37.png|width=250px]]
+
+This guide will take you through the installation of Pyblish on a networked location.
 
 ## Installing the libraries
 
