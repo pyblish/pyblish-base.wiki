@@ -1,11 +1,28 @@
-**Table of contents**
+I'm roughing out a tutorial for the absolute beginner, but it struck me that before we can get to a "Hello World"-style example, we must first explain what an `Instance` and `Selection` is.
+
+**Ideal table of contents**
+
+1. `pip install pyblish`
+1. Develop plug-in (validator)
+1. Launch any app (maya)
+1. `import pyblish`
+1. Register plugin
+1. Publish
+
+**Actual table of contents**
 
 1. install pyblish (plain)
+1. explain instance
+1. explain selection
 1. develop plug-in (selector and validator)
+1. save plugin
+1. explain discovery and plug-in naming convention
+1. register plug-in path
 1. launch any app (maya)
 1. import pyblish
-1. register_plugin
-1. publish, and see selected instances published.
+1. publish, and see validator in action.
+
+Here's where I need your help. How can we reach the ideal table of contents for a beginner-tutorial?
 
 ### Problem
 
