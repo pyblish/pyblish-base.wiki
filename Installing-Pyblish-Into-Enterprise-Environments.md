@@ -2,7 +2,7 @@
 [[https://cloud.githubusercontent.com/assets/2152766/6023668/f504a28c-abbd-11e4-82a9-21535f998a37.png|width=250px]]
 </p>
 
-This guide will take you through the installation of Pyblish on a networked location.
+<p align="center">This guide will take you through the installation of Pyblish on a networked location.</p>
 
 ## Installing the libraries
 
@@ -118,6 +118,23 @@ In an upcoming version of the PyQt5 installation, this will no longer necessary,
 **Manually insulate your installation**
 
 1. Install the re-distributable
-2. Copy `c:\Windows\System32\msvcr120.dll` into the `PyQt5` directory of your `python-qt5` repository that we cloned above. E.g. `c:\github\python-qt5\PyQt5`
+2. Copy `c:\Windows\System32\msvcr120.dll` into the `PyQt5` directory of your `python-qt5` repository that we cloned above.
+
+  ```bash
+  # E.g.
+  c:\github\python-qt5\PyQt5
+  ```
 
 You should now be able to run PyQt5 by simply including this repository onto your `PYTHONPATH`.
+
+> This application failed to start because it could not find or load the Qt platform plugin "windows".
+
+If you're seeing this error, you might need an additional environment variable added to the `userSetup.py` above.
+
+```python
+# We'll need this for the GUI
+...
+os.environ['QT_QPA_PLATFORM_PLUGIN_PATH'] = os.path.join(base, "python-qt5", "PyQt5", "plugins", "platforms")
+```
+
+More information [**here**](https://github.com/pyqt/python-qt5/issues/2)
