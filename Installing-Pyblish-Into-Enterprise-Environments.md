@@ -2,9 +2,11 @@
 [[https://cloud.githubusercontent.com/assets/2152766/6023668/f504a28c-abbd-11e4-82a9-21535f998a37.png|width=250px]]
 </p>
 
-<p align="center">This guide will take you through the installation of Pyblish on a networked location.</p>
+# Overview
 
-## Installing the libraries
+This guide will take you through the installation of Pyblish on a networked location using Windows.
+
+# Step 1/3 - Installing the libraries
 
 A vanilla `pip install` is best for learning about and testing Pyblish in a closed, personal environment, as it will install it locally into the system-wide repository of Python packages.
 
@@ -31,7 +33,7 @@ $ git clone https://github.com/pyblish/pyblish-qml.git
 $ git clone https://github.com/pyqt/python-qt5.git
 ```
 
-## Exposing Python to Maya
+# Step 2/3 - Exposing Python to Maya
 
 In order to make Maya aware of Pyblish, we have a number of options.
 
@@ -51,7 +53,7 @@ In order to make Maya aware of Pyblish, we have a number of options.
   ```python
 import os
 import sys
-base = r"c:\github"
+base = r"c:\pyblish"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
     sys.path.insert(0, os.path.join(base, repo))
     os.environ["PYTHONPATH"] += ";" + os.path.join(base, repo)
@@ -82,7 +84,7 @@ You also have the option of making these additions permanent. This is recommende
 
 If your studio have a studio-wide `userSetup.py`, this would be the ideal place to store this in order to make Pyblish accessible by everyone sharing it.
 
-### Integrating Pyblish into Maya
+# Step 3/3 - Integrating Pyblish into Maya
 
 The integration is optional but may help your users to get publishing sooner. It takes the form of two file-menu items - "Pyblish" and "Validate".
 
@@ -99,7 +101,17 @@ pyblish_maya.setup()
 
   ![image](https://cloud.githubusercontent.com/assets/2152766/6020724/4122c976-aba7-11e4-9513-58b0f40f9fc5.png)
 
-### FAQ
+# Summary
+
+And that's about it. You now have access to Pyblish on any computer across your organisation with access to this one folder.
+
+```bash
+c:\pyblish
+```
+
+In this guide, it's assumed that your networked location is "mapped". I.e. has an associated drive-letter, such as `Z:\` or `X:\`.
+
+# FAQ
 
 > ImportError: DLL load failed: The specified module could not be found.
 
@@ -122,7 +134,7 @@ In an upcoming version of the PyQt5 installation, this will no longer necessary,
 
   ```bash
   # E.g.
-  c:\github\python-qt5\PyQt5
+  c:\pyblish\python-qt5\PyQt5\msvcr120.dll
   ```
 
 You should now be able to run PyQt5 by simply including this repository onto your `PYTHONPATH`.
