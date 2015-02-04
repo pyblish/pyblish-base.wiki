@@ -67,5 +67,8 @@ To us, this may involve ensuring that a displacement-map made in Pixologic Zbrus
 #### References
 
 - [Quality GuAard](http://www.martintomoya.com/tools_info.html)
+- [Shotgun](https://toolkit.shotgunsoftware.com/entries/23469612-Publishing-and-Sharing-your-Work)
+- [FTrack Maya](http://support.ftrack.com/customer/portal/articles/1335406-maya-integration)
+- [FTrack Tutorial](http://api.ftrack.com/developing/api_tutorial/publishing.html)
 
 #### [Next: Scope >>](scope)
