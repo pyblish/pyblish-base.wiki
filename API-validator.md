@@ -15,6 +15,10 @@ class MyValidator(pyblish.api.Validator):
     hosts = ['maya', 'nuke']
     # read about semantic versioning here; http://semver.org/
     version = (0, 1, 0)
+    # This makes you validator optional to the user.
+    # This is usually only if you are using the Pyblish frontend
+    # https://github.com/pyblish/pyblish-qml
+    optional = True
 
     def process_instance(self, instance):
         """
@@ -22,10 +26,6 @@ class MyValidator(pyblish.api.Validator):
         Read more about what instances are here;
         https://github.com/abstractfactory/pyblish/wiki/API-Instance
         """
-        # This makes you validator optional to the user.
-        # This is usually only if you are using the Pyblish frontend
-        # https://github.com/pyblish/pyblish-qml
-        optional = True
 
         # This will print out information for users to see in the terminal
         self.log.info('something')
