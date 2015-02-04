@@ -4,7 +4,15 @@
 
 # Overview
 
-This guide will take you through the installation of Pyblish on a networked location using Windows.
+Installing Pyblish is a matter of simply running pip.
+
+```bash
+$ pip install pyblish
+```
+
+But in an enterprise environment, there are typically more requirements in play that requires us as maintainers to jump through a few hoops so as to make our lives easier. One of those things is installing libraries on many many computers and for it to operate identically on each one.
+
+This guide will show you what these hoops look like and how you can jump through them. It will assume you are running Windows and Maya, in an environment where all workstations have access to a common network drive.
 
 # Step 1/3 - Installing the libraries
 
