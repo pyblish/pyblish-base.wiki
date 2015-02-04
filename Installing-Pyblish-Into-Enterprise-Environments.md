@@ -33,6 +33,8 @@ $ git clone https://github.com/pyblish/pyblish-qml.git
 $ git clone https://github.com/pyqt/python-qt5.git
 ```
 
+> Note that `python-qt5` takes a minute to clone and takes up around 50mb.
+
 # Step 2/3 - Exposing Pyblish to Maya
 
 In order to make Maya aware of Pyblish, we have a number of options.
