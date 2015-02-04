@@ -1,39 +1,42 @@
-### Validator structure
+### Example
 
 ```python
 import pyblish.api
 
 
+@pyblish.api.log  # Attach a log to the Validator, accessible as `self.log`
 class MyValidator(pyblish.api.Validator):
+    """Document what problem your validator solves
+
+    This may get picked up and displayed to users by a GUI.
+
+    Attributes:
+        families: Families supported by this validator 
+        hosts: This tells Pyblish which applications to run this plugin in
+        optional: This makes you validator optional to the user when using a GUI
     """
-    Document what problem your validator solves, and any requirements for it.
-    """
-    # read about families here;
-    # https://github.com/abstractfactory/pyblish/wiki/Family
+
     families = ['demo.output']
-    # this tells Pyblish which applications to run this plugin in
     hosts = ['maya', 'nuke']
-    # read about semantic versioning here; http://semver.org/
-    version = (0, 1, 0)
-    # This makes you validator optional to the user.
-    # This is usually only if you are using the Pyblish frontend
-    # https://github.com/pyblish/pyblish-qml
     optional = True
 
     def process_instance(self, instance):
-        """
-        Document what this validator does when processing an instance.
-        Read more about what instances are here;
-        https://github.com/abstractfactory/pyblish/wiki/API-Instance
-        """
-
-        # This will print out information for users to see in the terminal
+        """Document what this validator does when processing an instance"""
+        # This will print out information for users to see in the terminal and GUI
         self.log.info('something')
 
     def repair_instance(self, instance):
-        """
-        Document what this validator does when repairing an instance.
+        """Document what this validator does when repairing an instance.
+
         This is called when the user decides to attempt auto-repairs
         on instances that failed the processing above.
+
         """
 ```
+
+
+**References**
+
+- [Instances](https://github.com/abstractfactory/pyblish/wiki/API-Instance)
+- [Pyblish GUI](https://github.com/pyblish/pyblish-qml)
+- [Families](https://github.com/abstractfactory/pyblish/wiki/Family)
