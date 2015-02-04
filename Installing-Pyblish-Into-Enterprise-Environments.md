@@ -14,6 +14,8 @@ But in an enterprise environment, there are typically more requirements in play 
 
 This guide will show you what these hoops look like and how you can jump through them. It will assume you are running Windows and Maya, in an environment where all workstations have access to a common network drive.
 
+> It's assumed you are *not* launching your applications through any form of wrapper/bootstrap.
+
 # Step 1/3 - Installing the libraries
 
 A vanilla `pip install` is best for learning about and testing Pyblish in a closed, personal environment, as it will install it locally into the system-wide repository of Python packages.
