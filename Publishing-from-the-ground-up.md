@@ -1,8 +1,10 @@
-This document is intended for beginners and those looking to get a ground-up understanding of what "publishing" means. 
+This document is intended for those looking to get a ground-up understanding of what "publishing" means. 
 
 # Overview
 
-It will walk you through a series of examples using nothing but plain Python and Autodesk Maya.
+To "*publish*" generally means to "*make something public*". As craftsmen, it is important that we make a clear distinction between what is rough and what is presentable; between what is optimal while working and preferable to consumers of our efforts.
+
+In this document, I'll show you where this line goes and how publishing can re-enforce it.
 
 <br>
 
