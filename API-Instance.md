@@ -25,7 +25,24 @@ The word "instance" generally refers to "an occurence" of something. This *somet
 
 Let's take an example.
 
-Each file on your file-system refers to data in your disk. If you copy a file and paste it somewhere else, you end up with two files that refer to *two different sets of data*. This is because the copy you made is reflected on disk such that the data it was originally referring to was copied as well.
+```bash
+                               
+# Copy & Paste                    |       # Hard Link
+     _______        _______       |        _______        _______   
+    |      |\      |      |\      |       |      |\      |      |\  
+    |       |      |       |      |       |       |      |       |  
+    |   A   |      |   A   |      |       |   A   |      |   B   |
+    |       |      |       |      |       |       |      |       |  
+    |_______|      |_______|      |       |_______|      |_______|  
+        |              |          |            \           /
+        |              |          |             \         / 
+     ___|___        ___|___       |              \_______/
+    |       |      |       |      |              |       |
+    |   A   |      |   B   |      |              |   A   |
+    |_______|      |_______|      |              |_______|
+```
+
+Each file on your file-system refers to data in your disk. If you copy a file and paste it somewhere else, you end up with two files that refer to *two different sets of data*. This is because the copy you made of the file is also made of the data on disk.
 
 You can confirm this by keeping an eye on the disk usage before and after you make the copy. It increases.
 
