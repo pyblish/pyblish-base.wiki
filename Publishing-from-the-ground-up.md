@@ -83,7 +83,7 @@ from maya import cmds
 # What do we validate?
 # ---------------------------------------------------------------
 
-nodes_to_validate = cmds.ls()
+nodes_to_validate = list()
 
 # ---------------------------------------------------------------
 # How do we validate?
@@ -108,7 +108,7 @@ for node in nodes_to_validate:
 print "There were %i invalid names in this scene!" % len(exceptions)
 ```
 
-If we run this example, we'll find our scene is already full of errors; around 47 of them. That's because, currently, we are treating *everything* as output. Let's clearly distinguish between what is output and what is not.
+Next, we need to figure out what nodes we are interested in validating.
 
 <br>
 
@@ -123,7 +123,6 @@ from maya import cmds
 # What do we validate?
 # ---------------------------------------------------------------
 
-cmds.createNode("transform", name="MyAsset")
 nodes_to_validate = cmds.listRelatives("MyAsset",
                                        type="transform",
                                        allDescendents=True) or list()
@@ -159,62 +158,9 @@ Now, everything we store within this parent will be validated.
 
 This should give us enough room to work, but before we move on, let's clean up our code by storing it in a few neatly named functions that we can easily call to validate our scene.
 
-```python
-from maya import cmds
+- [Implementation Snippet](https://gist.github.com/mottosso/f49608433e03413518e6)
 
-def validate_and_report():
-    """Validate scene and report status
-
-    This function will look for a parent called "MyAsset"
-    and evaluate whether all subsequent childen are valid.
-    
-    """
-
-    results = _validate_scene()
-    _interpret_results(results)
-
-
-def _validate_scene():
-    """Ensure children of MyAsset follow naming convention"""
-
-    if not cmds.objExists("MyAsset"):
-        return
-
-    nodes_to_validate = cmds.listRelatives("MyAsset",
-                                           type="transform",
-                                           allDescendents=True) or list()
-
-    def validate_naming_convention(name):
-        if name[0] != name[0].upper():
-            raise ValueError("\"%s\" did not start with "
-                             "a capital letter" % name)
-
-    results = list()
-    for node in nodes_to_validate:
-        try:
-            validate_naming_convention(node)
-        except Exception as e:
-            results.append(e)
-    
-    return results
-
-
-def _interpret_results(results):
-    """Print results to standard out"""
-
-    print  # newline
-    if not results:
-        print "Scene is perfectly valid."
-        print
-        return
-
-    print
-    print "There were %i invalid names in this scene!" % len(exceptions)
-    for result in results:
-        print "\t- %s" % result
-```
-
-Now we can call upon this function whenever we want to validate our scene. Let's try it out. Feel free to run this and continue working in a new tab. Maya will remember what we've done here.
+Now we can call upon this function whenever we want to validate our scene. Let's try it out.
 
 ```python
 >>> validate_and_report()
