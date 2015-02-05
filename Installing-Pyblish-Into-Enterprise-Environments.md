@@ -47,7 +47,7 @@ $ git clone https://github.com/pyblish/pyblish-qml.git
 $ git clone https://github.com/pyqt/python-qt5.git
 ```
 
-> Note that `python-qt5` takes a minute to clone and takes up around 50mb.
+> Note that `python-qt5` is a ~50mb download and expands to ~400mb.
 
 <br>
 <br>
