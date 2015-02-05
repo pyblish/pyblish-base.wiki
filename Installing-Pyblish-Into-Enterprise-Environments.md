@@ -127,6 +127,10 @@ pyblish_maya.setup()
 
   ![image](https://cloud.githubusercontent.com/assets/2152766/6020724/4122c976-aba7-11e4-9513-58b0f40f9fc5.png)
 
+<br>
+<br>
+<br>
+
 # Summary
 
 And that's about it. You now have access to Pyblish on any computer across your organisation with access to this one folder.
