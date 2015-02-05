@@ -9,11 +9,10 @@
        |                                        |
  ______|______                            ______|______
 |             |                          |             |
-|             | o- Pixel data            |             | o- Nodes
-|    Data     | o- Vertex data           |    Data     | o- Names
-|             | o- 01001010100           |             | o- Metadata
+|             | o- e.g. Pixels           |             | o- e.g. Nodes
+|    Data     | o- e.g. Vertices         |    Data     | o- e.g. Names
+|             | o- e.g. 001010100        |             | o- e.g. Metadata
 |_____________|                          |_____________|
-
 ```
 
 Instances are a core component of Pyblish. To understand what they are, think of this analogy; **instances** are the inverse of **files**. When you load a file into an application, you get an *instance* of that file.
