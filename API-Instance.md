@@ -19,6 +19,17 @@ Instances are a core component of Pyblish. To understand what they are, think of
 
 Thus, when constructing an `Instance`, consider what you intend to persist on disk.
 
+```python
+# Examples
+
+import pyblish.api
+
+instance = pyblish.api.Instance(name="MyInstance")
+instance.data["name"] = "My instance."
+instance.add("NodeName1")
+instance.add(custom_object)
+```
+
 ## Origins of Instance
 
 The word "instance" generally refers to "an occurence" of something. This *something* may occur multiple times, but it still refers to the same *something*.
