@@ -67,13 +67,15 @@ import os
 import sys
 base = r"c:\pyblish"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
+    # Expose libraries to Maya.
     sys.path.insert(0, os.path.join(base, repo))
+
+    # Also expose libraries to any child processes of Maya (such as our GUI)
     os.environ["PYTHONPATH"] += ";" + os.path.join(base, repo)
 
 
-# We'll need this for the GUI
+# This is required by our GUI, but not Maya
 os.environ["PYTHONPATH"] += ";" + os.path.join(base, "python-qt5")
-os.environ["QML2_IMPORT_PATH"] = os.path.join(base, "python-qt5", "PyQt5", "qml")
 ```
 
   *Where `base` points to where you initially cloned the libraries.
