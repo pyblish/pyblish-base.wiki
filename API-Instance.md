@@ -49,7 +49,7 @@ Let's take an example.
  ___|___        ___|___       |              \_______/
 |       |      |       |      |              |       |
 |   A   |      |   B   |      |              |   A   |
-|_______|      |_______|      |              |____
+|_______|      |_______|      |              |_______|
 ```
 
 Each file on your file-system refers to data in your disk. If you copy a file and paste it somewhere else, you end up with two files that refer to *two different sets of data*. This is because the copy you made of the file is also made of the data on disk.
