@@ -137,42 +137,4 @@ c:\pyblish
 
 In this guide, it's assumed that your networked location is "mapped". I.e. has an associated drive-letter, such as `Z:\` or `X:\`.
 
-# FAQ
-
-> ImportError: DLL load failed: The specified module could not be found.
-
-The PyQt5 version you just installed was compiled with Visual Studio 2013 and thus requires that you also install the Microsoft Visual C++ 2013 Redistributable for 64-bit machines.
-
-If you don't have this installed, you might be seeing this error. 
-
-You can install it from here:
-
-- http://www.microsoft.com/en-us/download/details.aspx?id=40784
-
-This would install it into your local machine, but as we're interested in getting PyQt5 working from a networked location, we can't rely on local installs.
-
-In an upcoming version of the PyQt5 installation, this will no longer necessary, but until then you can insulate your installation by including the re-distributable manually.
-
-**Manually insulate your installation**
-
-1. Install the re-distributable
-2. Copy `c:\Windows\System32\msvcr120.dll` into the `PyQt5` directory of your `python-qt5` repository that we cloned above.
-
-  ```bash
-  # E.g.
-  c:\pyblish\python-qt5\PyQt5\msvcr120.dll
-  ```
-
-You should now be able to run PyQt5 by simply including this repository onto your `PYTHONPATH`.
-
-> This application failed to start because it could not find or load the Qt platform plugin "windows".
-
-If you're seeing this error, you might need an additional environment variable added to the `userSetup.py` above.
-
-```python
-# We'll need this for the GUI
-...
-os.environ['QT_QPA_PLATFORM_PLUGIN_PATH'] = os.path.join(base, "python-qt5", "PyQt5", "plugins", "platforms")
-```
-
 More information [**here**](https://github.com/pyqt/python-qt5/issues/2)
