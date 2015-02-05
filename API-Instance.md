@@ -15,13 +15,24 @@
 |_____________|                          |_____________|
 ```
 
+
+<br>
+<br>
+<br>
+
+# Description
+
 Instances are a core component of Pyblish. To understand what they are, think of this analogy; **instances** are the inverse of **files**. When you load a file into an application, you get an *instance* of that file.
 
 Thus, when constructing an `Instance`, consider what you intend to persist on disk.
 
-```python
+<br>
+<br>
+<br>
+
 # Examples
 
+```python
 import pyblish.api
 
 instance = pyblish.api.Instance(name="MyInstance")
@@ -30,7 +41,11 @@ instance.add("NodeName1")
 instance.add(custom_object)
 ```
 
-## Origins of Instance
+<br>
+<br>
+<br>
+
+# Origin
 
 The word "instance" generally refers to "an occurence" of something. This *something* may occur multiple times, but it still refers to the same *something*.
 
