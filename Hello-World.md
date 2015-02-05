@@ -1,47 +1,169 @@
-I'm roughing out a tutorial for the absolute beginner, but it struck me that before we can get to a "Hello World"-style example, we must first explain what an `Instance` and `Selection` is.
+# Overview
 
-**Ideal table of contents**
+This page will walk you through the simplest of examples in using Pyblish and Autodesk Maya.
 
-1. `pip install pyblish`
-1. Develop plug-in (validator)
-1. Launch any app (maya)
-1. `import pyblish`
-1. Register plugin
-1. Publish
+**Table of contents**
 
-**Actual table of contents**
+- [Installing Pyblish](#installing-pyblish)
+- [Writing a validator](#writing-a-validator)
+- [Validating something](#validating-something)
 
-1. install pyblish (plain)
-1. explain instance
-1. explain selection
-1. develop plug-in (selector and validator)
-1. save plugin
-1. explain discovery and plug-in naming convention
-1. register plug-in path
-1. launch any app (maya)
-1. import pyblish
-1. publish, and see validator in action.
+<br>
+<br>
+<br>
 
-Here's where I need your help. How can we reach the ideal table of contents for a beginner-tutorial?
+# Step 1/3 - Installing Pyblish
 
-### Problem
+In a terminal, type this in.
 
-We must explain selection and instances, before being able to make a simple validation.
+```bash
+$ pip install pyblish
+```
 
-##### Solution 1
+<br>
+<br>
+<br>
 
-Default to ALL when no selectors are present?
+# Step 2/3 - Writing A Validator
 
-> This can be problematic when a user wishes to try the basic tutorial again, but has left a number of unused selectors lying around and thus wonder why the tutorial is no longer working.
+Pyblish is about preventing *bad data* from leaving an artist's workspace. For it to do that, we need to tell it what "bad" actually means.
 
-##### Solution 2
+In your favourite text editor, type this in.
 
-Default to ALL when no instances are found?
+```python
+def validate_naming_convention(name):
+    if name[0] != name[0].upper():
+        raise ValueError("\"%s\" did not start with "
+                         "a capital letter" % name)
+```
 
-> This can be problematic, as it's possible for advanced users to also not find any instances, which may make it look like it's acting on it's own.
+There. You and I have just decided that any name that *doesn't* start with a capital letter is *wrong*. Let's test this out to make sure that it does what we'd expect.
 
-##### Solution 3
+<br>
 
-Include default selector?
+### Test it out
 
-> We still need to explain what instances are, and which convention do we follow? No matter how we select, it may give a negative impression on someone who expects selection to work differently, or who don't think in terms of settings-per-asset?
+```python
+validate_naming_convention("Good")
+# So far, so good
+validate_naming_convention("bad")
+# ValueError: "bad" did not start with a capital letter
+```
+
+Just as we had expected, any name that doesn't start with a capital letter is out-right wrong!
+
+<br>
+<br>
+<br>
+
+# Validating Something
+
+A validator is meant to look at a piece of *data* and determine whether or not it is *valid*. But where does this data come from, and why isn't it valid to begin with?
+
+```python
+ _____________            __________________             ____________ 
+|             |          |                  |           |            |
+|             |          |                  |           |            |
+|  Good data  o---------->  Transformation  o----------->  Bad data  |
+|             |          |                  |           |            |
+|_____________|          |__________________|           |____________|
+```
+
+Somewhere in-between data entering and leaving a transformation, it went bad. This is what we're here to prevent. But what is the data?
+
+Let's make some assumptions.
+
+```yaml
+data in: A drawing
+transformer: You
+data out: A 3d model
+```
+
+Let's launch Maya and open up the Script Editor.
+
+```python
+from maya import cmds
+
+cmds.file(new=True, force=True)
+
+# ---------------------------------------------------------------
+# What do we validate?
+# ---------------------------------------------------------------
+
+nodes_to_validate = cmds.ls()
+
+# ---------------------------------------------------------------
+# How do we validate?
+# ---------------------------------------------------------------
+
+def validate_naming_convention(name):
+    if name[0] != name[0].upper():
+        raise ValueError("\"%s\" did not start with "
+                         "a capital letter" % name)
+
+# ---------------------------------------------------------------
+# Do it.
+# ---------------------------------------------------------------
+
+exceptions = list()
+for node in nodes_to_validate:
+    try:
+        validate_naming_convention(node)
+    except Exception as e:
+        exceptions.append(e)
+
+print "There were %i invalid names in this scene!" % len(exceptions)
+```
+
+### There were 47 invalid names in this scene!
+
+Woah! How can this be!? We haven't even gotten started making anything, and our scene is already a mess?!
+
+Looks like we'll have to get a little more restrictive about what to validate; how about, instead of validating *everything*, we only validate children of a parent called e.g. "MyAsset"?
+
+```python
+from maya import cmds
+
+cmds.file(new=True, force=True)
+
+# ---------------------------------------------------------------
+# What do we validate?
+# ---------------------------------------------------------------
+
+cmds.createNode("transform", name="MyAsset")
+nodes_to_validate = cmds.listRelatives("MyAsset",
+                                       type="transform",
+                                       allDescendents=True) or list()
+
+# ---------------------------------------------------------------
+# How do we validate?
+# ---------------------------------------------------------------
+
+def validate_naming_convention(name):
+    if name[0] != name[0].upper():
+        raise ValueError("\"%s\" did not start with "
+                         "a capital letter" % name)
+
+# ---------------------------------------------------------------
+# Do it.
+# ---------------------------------------------------------------
+
+exceptions = list()
+for node in nodes_to_validate:
+    try:
+        validate_naming_convention(node)
+    except Exception as e:
+        exceptions.append(e)
+
+print "There were %i invalid names in this scene!" % len(exceptions)
+```
+
+## There were 0 invalid names in this scene!
+
+Now there's a number we can all enjoy! But, we haven't really talked about what we would *like* to validate.
+
+<br>
+<br>
+<br>
+
+# Validate Something 2
