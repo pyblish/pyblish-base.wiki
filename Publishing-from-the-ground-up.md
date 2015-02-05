@@ -17,7 +17,7 @@ It will walk you through a series of examples using nothing but plain Python and
 
 # Step 1/2 - Writing A Validator
 
-Pyblish is about preventing *bad data* from leaving an artist's workspace. For it to do that, we need to tell it what "bad" actually means.
+Publishing is about preventing *bad data* from leaving an artist's workspace. For that to happen, we need to first define what "bad" means.
 
 Open up the Maya Script Editor and type this in.
 
@@ -79,33 +79,26 @@ Let's have a look at what we've got to deal with.
 ```python
 from maya import cmds
 
-# ---------------------------------------------------------------
 # What do we validate?
-# ---------------------------------------------------------------
-
 nodes_to_validate = list()
 
-# ---------------------------------------------------------------
-# How do we validate?
-# ---------------------------------------------------------------
 
 def validate_naming_convention(name):
     if name[0] != name[0].upper():
         raise ValueError("\"%s\" did not start with "
                          "a capital letter" % name)
 
-# ---------------------------------------------------------------
-# Do it.
-# ---------------------------------------------------------------
+def validate_and_report():
+    exceptions = list()
+    for node in nodes_to_validate:
+        try:
+            validate_naming_convention(node)
+        except Exception as e:
+            exceptions.append(e)
 
-exceptions = list()
-for node in nodes_to_validate:
-    try:
-        validate_naming_convention(node)
-    except Exception as e:
-        exceptions.append(e)
+    print "There were %i invalid names in this scene!" % len(exceptions)
 
-print "There were %i invalid names in this scene!" % len(exceptions)
+validate_and_report()
 ```
 
 Next, we need to figure out what nodes we are interested in validating.
@@ -119,35 +112,27 @@ How about, instead of validating *everything*, we only validate children of a pa
 ```python
 from maya import cmds
 
-# ---------------------------------------------------------------
 # What do we validate?
-# ---------------------------------------------------------------
-
 nodes_to_validate = cmds.listRelatives("MyAsset",
                                        type="transform",
                                        allDescendents=True) or list()
-
-# ---------------------------------------------------------------
-# How do we validate?
-# ---------------------------------------------------------------
 
 def validate_naming_convention(name):
     if name[0] != name[0].upper():
         raise ValueError("\"%s\" did not start with "
                          "a capital letter" % name)
 
-# ---------------------------------------------------------------
-# Do it.
-# ---------------------------------------------------------------
+def validate_and_report():
+    exceptions = list()
+    for node in nodes_to_validate:
+        try:
+            validate_naming_convention(node)
+        except Exception as e:
+            exceptions.append(e)
 
-exceptions = list()
-for node in nodes_to_validate:
-    try:
-        validate_naming_convention(node)
-    except Exception as e:
-        exceptions.append(e)
+    print "There were %i invalid names in this scene!" % len(exceptions)
 
-print "There were %i invalid names in this scene!" % len(exceptions)
+validate_and_report()
 ```
 
 Now, everything we store within this parent will be validated.
@@ -169,7 +154,7 @@ Scene is perfectly valid.
 
 <br>
 
-#### Creating A Mess
+#### Make A Mess
 
 Now let's imagine that our input is a drawing of a cube and that our goal is to transform this 2d drawing into a 3d model.
 
