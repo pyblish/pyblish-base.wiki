@@ -1,18 +1,39 @@
 ```bash
-   ______
-  |      |\   o- Name
-  |        |  o- Size
-  |  File  |  o- Permissions
-  |        |  o- Modified date
-  |________|
-       |
- ______|______
-|             |
-|             | o- Pixel data
-|    Data     | o- Vertex data
-|             | o- 01001010100
-|_____________|
+   ______                                    ________
+  |      |\   o- Name                       /        \    o- Name
+  |        |  o- Size                      /          \   o- Attributes
+  |  File  |  o- Permissions              /  Instance  \  o- Author
+  |        |  o- Modified date            \            /
+  |________|                               \          /
+       |                                    \________/
+       |                                        |
+ ______|______                            ______|______
+|             |                          |             |
+|             | o- Pixel data            |             | o- Nodes
+|    Data     | o- Vertex data           |    Data     | o- Names
+|             | o- 01001010100           |             | o- Metadata
+|_____________|                          |_____________|
 
 ```
 
 Instances are a core component of Pyblish. To understand what they are, think of this analogy; **instances** are the inverse of **files**. When you load a file into an application, you get an *instance* of that file.
+
+## Origins of Instance
+
+The word "instance" generally refers to "an occurence" of something. This *something* may occur multiple times, but it still refers to the same *something*.
+
+Let's take an example.
+
+Each file on your file-system refers to data in your disk. If you copy a file and paste it somewhere else, you end up with two files that refer to *two different sets of data*. This is because the copy you made is reflected on disk such that the data it was originally referring to was copied as well.
+
+You can confirm this by keeping an eye on the disk usage before and after you make the copy. It increases.
+
+On the other hand, if you create what is known as a "hard link"* to this file, you will also end up with two files. But this time, the two different files will refer to *the same set of data*.
+
+Thus, no matter how many hard links you make, you will never spend any more disk space that what is required to store the handle to the file (a few bytes at most).
+
+In Pyblish, this concept is very much the same.
+
+In fact, you can think of an `Instance` as the *inverse* of a file. When loading a file into an application, what you end up with is the *instance* of that file. No matter how many times you load the file, each *instance* will refer to the same file on disk.
+
+* [Hard link](http://en.wikipedia.org/wiki/Hard_link)
