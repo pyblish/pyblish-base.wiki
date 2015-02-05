@@ -1,10 +1,11 @@
 # Overview
 
-This page will walk you through the simplest of examples in using Pyblish and Autodesk Maya.
+This document is intended for those new to publishing and would like to get a ground-up understanding of what "publishing" means. It will walk you through a series of examples using nothing but plain Python and Autodesk Maya, but applies equally well to any software.
+
+<br>
 
 **Table of contents**
 
-- [Installing Pyblish](#installing-pyblish)
 - [Writing a validator](#writing-a-validator)
 - [Validating something](#validating-something)
 
@@ -12,19 +13,7 @@ This page will walk you through the simplest of examples in using Pyblish and Au
 <br>
 <br>
 
-# Step 1/3 - Installing Pyblish
-
-In a terminal, type this in.
-
-```bash
-$ pip install pyblish
-```
-
-<br>
-<br>
-<br>
-
-# Step 2/3 - Writing A Validator
+# Step 1/2 - Writing A Validator
 
 Pyblish is about preventing *bad data* from leaving an artist's workspace. For it to do that, we need to tell it what "bad" actually means.
 
@@ -56,7 +45,7 @@ Just as we had expected, any name that doesn't start with a capital letter is ou
 <br>
 <br>
 
-# Validating Something
+# Step 2/2 - Validating Something
 
 A validator is meant to look at a piece of *data* and determine whether or not it is *valid*. But where does this data come from, and why isn't it valid to begin with?
 
