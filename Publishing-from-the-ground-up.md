@@ -60,7 +60,7 @@ A validator is meant to look at a piece of *data* and determine whether or not i
 |_____________|          |__________________|           |____________|
 ```
 
-The story begins at where data of one kind is about to be transformed into data or another kind. Somewhere in-between data entering and leaving a transformation, it can sometimes go bad and this is what we're here to prevent. 
+The story begins at where data of one kind is about to be transformed into data of another kind. Somewhere in-between data entering and leaving a transformation, it can sometimes go bad and this is what we're here to prevent. 
 
 Let's make some assumptions about what the data and transformation is.
 
