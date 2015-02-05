@@ -140,5 +140,3 @@ c:\pyblish
 ```
 
 In this guide, it's assumed that your networked location is "mapped". I.e. has an associated drive-letter, such as `Z:\` or `X:\`.
-
-More information [**here**](https://github.com/pyqt/python-qt5/issues/2)
