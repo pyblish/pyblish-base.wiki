@@ -16,6 +16,10 @@ This guide will show you what these hoops look like and how you can jump through
 
 > It's assumed you are *not* launching your applications through any form of wrapper/bootstrap, such as a launcher or handmade `.bat` script. If you are, some of the below can be simplified with a little creativity.
 
+<br>
+<br>
+<br>
+
 # Step 1/3 - Installing the libraries
 
 A vanilla `pip install` is best for learning about and testing Pyblish in a closed, personal environment, as it will install it locally into the system-wide repository of Python packages.
@@ -44,6 +48,10 @@ $ git clone https://github.com/pyqt/python-qt5.git
 ```
 
 > Note that `python-qt5` takes a minute to clone and takes up around 50mb.
+
+<br>
+<br>
+<br>
 
 # Step 2/3 - Exposing Pyblish to Maya
 
@@ -97,6 +105,10 @@ You also have the option of making these additions permanent. This is recommende
 2. Add the above `sys.path` modifications into it.
 
 If your studio have a studio-wide `userSetup.py`, this would be the ideal place to store this in order to make Pyblish accessible by everyone sharing it.
+
+<br>
+<br>
+<br>
 
 # Step 3/3 - Integrating Pyblish into Maya
 
