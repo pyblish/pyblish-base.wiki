@@ -1,5 +1,11 @@
 This document is intended for those looking to get a ground-up understanding of what "publishing" means. 
 
+# Requirements Gathering
+
+<br>
+<br>
+<br>
+
 # Overview
 
 To "*publish*" generally means to "*make something public*". As craftsmen, it is important that we make a clear distinction between what is rough and what is presentable; between what is optimal while working and preferable to consumers of our efforts.
