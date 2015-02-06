@@ -22,7 +22,7 @@
 
 # Description
 
-Instances are a core component of Pyblish. To understand what they are, think of this analogy; **instances** are the inverse of **files**; i.e. when you load a file into an application, you get an *instance* of that file.
+Instances are a core component of Pyblish. To get a sense of what they are, think of **instances** as the inverse of **files**; i.e. when you load a file into an application, you get an *instance* of that file.
 
 Thus, when constructing an `Instance`, there are two considations to make.
 
