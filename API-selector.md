@@ -1,3 +1,6 @@
+[[https://cloud.githubusercontent.com/assets/2152766/6076168/2997b578-add7-11e4-9d90-5a097684a9df.png|width=400px]]
+
+
 # Description
 
 Collect data to be used during subsequent processing - validation, extraction and conform - into the [`Context`][context]. Any data collected here will be accessible by other plug-ins that come after it (see [[Processing Order|Processing Order]] for more).
