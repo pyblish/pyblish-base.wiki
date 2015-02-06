@@ -3,7 +3,7 @@
 
 # Description
 
-Collect data to be used during subsequent processing - validation, extraction and conform - into the [`Context`][context]. Any data collected here will be accessible by other plug-ins that come after it (see [[Processing Order|Processing Order]] for more).
+Collect data to be used during subsequent processing - validation, extraction and conform - into the [`Context`][context]. Any data collected here will be accessible by other plug-ins that come after it (see [[Processing Order|Process]] for more).
 
 The goal of a selector is to minimise the interaction between subsequent plug-ins and a host, such as Maya. Let you selector parse your assets and provide validators with the information they need in order to make a proper evaluation of the validity of them.
 
