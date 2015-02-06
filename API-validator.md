@@ -1,4 +1,28 @@
-### Example
+```
+  _______                                  _____
+         |                                |
+input    |------ is valid? ----- yes ---->|  output
+  _______|           |                    |_____
+     ^               |
+     |               no
+     |               |
+     |_______________|
+```
+
+<br>
+<br>
+<br>
+
+# Description
+
+Determine whether or not an [`Instance`](api-instance) is valid.
+
+
+<br>
+<br>
+<br>
+
+# Example
 
 ```python
 import pyblish.api
