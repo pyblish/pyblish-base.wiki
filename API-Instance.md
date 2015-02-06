@@ -44,6 +44,14 @@ instance.add("NodeName1")
 instance.add(custom_object)
 ```
 
+```python
+import pyblish.api
+
+context = pyblish.api.Context()
+instance_a = pyblish.api.Instance(name="MyInstanceA", parent=context)
+instance_b = context.create_instance(name="MyInstanceB")
+```
+
 <br>
 <br>
 <br>
