@@ -4,7 +4,7 @@ import pyblish.api
 
 @pyblish.api.log  # Attach a log to the Selector, accessible as `self.log`
 class MySelector(pyblish.api.Selector):
-    """Document what problem your selector selects
+    """Document what is included during selection
 
     This may get picked up and displayed to users by a GUI.
 
@@ -19,15 +19,19 @@ class MySelector(pyblish.api.Selector):
     version = (0, 1, 0)
 
     def process_context(self, context):
-
-        # This creates an instance to pass along to validation, extraction and conform.
+        # This creates an instance that is passed along
+        # to validation, extraction and conform.
         instance = context.create_instance(name='MyInstance')
 
-        # This adds data to the instance to be used later.
-        data = {'question': 42}
-        instance.add(data)
+        # The contents of an instance is accessible to
+        # Validator, Extractor and Conformer plug-ins.
+        content = {'question': 42}
+        instance.add(content)
 
-        # This sets specific values on the instance
+        # Metadata is also accessible to them and is typically
+        # used to govern publishing behaviour or to be directly
+        # outputted to a augment a file in the form of database
+        # entries or side-car files.
         instance.set_data('family', value='writeNodes')
 ```
 
