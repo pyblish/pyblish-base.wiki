@@ -58,7 +58,7 @@ $ git clone https://github.com/pyqt/python-qt5.git
 In order to make Maya aware of Pyblish, we have a number of options.
 
 1. Modify system-wide `PYTHONPATH` prior to launch
-2. Modify local `PYTHONPATH` prior to launch
+2. Modify local `PYTHONPATH` prior to launch (batch files, bootstrapers, etc.)
 3. Append to `sys.path` from within the application
 
 (1) might not be feasable for you and (2) requires your users to either manually modify `PYTHONPATH` themselves before running Maya, or that they have access to a script that does it for them.
