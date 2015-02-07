@@ -1,7 +1,5 @@
 This document is intended for those looking to get a ground-up understanding of what "publishing" means. 
 
-# Requirements Gathering
-
 <br>
 <br>
 <br>
@@ -16,171 +14,129 @@ In this document, I'll show you where this line goes and how publishing can re-e
 
 **Table of contents**
 
-- [Writing a validator](#writing-a-validator)
-- [Validating something](#validating-something)
+- [Requirements Gathering](#13---requirements-gathering)
+- [Writing a validator](#23---writing-a-validator)
+- [Validating something](#33---validating-something)
 
 <br>
 <br>
-<br>
 
-# Step 1/2 - Writing A Validator
 
-Publishing is about preventing *bad data* from leaving an artist's workspace. For that to happen, we need to first define what "bad" means.
+#### Downloading the tutorial content
 
-Open up the Maya Script Editor and type this in.
+This is the content we will be working with throughout this tutorial. Clone this if you would like to follow along!
 
-```python
-def validate_naming_convention(name):
-    if name[0] != name[0].upper():
-        raise ValueError("\"%s\" did not start with "
-                         "a capital letter" % name)
+ ```cmd
+$ git clone https://gist.github.com/53603e9c29799ca6945d.git tutorial1
+$ cd tutorial1
 ```
 
-There. You and I have just decided that any name that *doesn't* start with a capital letter is *wrong*. Let's test this out to make sure that it does what we'd expect.
+You can browse the files [**here**](https://gist.github.com/mottosso/53603e9c29799ca6945d).
+
+
+<br>
+<br>
+<br>
+
+
+# 1/3 - Requirements Gathering
+
+Prior to writing any code, it is important to gain an understanding of what it is you are going to write.
+
+We'll be making a collaborative text document and force upon this a fixed set of constraints or requirements that will need to be adhered to whenever the document is to be shared with others.
+
+
+<br>
+<br>
+<br>
+
+
+# 2/3 - Writing A Validator
+
+Let's put the above requirement in terms that a computer can understand. 
+
+The implementation of a requirement is referred to as a *constraint*. Open up your favourite text editor and type this in.
+
+```python
+def constraint(text):
+    for sentence in text.split(". "):
+        if sentence and sentence[0] != sentence[0].upper():
+            raise ValueError("\"%s\" did not start with "
+                             "a capital letter" % sentence)
+```
 
 <br>
 
 #### Test it out
 
-```python
-validate_naming_convention("Good")
-# So far, so good
-validate_naming_convention("bad")
-# ValueError: "bad" did not start with a capital letter
+Let's make sure it does what we intended.
+
+```cmd
+$ test.py tortoise_and_the_hare_final.md
+Passed: "tortoise_and_the_hare_final.md"
+
+$ test.py tortoise_and_the_hare_wip.md
+Failed: "tortoise_and_the_hare_wip.md"
+
+"the hare laughed at the tortoise's feet but the tortoise declared, 'i will beat you in a race!' the
+ hare replied, 'those are just words" did not start with a capital letter
 ```
 
-Just as we had expected, any name that doesn't start with a capital letter is out-right wrong!
 
 <br>
 <br>
 <br>
 
-# Step 2/2 - Validating Something
 
-A validator is meant to look at a piece of *data* and determine whether or not it is *valid*. But where does this data come from, and why isn't it valid to begin with?
+# 3/3 - Validating
 
-```python
- _____________            __________________             ____________ 
-|             |          |                  |           |            |
-|             |          |                  |           |            |
-|  Good data  o---------->  Transformation  o----------->  Bad data  |
-|             |          |                  |           |            |
-|_____________|          |__________________|           |____________|
+The is a common source of error is *change*. We can prove this by making a small change to our text and validating it once more.
+
+**tortoise_and_the_hare.md**
+
+1. On the first line
+2. Change `The`
+3. To `the`
+
+ ```
+the hare laughed at the tortoise's feet but the tortoise declared..
 ```
 
-The story begins at where data of one kind is about to be transformed into data of another kind. Somewhere in-between data entering and leaving a transformation, it can sometimes go bad and this is what we're here to prevent. 
+4. Save as `tortoise_and_the_hare_wip1.md`
+5. Test
 
-Let's make some assumptions about what the data and transformation is.
+ ```cmd
+$ test.py tortoise_and_the_hare_wip1.md
+Failed: "tortoise_and_the_hare_wip1.md"
 
-```yaml
-data in: A drawing
-data out: A 3d model
-transformer: You
+"the hare laughed at the tortoise's feet but the tortoise declared, 'I will beat you in a race!'" di
+d not start with a capital letter
 ```
+
+At this point, we know that our change has made the text *invalid* and can take the appropriate action to redeem the error.
+
+**To redeem yourself**
+
+1. Change `the` to `The`
+
+ ```md
+The hare laughed at the tortoise's feet but the tortoise declared..
+```
+
+2. Save as `tortoise_and_the_hare_wip2.md`
+3. Run test
+
+ ```cmd
+$ test.py tortoise_and_the_hare_wip2.md
+Passed: "tortoise_and_the_hare_wip2.md"
+```
+
+We can now pass our changes along to the next writer, or announce it to the world!
 
 <br>
-
-#### Evaluating Our Environment
-
-Let's have a look at what we've got to deal with.
-
-```python
-from maya import cmds
-
-# What do we validate?
-nodes_to_validate = list()
-
-
-def validate_naming_convention(name):
-    if name[0] != name[0].upper():
-        raise ValueError("\"%s\" did not start with "
-                         "a capital letter" % name)
-
-def validate_and_report():
-    exceptions = list()
-    for node in nodes_to_validate:
-        try:
-            validate_naming_convention(node)
-        except Exception as e:
-            exceptions.append(e)
-
-    print "There were %i invalid names in this scene!" % len(exceptions)
-
-validate_and_report()
-```
-
-Next, we need to figure out what nodes we are interested in validating.
-
+<br>
 <br>
 
-#### Setting Up A Construction Zone
+# Conclusion
 
-How about, instead of validating *everything*, we only validate children of a parent called e.g. "MyAsset"?
-
-```python
-from maya import cmds
-
-# What do we validate?
-nodes_to_validate = cmds.listRelatives("MyAsset",
-                                       type="transform",
-                                       allDescendents=True) or list()
-
-def validate_naming_convention(name):
-    if name[0] != name[0].upper():
-        raise ValueError("\"%s\" did not start with "
-                         "a capital letter" % name)
-
-def validate_and_report():
-    exceptions = list()
-    for node in nodes_to_validate:
-        try:
-            validate_naming_convention(node)
-        except Exception as e:
-            exceptions.append(e)
-
-    print "There were %i invalid names in this scene!" % len(exceptions)
-
-validate_and_report()
-```
-
-Now, everything we store within this parent will be validated.
-
-<br>
-
-#### Implementation
-
-This should give us enough room to work, but before we move on, let's clean up our code by storing it in a few neatly named functions that we can easily call to validate our scene.
-
-- [Implementation Snippet](https://gist.github.com/mottosso/f49608433e03413518e6)
-
-Now we can call upon this function whenever we want to validate our scene. Let's try it out.
-
-```python
->>> validate_and_report()
-Scene is perfectly valid.
-```
-
-<br>
-
-#### Make A Mess
-
-Now let's imagine that our input is a drawing of a cube and that our goal is to transform this 2d drawing into a 3d model.
-
-We can achieve this by simply:
-
-```python
-from maya import cmds
-cmds.createNode("transform", name="MyAsset")
-cube, _ = cmds.polyCube()
-cmds.parent(cube, "MyAsset")
-```
-
-Let's ensure that our work is still valid.
-
-```python
->>> validate_and_report()
-There were 0 invalid names in this scene!
-	- "pCube1" did not start with a capital letter
-```
-
-Low and behold, the cube we made doesn't conform to our pre-defined standards of what is valid!
+We've now seen ...
