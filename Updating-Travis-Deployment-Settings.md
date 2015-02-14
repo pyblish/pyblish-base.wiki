@@ -1,0 +1,1 @@
+Note to self: Remember to encrypt key within the master repository, *not a fork*. The password is encrypted to only be allowed to come from a particular repository, which must be the master repository.
