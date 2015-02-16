@@ -33,6 +33,28 @@ Thus, when constructing an `Instance`, there are two considations to make.
 <br>
 <br>
 
+# Data
+
+An instance may contain *children* and *data*. You can think of these as *data* versus *metadata*, where the data is what makes the instance what it is whereas metadata describes it.
+
+```
+ Instance
+ _______________________________
+|  children           data      |
+|  __   __         _        _   |
+| |       |       /          \  |
+| | child |      | key: value | |
+| | child |      < key: value > |
+| | child |      | key: value | |
+| |__   __|       \_        _/  |
+|______________________________ |
+
+  .add(child)    .set_data(key, value)
+```
+
+<br>
+<br>
+<br>
 # Examples
 
 ```python
@@ -45,11 +67,28 @@ instance.add(custom_object)
 ```
 
 ```python
+# Creating an instance from a context automatically
+# makes it a child of that context.
+
 import pyblish.api
 
 context = pyblish.api.Context()
 instance_a = pyblish.api.Instance(name="MyInstanceA", parent=context)
 instance_b = context.create_instance(name="MyInstanceB")
+```
+
+```python
+# An example of Children and Data
+
+import pyblish.api
+
+instance = pyblish.api.Instance(name="Car")
+instance.add("wheels")
+instance.add("engine")
+
+instance.set_data("owner", "John Doe")
+instance.set_data("make", "Ford")
+instance.set_data("miles", "123")
 ```
 
 <br>
