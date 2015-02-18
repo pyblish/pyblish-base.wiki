@@ -37,9 +37,10 @@ Thus it is recommended to pull directly from source so as to reap the benefits o
 2. Type this in
 
   ```bash
-$ c:
-$ mkdir github  # Or whichever parent directory you prefer
-$ cd github
+$ z:
+$ cd network_location
+$ mkdir pyblish  # Or whichever parent directory you prefer
+$ cd pyblish
 $ git clone https://github.com/abstractfactory/pyblish.git
 $ git clone https://github.com/abstractfactory/pyblish-maya.git
 $ git clone https://github.com/pyblish/pyblish-endpoint.git
@@ -48,6 +49,28 @@ $ git clone https://github.com/pyqt/python-qt5.git
 ```
 
 > Note that `python-qt5` is a ~50mb download and expands to ~400mb.
+
+### Qt Configuration
+
+`pip` globally installs a `qt.conf` file next to your Python executable. We'll need to do this manually.
+
+1. In your Python directory
+
+2. E.g. `c:\Python27`
+
+3. Create a file `qt.conf`
+
+4. With this
+
+```bash
+[Paths]
+Prefix = z:/network_location/pyblish/python-qt5/PyQt5
+Binaries = z:/network_location/pyblish/python-qt5/PyQt5
+```
+
+4. Make sure to only use *forward slashes* (/) and no back slashes (\\).
+
+4. Where each path must point to the `PyQt5` subdirectory of where you cloned.
 
 <br>
 <br>
@@ -73,7 +96,7 @@ In order to make Maya aware of Pyblish, we have a number of options.
   ```python
 import os
 import sys
-base = r"c:\pyblish"
+base = r"z:\network_location\pyblish"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
     # Expose libraries to Maya.
     sys.path.insert(0, os.path.join(base, repo))
@@ -136,7 +159,7 @@ pyblish_maya.setup()
 And that's about it. You now have access to Pyblish on any computer across your organisation with access to this one folder.
 
 ```bash
-c:\pyblish
+z:\network_location\pyblish
 ```
 
 In this guide, it's assumed that your networked location is "mapped". I.e. has an associated drive-letter, such as `Z:\` or `X:\`.
