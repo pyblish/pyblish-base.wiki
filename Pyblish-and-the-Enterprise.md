@@ -41,8 +41,8 @@ $ z:
 $ cd network_location
 $ mkdir pyblish  # Or whichever parent directory you prefer
 $ cd pyblish
-$ git clone https://github.com/abstractfactory/pyblish.git
-$ git clone https://github.com/abstractfactory/pyblish-maya.git
+$ git clone https://github.com/pyblish/pyblish.git
+$ git clone https://github.com/pyblish/pyblish-maya.git
 $ git clone https://github.com/pyblish/pyblish-endpoint.git
 $ git clone https://github.com/pyblish/pyblish-qml.git
 $ git clone https://github.com/pyqt/python-qt5.git
