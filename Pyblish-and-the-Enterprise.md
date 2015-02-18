@@ -93,7 +93,7 @@ In order to make Maya aware of Pyblish, we have a number of options.
 1. Launch the Maya Script Editor
 2. Run this*
   
-  ```python
+```python
 import os
 import sys
 base = r"z:\network_location\pyblish"
