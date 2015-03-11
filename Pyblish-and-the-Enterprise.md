@@ -41,14 +41,14 @@ $ z:
 $ cd network_location
 $ mkdir pyblish  # Or whichever parent directory you prefer
 $ cd pyblish
-$ git clone https://github.com/pyblish/pyblish.git
-$ git clone https://github.com/pyblish/pyblish-maya.git
-$ git clone https://github.com/pyblish/pyblish-endpoint.git
-$ git clone https://github.com/pyblish/pyblish-qml.git
 $ git clone https://github.com/pyqt/python-qt5.git
+$ git clone https://github.com/pyblish/pyblish-suite.git
+$ cd pyblish-suite
+$ git submodule init
+$ git submodule update
 ```
 
-> Note that `python-qt5` is a ~50mb download and expands to ~400mb.
+> Note that `python-qt5` is a ~400mb download.
 
 ### Qt Configuration
 
@@ -81,7 +81,7 @@ Binaries = z:/network_location/pyblish/python-qt5/PyQt5
 In order to make Maya aware of Pyblish, we have a number of options.
 
 1. Modify system-wide `PYTHONPATH` prior to launch
-2. Modify local `PYTHONPATH` prior to launch (batch files, bootstrapers, etc.)
+2. Modify local `PYTHONPATH` prior to launch (batch files, bootstrappers, etc.)
 3. Append to `sys.path` from within the application
 
 (1) might not be feasable for you and (2) requires your users to either manually modify `PYTHONPATH` themselves before running Maya, or that they have access to a script that does it for them.
@@ -96,7 +96,8 @@ In order to make Maya aware of Pyblish, we have a number of options.
 ```python
 import os
 import sys
-base = r"z:\network_location\pyblish"
+
+base = r"z:\network_location\pyblish\pyblish-suite"
 for repo in ("pyblish", "pyblish-maya", "pyblish-endpoint", "pyblish-qml"):
     # Expose libraries to Maya.
     sys.path.insert(0, os.path.join(base, repo))
