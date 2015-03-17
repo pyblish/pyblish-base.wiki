@@ -56,3 +56,15 @@ If you are looking to draw UML, it is recommended that you use [UMLet](http://ww
 [TDD]: http://en.wikipedia.org/wiki/Test-driven_development
 [DDD]: http://en.wikipedia.org/wiki/Domain-driven_design
 [Agile Development]: http://en.wikipedia.org/wiki/Agile_software_development
+
+### File Convention
+
+Below are some file naming conventions used for Pyblish and any related packages.
+
+- Snake-case for all filenames. 
+  > Good: `my_file.py`<br>
+  Bad: `myFile`<br>
+  Bad: `Myfile_name`.py
+
+- `util.py` is used for publicly facing convenience functions/classes.
+- `lib.py` is the internal equivalent; only used by the package itself
