@@ -4,6 +4,8 @@ This page will take you through quickly getting started with Pyblish.
 <br>
 <br>
 
+# Basics
+
 To register a series of plug-ins, store them in a folder following the [[naming convention|Naming Convention]] and register them with Pyblish either by appending to an environment variable or calling the registration function.
 
 ```python
