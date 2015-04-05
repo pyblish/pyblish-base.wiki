@@ -27,6 +27,13 @@ import pyblish.api
 plugins = pyblish.api.discover()
 ```
 
+You can list all paths from which plug-ins were discovered using [`plugin_paths()`][plugin_paths].
+
+```python
+import pyblish.api
+paths = pyblish.api.plugin_paths()
+```
+
 And you can find all instances found by your selectors using `select()`.
 
 ```python
@@ -36,7 +43,7 @@ context = pyblish.util.select()
 
 The [`Context`][context] is a `list` subclass and contains all currently "selected" instances.
 
-And here is what a selector might look like.
+And here is what a [[selector|API-Selector]] might look like.
 
 **select_my_instance.py**
 
@@ -48,8 +55,10 @@ class SelectMyInstance(pyblish.api.Selector):
         context.create_instance(name="MyInstance")
 ```
 
+[selector]: https://github.com/pyblish/pyblish/wiki/API-Selector
 [discover]: http://docs.pyblish.com/en/latest/#pyblish.plugin.discover
 [context]: http://docs.pyblish.com/en/latest/#context
+[plugin_paths]: http://docs.pyblish.com/en/latest/#plugin-paths
 
 <br>
 <br>
@@ -57,7 +66,7 @@ class SelectMyInstance(pyblish.api.Selector):
 
 # Associate Instances with Plug-ins
 
-You can then associate an [`Instance`][instance] with another plug-in via their [`family`][family].
+You can then associate an [[Instance|API-Instance]] with another plug-in via their [[family|family]].
 
 **select_my_instance.py**
 
@@ -82,14 +91,16 @@ class ValidateInstance(pyblish.api.Validator):
             raise pyblish.api.ValidationError("%s not valid" % instance.name)
 ```
 
-To test it out, you can validate.
+To test it out, you can [[validate|API-Validator]].
 
 ```python
 import pyblish.util
 pyblish.util.validate()
 ```
 
-[instance]: http://docs.pyblish.com/en/latest/#instance
+[family]: https://github.com/pyblish/pyblish/wiki/Family
+[validate]: https://github.com/pyblish/pyblish/wiki/API-Validator
+[instance]: https://github.com/pyblish/pyblish/wiki/API-Instance
 
 <br>
 <br>
@@ -97,7 +108,7 @@ pyblish.util.validate()
 
 # Integrations
 
-To validate instances in a host such as Autodesk Maya, simply add it's executable to the `hosts` variable of your plug-in.
+To validate instances in a host such as Autodesk Maya, simply add it's executable to the [[hosts|Hosts]] variable of your plug-in.
 
 ```python
 import pyblish.api
