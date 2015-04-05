@@ -4,6 +4,7 @@
 
 Pyblish is an LGPL licensed publishing framework for the visual effects pipeline.
 
+- [[Getting Started|Getting Started with Pyblish]]
 - [Chat with us](https://gitter.im/pyblish/pyblish)
 
 ##### Contributors
