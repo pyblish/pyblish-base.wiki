@@ -85,7 +85,7 @@ class SelectMyInstance(pyblish.api.Selector):
 import pyblish.api
 class ValidateInstance(pyblish.api.Validator):
     hosts = ["python"]
-    family = ["myfamily"]
+    families = ["myfamily"]
     def process_instance(self, instance):
         if instance.name != "MyInstance":
             raise pyblish.api.ValidationError("%s not valid" % instance.name)
@@ -152,7 +152,7 @@ from maya import cmds
 
 class ValidateInstance(pyblish.api.Validator):
     hosts = ["maya"]
-    family = ["myfamily"]
+    families = ["myfamily"]
     def process_instance(self, instance):
         if not "MyNode" in instance:
             raise pyblish.api.ValidationError("'MyNode' must exist in Maya scene")
