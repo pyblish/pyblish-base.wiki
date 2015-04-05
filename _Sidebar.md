@@ -4,48 +4,43 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[Home|home]]
 - [[What is publishing?|what-is-publishing]]
-- [[Gameplan|gameplan]]
-- [[Scope|scope]]
-- [[Requirements|Requirements]]
-- [[Features|features]]
-- [[Assumptions|assumptions]]
-- [[UI/UX|ui-ux]]
- - [[Designer|designer]]
-- [[Style|style]]
-- [[Process|process]]
- - [[Selection|selection]]
- - [[Validation|validation]]
- - [[Extraction|extraction]]
- - [[Conform|conform]]
-- [[Use-case|use-case]]
-- [[Family|family]]
-- [[Tests|tests]]
-- [[Architecture|architecture]]
- - [[The Tale of Three APIs|Tale-of-Three-APIs]]
- - [[Selection|architecture,-selection]]
- - [[Validation|architecture,-validation]]
- - [[Extraction|architecture,-extraction]]
- - [[Plug-in system|plugin-system]]
- - [[Object Model|object-model]]
- - [[Configuration|configuration]]
- - [[Flow Graph|flow-graph]]
-- [[Integrations|integrations]]
- - [[Pyblish for Asana|pyblish-for-asana]]
- - [[Pyblish for Git|pyblish-for-git]]
- - [[Pyblish for Maya|pyblish-for-maya]]
- - [[Pyblish with OM|pyblish-with-open-metadata]]
+
+
+**Process**
+
+- [[Introduction|process]]
+- [[Selection|selection]]
+- [[Validation|validation]]
+- [[Extraction|extraction]]
+- [[Conform|conform]]
+
+**Architecture**
+
+- [[Introduction|architecture]]
+- [[The Tale of Three APIs|Tale-of-Three-APIs]]
+- [[Plug-in system|plugin-system]]
+- [[Object Model|object-model]]
+
+**Integrations**
+
+- [[Introduction|integrations]]
+- [[Pyblish for Asana|pyblish-for-asana]]
+- [[Pyblish for Git|pyblish-for-git]]
+- [[Pyblish for Maya|pyblish-for-maya]]
+- [[Pyblish with OM|pyblish-with-open-metadata]]
+
+**More**
+
+- [Chat](https://gitter.im/pyblish/pyblish)
 - [[Contributing|contributing]]
 - [[FAQ|faq]]
 - [[Glossary|glossary]]
 
 **Community**
 
-- [Usergroup][]
 - [tech-artists.org][tech]
 - [gamedev.net][gamedev]
 - [python-inside-maya][python]
-- [[Conversation|conversation]]
- - [[Robert Kist|robert-kist]]
 
 [Usergroup]: https://groups.google.com/forum/#!forum/pyblish
 [python]: https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs
@@ -64,7 +59,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Tutorials**
 
-- [[Pyblish and the Enterprise|Pyblish and the Enterprise]]
+- [Pyblish and the Enterprise](https://github.com/pyblish/pyblish-suite/wiki/Installation)
 - [[Tutorial 1 - Installing|installing]]
 - [[Tutorial 2 - Mocking Pyblish|end-user-mocking-pyblish]]
 - [[Tutorial 3 - Per project configuration|end-user-per-project-configuration]]
