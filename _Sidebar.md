@@ -2,8 +2,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Table of contents**
 
-- [[Home|home]]
-- [[What is publishing?|what-is-publishing]]
+- [[Home]]
+- [[What is publishing]]
 - [[Getting Started|Getting Started with Pyblish]]
 - [Help](https://gitter.im/pyblish/pyblish)
 
