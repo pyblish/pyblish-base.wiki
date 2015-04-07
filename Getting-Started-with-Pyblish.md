@@ -1,3 +1,5 @@
+![](https://cloud.githubusercontent.com/assets/2152766/7021167/f893ebd0-dd16-11e4-9ae2-bc23b4767f98.gif)
+
 This page will take you through quickly getting started with Pyblish.
 
 **See also**
