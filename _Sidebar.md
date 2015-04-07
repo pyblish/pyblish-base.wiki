@@ -7,15 +7,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Getting Started|Getting Started with Pyblish]]
 - [Help](https://gitter.im/pyblish/pyblish)
 
-
-**Process**
-
-- [[Introduction|process]]
-- [[Selection|selection]]
-- [[Validation|validation]]
-- [[Extraction|extraction]]
-- [[Conform|conform]]
-
 **Architecture**
 
 - [[Introduction|architecture]]
