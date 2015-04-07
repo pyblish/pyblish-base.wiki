@@ -1,5 +1,3 @@
-# What Is Publishing
-
 > Funnel the output of individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
 
 Publishing is what Pyblish is all about. But what exactly is "publishing"?
