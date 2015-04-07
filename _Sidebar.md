@@ -14,14 +14,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Plug-in system|plugin-system]]
 - [[Object Model|object-model]]
 
-**Integrations**
-
-- [[Introduction|integrations]]
-- [[Pyblish for Asana|pyblish-for-asana]]
-- [[Pyblish for Git|pyblish-for-git]]
-- [[Pyblish for Maya|pyblish-for-maya]]
-- [[Pyblish with OM|pyblish-with-open-metadata]]
-
 **More**
 
 - [Chat](https://gitter.im/pyblish/pyblish)
