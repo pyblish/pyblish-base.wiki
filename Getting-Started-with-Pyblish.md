@@ -2,6 +2,7 @@ This page will take you through quickly getting started with Pyblish.
 
 **See also**
 
+- [[Introduction]]
 - [Conceptual introduction to Pyblish](https://github.com/pyblish/pyblish/wiki/Getting-Started)
 
 <br>
