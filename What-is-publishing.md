@@ -1,74 +1,26 @@
-[[/images/what-is-publishing3.png]]
+# What Is Publishing
 
-```
-1. Data is produced by artists and technical directors.
+> Funnel the output of individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
 
-2. Data is organised into files and folders for shared access.
+Publishing is what Pyblish is all about. But what exactly is "publishing"?
 
-3. Invalid data is passed through from time to time and the recipient
-   is typically the one to discover that. A process otherwise known
-   as "passing shit downstream".
+![image](https://cloud.githubusercontent.com/assets/2152766/7023778/b0b1404c-dd2f-11e4-95d3-b72ce241b3d1.png)
 
-4. Data is validated before reaching your asset management system.
+The concept may originally have descended from from software development, in which the term *testing* refers to..
 
-5. There are quite a few less variables to keep track of, now that
-   data is consistent.
+> ..the process of validating and verifying that a software program or application or product meets the business and technical requirements that guided it's design and development. - [Reference][testing_ref]
 
-6. No invalid data exists, promise!
-```
+In the illustration above, no testing or validation takes place, thus leaving your assets vulnerable to error. Each error then trickles through your pipeline, from artist to artist, until it will eventually have to be sent back from whence it came. Sound familiar?
 
-### Why Publishing?
+![image](https://cloud.githubusercontent.com/assets/2152766/7023782/b9707ba8-dd2f-11e4-8500-997514837aff.png)
 
-Publishing is used as a means of quality assuring output from many individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
+With publishing, errors can be caught *before* they get a chance to infect any part of your pipeline. The end result is happier developers, happier artists and happier clients.
 
-### History
+**References**
 
-Publishing in content creation is the equivalent of testing in software development; primarily black-box testing.
+- [Types of testing][testing]
+- [What is software testing][testing2]
 
-- See also [Types of testing](http://www.softwaretestinghelp.com/types-of-software-testing/) ![](http://www.bcbs.com/assets/images/external_link.gif)
-- See also [Process](process)
-
-I'll try and draw some lines between traditional software testing and testing in content creation.
-
-> The term `producer` is used to refer to both artists and technical directors.
-
-#### Black box testing
-
-In software development, black box testing is:
-
-> Internal system design is not considered in this type of testing. Tests are based on requirements and functionality.
-
-To us, this means tests constructed outside of the domain of each producer; such as ensuring that the scale of a geometric model falls within reasonable bounds of a given project, or that the range being pyblished matches that of the range registered with a particular shot.
-
-These are the most common form of testing done in content creation and corresponds to the [validators](validation) of Pyblish.
-
-#### Unit-testing
-
-Unit-testing in software development is:
-
-> Testing of individual software components or modules. Typically done by the programmer and not by testers, as it requires detailed knowledge of the internal program design and code. may require developing test driver modules or test harnesses.
-
-To us, this means tests produced by the producer. These may very well be the most typical tests produced in software development but are very rare in content creation as it would typically involve some form of programming.
-
-#### Regression testing
-
-In software development, regression testing is:
-
-> Testing the application as a whole for the modification in any module or functionality. Difficult to cover all the system in regression testing so typically automation tools are used for these testing types.
-
-To us, this may involve ensuring that an update to a character rig works with animation produced by a prior version. Or that no seams are visible when a given texture is being applied to a geometric model.
-
-#### Integration testing
-
-> Testing of integrated modules to verify combined functionality after integration. Modules are typically code modules, individual applications, client and server applications on a network, etc. This type of testing is especially relevant to client/server and distributed systems.
-
-To us, this may involve ensuring that a displacement-map made in Pixologic Zbrush works together with a mesh created in Autodesk Maya.
-
-#### References
-
-- [Quality GuAard](http://www.martintomoya.com/tools_info.html)
-- [Shotgun](https://toolkit.shotgunsoftware.com/entries/23469612-Publishing-and-Sharing-your-Work)
-- [FTrack Maya](http://support.ftrack.com/customer/portal/articles/1335406-maya-integration)
-- [FTrack Tutorial](http://api.ftrack.com/developing/api_tutorial/publishing.html)
-
-#### [Next: Scope >>](scope)
+[testing2]: http://istqbexamcertification.com/what-is-a-software-testing/
+[testing]: http://www.softwaretestinghelp.com/types-of-software-testing/
+[testing_ref]: http://istqbexamcertification.com/what-is-a-software-testing/
