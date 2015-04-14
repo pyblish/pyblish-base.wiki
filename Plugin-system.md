@@ -1,18 +1,10 @@
-[[/images/plugin2.jpg]]
-
-Plug-ins are minimal implementations of abstract classes provided by Pyblish. Each plug-in is optional and discovered at run-time and adds to the overall behaviour and potential of Pyblish.
-
-- [Overview](#overview)
- - [Architecture](#architecture)
- - [Incompatible plug-ins](#incompatible-plug-ins)
-
-Here is a [[Yapsy evaluation|yapsy]], a plugin framework for Python.
+Plug-ins are minimal implementations of abstract classes provided by Pyblish. Each plug-in is discovered at run-time and adds to the overall behaviour and potential of Pyblish.
 
 # Overview
 
-The idea of plug-ins is to allow for an initial set of features provided by us developers to be extended by a third-party and to facilitate the sharing of extensions.
+The idea of plug-ins is to allow for an initial set of features provided by the core Pyblish library to be extended by a third-party and to facilitate the sharing of extensions.
 
-## Architecture
+### Architecture
 
 ```bash
 # Plug-in Interface
@@ -23,8 +15,6 @@ The idea of plug-ins is to allow for an initial set of features provided by us d
 | hosts         o
 | version       o
 |---------------|
-| process()     o
-| fix()         o
 |_______________|
 ```
 
