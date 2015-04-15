@@ -1,3 +1,5 @@
+The following is a hypothetical scenario in which the role of publishing is explained
+
 Type or paste this into an empty file.
 
 ```python
@@ -8,7 +10,7 @@ john = pyblish.Instance(name="John")
 john.set_data("content", "Hello, I'm John)
 ```
 
-We"ve now created John. John is an *instance*. An instance is the in-memory representation of a file - almost like the opposite of one.
+We've now created John. John is an *instance*. An instance is the in-memory representation of a file - almost like the opposite of one.
 
 Let's make sure John introduces himself.
 
@@ -71,7 +73,7 @@ Rather than type John a bunch of times, we now get the name by asking John himse
 
 ### Get John from host
 
-Pyblish is ultimately about getting data, good data, *out* of a particular application. This particular application is called "host". In this case, our host will be the Python interpreter and we"ll use it to get **John** from a directory on disk.
+Pyblish is ultimately about getting data, good data, *out* of a particular application. This particular application is called "host". In this case, our host will be the Python interpreter and we'll use it to get **John** from a directory on disk.
 
 ```bash
 $ mkdir MyProject
