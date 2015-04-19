@@ -1,21 +1,26 @@
-Plug-ins are minimal implementations of abstract classes provided by Pyblish. Each plug-in is discovered at run-time and adds to the overall behaviour and potential of Pyblish.
+Plug-ins are snippets of code, discovered at run-time and defines the behaviour of Pyblish.
 
-# Overview
+<br>
+<br>
+<br>
 
-The idea of plug-ins is to allow for an initial set of features provided by the core Pyblish library to be extended by a third-party and to facilitate the sharing of extensions.
+# Introduction
+
+Pyblish revolves around plug-ins. Each plug-in is meant to encapsulate a requirement in your organisation and together to form a codified version of all conventions.
 
 ### Architecture
 
 ```bash
-# Plug-in Interface
- _______________
-| <<Validator>> |
-|---------------|
-| families      o
-| hosts         o
-| version       o
-|---------------|
-|_______________|
+# interface
+ ____________________
+| <<Validator>>      |
+|--------------------|
+| families           o
+| hosts              o
+|--------------------|
+| process_context()  |
+| process_instance() |
+|____________________|
 ```
 
 Plug-ins are stored in a flat directory, e.g.
@@ -79,7 +84,7 @@ These data members are assumed and included.
 
 | Data                  | Description
 |-----------------------|-------------------------------------------
-| current_file          | Current working file
-| workspace_dir         | Higher-level directory of current file
+| currentFile          | Current working file
+| workspaceDir         | Higher-level directory of current file
 | user                  | Currently logged on user
 | cwd                   | Current working directory (of Python interpreter)
