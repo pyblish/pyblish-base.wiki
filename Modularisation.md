@@ -66,6 +66,6 @@ The final piece of the puzzle is another meta-library regarding distribution. Ea
 - [Pyblish for Mavericks][osx]
 - [Pyblish for Ubuntu][linux]
 
-[win]: [suite]: https://github.com/pyblish/pyblish-win
-[osx]: [suite]: https://github.com/pyblish/pyblish-mavericks
-[linux]: [suite]: https://github.com/pyblish/pyblish-ubuntu
+[win]: https://github.com/pyblish/pyblish-win
+[osx]: https://github.com/pyblish/pyblish-mavericks
+[linux]: https://github.com/pyblish/pyblish-ubuntu
