@@ -13,4 +13,4 @@ To report bugs or request features, please use the [issue tracker][tracker]. Bef
 To get help and support, to discuss scenarios, or just connect with other users and developers you can head over to [Gitter][gitter].
 
 [gitter]: https://gitter.im/pyblish/pyblish
-[tracker]: https://github.com/pyblish/pyblish/issues
+[tracker]: ../../issues
