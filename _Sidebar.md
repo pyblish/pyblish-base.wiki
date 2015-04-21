@@ -49,7 +49,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [[Context|API context]]
 - [[Instance|API instance]]
-- [[Config|API config]]
 - [[Plugin|API plugin]]
 - [[Selector|API selector]]
 - [[Validator|API validator]]
