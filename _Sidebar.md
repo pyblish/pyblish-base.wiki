@@ -6,13 +6,14 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[What is publishing]]
 - [[Getting Started|Getting Started with Pyblish]]
 - [Help](https://gitter.im/pyblish/pyblish)
+- [[Contributing to Pyblish|contributing]]
 
 **Architecture**
 
 - [[Introduction|architecture]]
-- [[The Tale of Three APIs|Tale-of-Three-APIs]]
+- [[API|Tale of Three APIs]]
 - [[Plug-in system|plugin-system]]
-- [[Object Model|object-model]]
+- [[Object Model]]
 
 **More**
 
@@ -34,13 +35,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **End-user Documentation**
 
-- [[Overview|end-user-overview]]
 - [[Getting Started|getting-started]]
-- [[How it works|end-user-how-it-works]]
-- [[Extending Pyblish|end-user-plugins]]
-- [[Configuring Pyblish|end-user-configuring-pyblish]]
-- [[Contributing to Pyblish|contributing]]
-- [[IDs and Families|ids-and-families]]
 
 **Tutorials**
 
