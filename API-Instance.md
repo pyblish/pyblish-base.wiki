@@ -18,7 +18,7 @@ Thus, when constructing an `Instance`, simply ask yourself:
 
 # Data
 
-An instance may contain *children* and *data*. You can think of these as *data* versus *metadata*, where the data is what makes the instance what it is whereas metadata describes it.
+An instance may contain *children* and *metadata*. You can think of children as the contents of an instance, similar to how bytes are the contents of a file, and *metadata* as additional information about an instance.
 
 ```
  Instance
@@ -38,6 +38,7 @@ An instance may contain *children* and *data*. You can think of these as *data* 
 <br>
 <br>
 <br>
+
 # Examples
 
 ```python
