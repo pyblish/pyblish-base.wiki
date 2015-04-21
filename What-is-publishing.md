@@ -1,5 +1,3 @@
-> Funnel the output of individual artists so as to streamline retrieval, automation and understanding of an otherwise overwhelming amount of data.
-
 Publishing is what Pyblish is all about. But what exactly is "publishing"?
 
 ![image](https://cloud.githubusercontent.com/assets/2152766/7023778/b0b1404c-dd2f-11e4-95d3-b72ce241b3d1.png)
