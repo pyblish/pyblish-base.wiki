@@ -10,7 +10,11 @@ Each individual library adds unique functionality that is designed in such a way
 
 Libraries include [graphical user interfaces][qml], integrations with a number of host applications such [Autodesk Maya][maya] and [The Foundry Nuke][nuke], web applications such as [Event][] and [Docks][] for monitoring publishing in real-time and visualising documentation, extension libraries such as [Napoleon][] and [Magenta][], third-party extensions like the [Bumpybox plug-ins][bumpybox] and [Caoz UI][caoz] and with more on the way.
 
+<br>
+
 > Note that all additional libraries are optional and that Pyblish runs fine standalone.
+
+<br>
 
 **See also**
 
