@@ -17,10 +17,9 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **More**
 
 - [Chat](https://gitter.im/pyblish/pyblish)
-- [[Contributing|contributing]]
-- [[FAQ|faq]]
-- [[Glossary|glossary]]
 - [[Contributing]]
+- [[FAQ]]
+- [[Glossary]]
 
 **Community**
 
