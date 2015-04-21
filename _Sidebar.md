@@ -20,7 +20,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Contributing|contributing]]
 - [[FAQ|faq]]
 - [[Glossary|glossary]]
-- [[Contributing to Pyblish|Contributing]]
+- [[Contributing]]
 
 **Community**
 
