@@ -1,1 +1,1 @@
-A conformer integrates an extracted instance with a pipeline.
+A conformer integrates an instance with a pipeline.
