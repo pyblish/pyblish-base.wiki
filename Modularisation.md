@@ -1,4 +1,4 @@
-Pyblish consists of a core library along with a number of additional libraries that adds to its potential.
+Pyblish consists of a core library along with a number of additional libraries that together adds to its overall potential.
 
 <br>
 <br>
