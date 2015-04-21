@@ -44,7 +44,7 @@ An instance may contain *children* and *data*. You can think of these as *data* 
 import pyblish.api
 
 instance = pyblish.api.Instance(name="MyInstance")
-instance.data["name"] = "My instance."
+instance.set_data(key="name", value="My instance.")
 instance.add("NodeName1")
 instance.add(custom_object)
 ```
