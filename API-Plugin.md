@@ -16,5 +16,5 @@ Indicate support for one or more hosts. The name of a host is computed from [[py
 # Psuedo-code
 import os
 import sys
-host = os.basename(sys.executable)
+host = os.path.basename(sys.executable)
 ```
