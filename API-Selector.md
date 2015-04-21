@@ -1,25 +1,4 @@
-```
-               _____ 
-              |     |
-              |_____|
-             /         
-            /
-  ________ /        _____ 
- |        |        |     |
- |        |--------|_____|
- |________|
-            
-             
-               _____ 
-              |     |
-              |_____|
-
-```
-
-
-# Description
-
-Selectors are the *creators* of [`Instances`][instance].
+A selector creates [[instances|API Instance]].
 
 [instance]: https://github.com/abstractfactory/pyblish/wiki/API-instance
 [context]: https://github.com/abstractfactory/pyblish/wiki/API-context
