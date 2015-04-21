@@ -6,7 +6,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[What is publishing]]
 - [[Getting Started|Getting Started with Pyblish]]
 - [Help](https://gitter.im/pyblish/pyblish)
-- [[Contributing to Pyblish|contributing]]
 
 **Architecture**
 
@@ -21,6 +20,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Contributing|contributing]]
 - [[FAQ|faq]]
 - [[Glossary|glossary]]
+- [[Contributing to Pyblish|Contributing]]
 
 **Community**
 
