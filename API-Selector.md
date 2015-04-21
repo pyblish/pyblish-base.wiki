@@ -10,38 +10,18 @@ A selector creates [[instances|API Instance]].
 # Example
 
 ```python
-import pyblish.api
+import pyblish.api as pyblish
 
 
-@pyblish.api.log  # Attach a log to the Selector, accessible as `self.log`
-class MySelector(pyblish.api.Selector):
-    """Document what is included during selection
+@pyblish.log
+class MySelector(pyblish.Selector):
+    """Documentation goes here"""
 
-    This may get picked up and displayed to users by a GUI.
-
-    Attributes:
-        families: Families supported by this validator 
-        hosts: This tells Pyblish which applications to run this plugin in
-        version: Pyblish uses semantic versioning
-    """
-
-    families = ['demo.output']
-    hosts = ['maya', 'nuke']
+    families = ["myFamily"]
+    hosts = ["maya"]
 
     def process_context(self, context):
-        # This creates an instance that is passed along
-        # to validation, extraction and conform.
         instance = context.create_instance(name='MyInstance')
-
-        # The contents of an instance is accessible to
-        # Validator, Extractor and Conformer plug-ins.
-        content = {'question': 42}
-        instance.add(content)
-
-        # Metadata is also accessible to them and is typically
-        # used to govern publishing behaviour or to be directly
-        # outputted to a augment a file in the form of database
-        # entries or side-car files.
-        instance.set_data('family', value='writeNodes')
+        instance.set_data('family', value='myFamily')
 ```
 
