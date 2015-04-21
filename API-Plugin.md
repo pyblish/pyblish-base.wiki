@@ -1,4 +1,4 @@
-A plug-in represents a actions associated with a [[family|API family]].
+A plug-in represents actions associated with a [[family|API family]].
 
 <br>
 <br>
