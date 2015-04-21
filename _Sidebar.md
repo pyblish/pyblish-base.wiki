@@ -40,10 +40,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Tutorials**
 
 - [Pyblish and the Enterprise](https://github.com/pyblish/pyblish-suite/wiki/Installation)
-- [[Tutorial 1 - Installing|installing]]
-- [[Tutorial 2 - Mocking Pyblish|end-user-mocking-pyblish]]
-- [[Tutorial 3 - Per project configuration|end-user-per-project-configuration]]
-- [[Tutorial 4 - Terminal|Terminal]]
 
 **Extensions**
 
