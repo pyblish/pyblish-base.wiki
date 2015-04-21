@@ -29,10 +29,10 @@ import pyblish.api as pyblish
 
 @pyblish.log
 class MyValidator(pyblish.Validator):
-    """Plug-in documentation goes here"""
+    """Documentation goes here"""
 
-    families = ["demo.output"]
-    hosts = ["maya", "nuke"]
+    families = ["myFamily"]
+    hosts = ["nuke"]
 
     def process_instance(self, instance):
         self.log.info('something')
