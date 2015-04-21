@@ -9,10 +9,10 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Architecture**
 
-- [[Introduction|architecture]]
-- [[API|Tale of Three APIs]]
+- [[Modularisation]]
 - [[Plug-in system|plugin-system]]
 - [[Object Model]]
+- [[API|Tale of Three APIs]]
 
 **More**
 
