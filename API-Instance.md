@@ -1,20 +1,4 @@
-```bash
-   ______                                    ________
-  |      |\   o- Name                       /        \    o- Name
-  |        |  o- Size                      /          \   o- Attributes
-  |  File  |  o- Permissions              /  Instance  \  o- Author
-  |        |  o- Modified date            \            /
-  |________|                               \          /
-       |                                    \________/
-       |                                        |
- ______|______                            ______|______
-|             |                          |             |
-|             | o- e.g. Pixels           |             | o- e.g. Nodes
-|    Data     | o- e.g. Vertices         |    Data     | o- e.g. Names
-|             | o- e.g. 001010100        |             | o- e.g. Metadata
-|_____________|                          |_____________|
-```
-
+An instance is a *unit* of data.
 
 <br>
 <br>
