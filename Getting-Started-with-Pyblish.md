@@ -18,7 +18,8 @@ If you are new to publishing, feel free to browse through some introductory mate
 
 **I am new to Pyblish**
 
-- [The guide](http://www.pyblish.com/guide)
+- [[Abstract]]
+- [The Guide](http://www.pyblish.com/guide)
 
 **I am familiar with Pyblish**
 
