@@ -4,7 +4,7 @@ This page contains definitions of language used in Pyblish.
 <br>
 <br>
 
-# Domain language
+# Domain Language
 
 | Name         | Description
 |--------------|----------------
@@ -32,6 +32,10 @@ Definitions for specific uses of words found throughout this Wiki.
 
 ##### Wrapper/Bootstrapper
 > A pre-launch script to initiate an environment prior to running an application. The script can modify the environment in such as way so as to make project- or application-specific resources available to it and it alone. Examples include exposing Maya scripts to Maya, but keep them hidden from Houdini, and vice versa.
+
+<br>
+<br>
+<br>
 
 ## Specifications
 
