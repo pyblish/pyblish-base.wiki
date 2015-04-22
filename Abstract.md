@@ -1,3 +1,11 @@
+This page contains a soft introduction to Pyblish from a high-level perspective.
+
+<br>
+<br>
+<br>
+
+# Introduction
+
 Hidden, underestimated yet always present, wreaking havoc on schedules and source of endless frustration, at the forefront of obstacles lie **the human error**™.
 
 ### Human error, explained through graphics
@@ -34,4 +42,4 @@ And by reducing their severity, we're almost at an ideal length.
 
 And that's what we're here to help you do.
 
-### [[Prevention Versus Detection >>|prevention-versus-detection]]
+- See also [[Prevention Versus Detection]]
