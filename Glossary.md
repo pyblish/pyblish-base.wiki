@@ -37,7 +37,7 @@ Definitions for specific uses of words found throughout this Wiki.
 <br>
 <br>
 
-## Specifications
+# Specification
 
 ##### REQ
 > A required, non-optional subject
