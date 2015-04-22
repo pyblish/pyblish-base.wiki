@@ -75,6 +75,30 @@ instance.set_data("make", "Ford")
 instance.set_data("miles", "123")
 ```
 
+```python
+# Custom objects
+
+import pyblish.api
+
+class MyCustomChild(object):
+   def __init__(self, name):
+      self.name = name
+
+instance = pyblish.api.Instance(name="Car")
+instance.add(MyCustomChild("wheels"))
+instance.add(MyCustomChild("engine"))
+
+MyCustomType = type("MyCustomType", (object,), {})
+
+owner = MyCustomType()
+owner.value = "John Doe"
+make = MyCustomType()
+make.value = "Ford"
+
+instance.set_data("owner", owner)
+instance.set_data("make", make)
+instance.set_data("miles", "123")
+```
 <br>
 <br>
 <br>
