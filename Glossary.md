@@ -1,4 +1,26 @@
-## Jargon
+This page contains definitions of language used in Pyblish.
+
+<br>
+<br>
+<br>
+
+# Domain language
+
+| Name         | Description
+|--------------|----------------
+| *Plugin*     | Superclass to processing elements Selection, Validation, Extraction and Conform
+| *Context*    | Container of zero or more Instances
+| *Instance*   | Container of selected items and their respective configuration
+| *Selection*  | Filter/distillation of data -> subset of data
+| *Validation* | Filter/Test of content
+| *Extraction* | In case of outgoing data, an extractor physically writes to persistent datastore
+| *Conform*    | Final formatting of outgoing data.
+
+<br>
+<br>
+<br>
+
+# Jargon
 
 Definitions for specific uses of words found throughout this Wiki.
 
