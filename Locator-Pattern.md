@@ -4,7 +4,7 @@ A [[Selector|API Selector]] pattern used to mine for data in the absolute path o
 <br>
 <br>
 
-# Motivation
+# Goals
 
 Paths are at the base of any organisation and odds are you already have access to a well-defined directory schema with plentiful of data available for you to make decisions about assets during development.
 
@@ -13,6 +13,19 @@ Paths are at the base of any organisation and odds are you already have access t
 <br>
 
 # Implementation
+
+Mining for data is typically implemented as either string operations or regular expressions.
+
+```python
+>>> import os
+>>> import re
+>>> path = "/server/MyProject/model/Peter.mb"
+>>> family = os.path.basename(os.path.split(path)[0])
+>>> print family
+'model'
+```
+
+**Example**
 
 ```python
 """Abspath Pattern
