@@ -25,3 +25,13 @@ class MySelector(pyblish.Selector):
         instance.set_data('family', value='myFamily')
 ```
 
+<br>
+<br>
+<br>
+
+# Patterns
+
+Selectors answer the question *"What kind of asset am I publishing?"* and there are a few different patterns to how this can be answered. Below is a collection of common styles.
+
+- [[Locator Pattern]]
+- [[Freelance Pattern]]
