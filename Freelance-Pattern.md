@@ -8,10 +8,7 @@ A [[Selector|API Selector]] pattern used to compartmentalise assets from their s
 
 The Freelance Pattern is designed to separate an asset from it's surrounding. To include as much unique information as is relevant or needed for an asset to perform in isolation, without dependence on circumstances or external resources.
 
-The primary goals of the Freelance Pattern is to:
-
-- De-couple an asset from it's environment
-- Facilitate re-use
+The primary goals of the Freelance Pattern is to facilitate re-use and provide for flexible tools development.
 
 <br>
 <br>
