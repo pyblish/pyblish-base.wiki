@@ -31,7 +31,7 @@ class MySelector(pyblish.Selector):
 
 # Patterns
 
-Selectors answer the question *"What kind of asset am I publishing?"* and there are a few different patterns to how this can be answered. Below is a collection of common styles.
+Selectors answer the question *"What am I publishing?"* and there are a few different patterns to how this can be answered. Below is a collection of common styles.
 
 - [[Locator Pattern]]
 - [[Freelance Pattern]]
