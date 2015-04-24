@@ -30,7 +30,7 @@ Mining for data is typically implemented as either string operations or regular 
 ```python
 """Abspath Pattern
 
-The physical location of a file or folder is used
+The absolute path of a file or folder is used
 to determine a type of asset.
 
 """
