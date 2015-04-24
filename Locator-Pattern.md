@@ -28,7 +28,7 @@ Mining for data is typically implemented as either string operations or regular 
 **Example**
 
 ```python
-"""Abspath Pattern
+"""Locator Pattern
 
 The absolute path of a file or folder is used
 to determine a type of asset.
