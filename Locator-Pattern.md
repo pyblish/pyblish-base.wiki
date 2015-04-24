@@ -1,4 +1,4 @@
-A [[Selector|API Selector]] pattern used to mine an absolute path for data related to an asset.
+A [[Selector|API Selector]] pattern used identify an asset by it's absolute path.
 
 <br>
 <br>
