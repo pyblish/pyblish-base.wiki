@@ -161,28 +161,15 @@ In advanced scenarios, models may be represented as multiple formats, some softw
 
 **Examples of various representations**
 
-
-| Type      | Format | Description   | Example use
-|-----------|--------|---------------|--------
-| Animation | `ABC`  | Point-cache   | Final animation, proxy
-|           | `OBJ`  | Single frame  | Preview and review
-|           | `OBJ`  | Sequence      | Primitive pointcache, for accessibility in other software.
-|           | `MOV`  | Turntable     | Preview and review
-|           | `GIF`  | Turntable	 |
-|           | `PNG`  | Thumbnail     |
-|           | `JSON` | Metadata      |
-|           | `YAML` | Metadata      |
-| Rig       | `MA`   | Maya          |
-|           | `PNG`  | Thumbnail     |
-|           | `MOV`  | Turntable     |
-|           | `JSON` | Metadata      |
-|           | `YAML` | Metadata      |
-| Model     | `MA`   | Maya          |
-|           | `OBJ`  | Geometry      |
-|           | `ABC`  | Geometry      |
-|           | `3DS`  | Geometry      |
-|           | `STL`  | Printable     |
-|           | `OBJ`  | Geometry      |
-|           | `OBJ`  | Proxy         |
-|           | `JSON` | Metadata      |
-|           | `YAML` | Metadata      |
+| Type      | Format            | Description   | Example use
+|-----------|-------------------|---------------|--------
+|*Animation*| **abc, obj**      | Point-cache   | Final animation or low-resolution proxy
+|           | **obj**           | Single frame  | Preview as thumbnail in graphical asset loaders
+|           | **mov, gif**      | Turntable     | Human friendly preview and review
+|           | **png**           | Thumbnail     | For web browsers and thumbnails
+|           | **json, yaml**    | Metadata      | For pipeline consumption
+|*Rig*      | **ma**            | Maya          | Native format
+|           | **mov**           | Turntable     | 
+|*Model*    | **ma**            | Maya          | Native format
+|           | **obj, lwo, 3ds** | Geometry      | Software support coverage
+|           | **abc**           | Geometry      | Additional metadata
