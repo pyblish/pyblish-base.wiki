@@ -161,33 +161,28 @@ In advanced scenarios, models may be represented as multiple formats, some softw
 
 **Examples of various representations**
 
-> Animation
 
-- `ABC` (pointcache)
-- `OBJ` (still frame)
-- `OBJ` sequence (pointcache)
-- `MOV` (turntable)
-- `GIF` (turntable)
-- `PNG` (thumbnail)
-- `JSON` (metadata)
-- `YAML` (metadata)
-
-> Rig
-
-- `MA` (maya)
-- `PNG` (thumbnail)
-- `MOV` (turntable)
-- `JSON` (metadata)
-- `YAML` (metadata)
-
-> Model
-
-- `MA` (maya)
-- `OBJ` (geometry)
-- `ABC` (geometry)
-- `3DS` (geometry)
-- `STL` (printable)
-- `OBJ` (geometry)
-- `OBJ` (proxy)
-- `JSON` (metadata)
-- `YAML` (metadata)
+| Type      | Format | Description   | Example use
+|-----------|--------|---------------|--------
+| Animation | `ABC`  | Point-cache   | Final animation, proxy
+|           | `OBJ`  | Single frame  | Preview and review
+|           | `OBJ`  | Sequence      | Primitive pointcache, for accessibility in other software.
+|           | `MOV`  | Turntable     | Preview and review
+|           | `GIF`  | Turntable	 |
+|           | `PNG`  | Thumbnail     |
+|           | `JSON` | Metadata      |
+|           | `YAML` | Metadata      |
+| Rig       | `MA`   | Maya          |
+|           | `PNG`  | Thumbnail     |
+|           | `MOV`  | Turntable     |
+|           | `JSON` | Metadata      |
+|           | `YAML` | Metadata      |
+| Model     | `MA`   | Maya          |
+|           | `OBJ`  | Geometry      |
+|           | `ABC`  | Geometry      |
+|           | `3DS`  | Geometry      |
+|           | `STL`  | Printable     |
+|           | `OBJ`  | Geometry      |
+|           | `OBJ`  | Proxy         |
+|           | `JSON` | Metadata      |
+|           | `YAML` | Metadata      |
