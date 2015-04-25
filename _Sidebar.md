@@ -68,7 +68,3 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[current_host|API current_host]]
 - [[config|API config]]
 - [[log|API log]]
-
-**Mockups**
-
-- [[Introduction to Pyblish|introduction-to-pyblish]]
