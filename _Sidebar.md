@@ -40,12 +40,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 - [Pyblish and the Enterprise](https://github.com/pyblish/pyblish-suite/wiki/Installation)
 
-**Extensions**
-
-- [[Napoleon|Napoleon]]
-- [[Package Control|package-control]]
-
-**API**
+**[[API]]**
 
 - [[Context|API context]]
 - [[Instance|API instance]]
