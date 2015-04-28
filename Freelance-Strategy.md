@@ -4,7 +4,7 @@ A [[Selector|API Selector]] strategy used to compartmentalise assets from their 
 <br>
 <br>
 
-# Goals
+## Goals
 
 The Freelance Pattern is designed to separate an asset from it's surrounding. To include as much unique information as is relevant or needed for an asset to perform in isolation, without dependence on circumstances or external resources.
 
@@ -14,7 +14,7 @@ The primary goals of the Freelance Pattern is to facilitate re-use and provide f
 <br>
 <br>
 
-# Implementation
+## Implementation
 
 ```python
 """Freelance Strategy

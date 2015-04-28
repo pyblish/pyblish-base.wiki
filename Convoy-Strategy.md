@@ -4,7 +4,7 @@ A [[Selector|API Selector]] strategy used to limit the amount of influence requi
 <br>
 <br>
 
-# Goals
+## Goals
 
 The Convoy Strategy is designed to make use of naming conventions to identify and separate between types of data.
 
@@ -12,7 +12,7 @@ The Convoy Strategy is designed to make use of naming conventions to identify an
 <br>
 <br>
 
-# Implementation
+## Implementation
 
 ```python
 """Convoy Strategy

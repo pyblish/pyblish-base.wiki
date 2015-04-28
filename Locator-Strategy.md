@@ -4,7 +4,7 @@ A [[Selector|API Selector]] strategy used to identify an asset via it's absolute
 <br>
 <br>
 
-# Goals
+### Goals
 
 Paths are at the base of any organisation and odds are you already have access to a well-defined directory schema with plentiful of data available for you to make decisions about assets during development.
 
@@ -12,7 +12,7 @@ Paths are at the base of any organisation and odds are you already have access t
 <br>
 <br>
 
-# Implementation
+### Implementation
 
 Mining for data is typically implemented as either string operations or regular expressions.
 
