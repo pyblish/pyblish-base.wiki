@@ -1,1 +1,1 @@
-This page has been moved to [here](https://github.com/pyblish/pyblish-suite/wiki/Installation).
+This page has been moved to [here](https://github.com/pyblish/pyblish-x/wiki/Installation).
