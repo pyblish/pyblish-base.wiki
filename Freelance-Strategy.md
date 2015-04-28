@@ -17,7 +17,7 @@ The primary goals of the Freelance Pattern is to facilitate re-use and provide f
 # Implementation
 
 ```python
-"""Freelance Pattern
+"""Freelance Strategy
 
 Metadata is made available through the asset
 prior to publishing.
