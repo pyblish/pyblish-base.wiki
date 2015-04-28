@@ -33,13 +33,13 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **[[API]]**
 
 - [[Context|API Context]]
-  - [[.add|API .add]]
+  - [[.add|API Context.add]]
   - [[.data|API .data]]
   - [[.set_data|API .data]]
   - [[.has_data|API .data]]
   - [[.remove_data|API .data]]
 - [[Instance|API Instance]]
-  - [[.add|API .add]]
+  - [[.add|API Instance.add]]
   - [[.data|API .data]]
   - [[.set_data|API .data]]
   - [[.has_data|API .data]]
