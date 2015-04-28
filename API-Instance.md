@@ -63,44 +63,6 @@ instance_a = pyblish.api.Instance(name="MyInstanceA", parent=context)
 instance_b = context.create_instance(name="MyInstanceB")
 ```
 
-```python
-# An example of Children and Data
-
-import pyblish.api
-
-instance = pyblish.api.Instance(name="Car")
-instance.add("wheels")
-instance.add("engine")
-
-instance.set_data("owner", "John Doe")
-instance.set_data("make", "Ford")
-instance.set_data("miles", "123")
-```
-
-```python
-# Custom objects
-
-import pyblish.api
-
-class MyCustomChild(object):
-   def __init__(self, name):
-      self.name = name
-
-instance = pyblish.api.Instance(name="Car")
-instance.add(MyCustomChild("wheels"))
-instance.add(MyCustomChild("engine"))
-
-MyCustomType = type("MyCustomType", (object,), {})
-
-owner = MyCustomType()
-owner.value = "John Doe"
-make = MyCustomType()
-make.value = "Ford"
-
-instance.set_data("owner", owner)
-instance.set_data("make", make)
-instance.set_data("miles", "123")
-```
 <br>
 <br>
 <br>
