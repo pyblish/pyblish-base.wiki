@@ -25,7 +25,6 @@ class MyPlugin(...):
 
 **See also**
 
-- [[Plug-in System|Plugin System]]
 - [Pyblish X][x]
 
 [x]: https://github.com/pyblish/pyblish-x/wiki/Modularisation#organisation
