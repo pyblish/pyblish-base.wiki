@@ -16,14 +16,16 @@ Thus, when constructing an `Instance`, simply ask yourself:
 <br>
 <br>
 
-### Data
+### Content and Metacontent
 
-An instance may contain *children* and *metadata*. You can think of children as the contents of an instance, similar to how bytes are the contents of a file, and *metadata* as additional information about an instance.
+An instance may contain both *content* and *metacontent*.
+
+You can think of the contents of an instance like how bytes are the contents of a file, whereas metacontent represents additional information about an instance, such as author and time last modified.
 
 ```
  Instance
  _______________________________
-|  children           data      |
+|  content            data      |
 |  __   __         _        _   |
 | |       |       /          \  |
 | | child |      | key: value | |
