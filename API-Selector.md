@@ -7,7 +7,7 @@ A selector creates [[instances|API Instance]].
 <br>
 <br>
 
-# Example
+### Example
 
 ```python
 import pyblish.api as pyblish
@@ -29,7 +29,7 @@ class MySelector(pyblish.Selector):
 <br>
 <br>
 
-# Strategies
+### Strategies
 
 Below is a collection of common strategies for selection.
 
