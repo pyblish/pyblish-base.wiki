@@ -5,7 +5,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Home]]
 - [[What is publishing]]
 - [[Getting Started|Getting Started with Pyblish]]
-- [Help](https://gitter.im/pyblish/pyblish)
+- [[Help]]
 
 **Architecture**
 
