@@ -10,7 +10,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **Architecture**
 
 - [[Plug-in system|plugin-system]]
-- [[API|Tale of Three APIs]]
+- [[Tale of Three APIs]]
 
 **More**
 
