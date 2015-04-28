@@ -30,14 +30,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 [gamedev]: http://www.gamedev.net/topic/659366-pyblish-an-open-source-pipeline-tool
 [tech]: http://tech-artists.org/forum/showthread.php?4874-Open-Source-Publishing-Development&p=25091#post25091
 
-**End-user Documentation**
-
-- [[Getting Started|getting-started]]
-
-**Tutorials**
-
-- [Pyblish and the Enterprise](https://github.com/pyblish/pyblish-suite/wiki/Installation)
-
 **[[API]]**
 
 - [[Context|API Context]]
