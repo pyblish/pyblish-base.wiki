@@ -1,4 +1,4 @@
-A [[Selector|API Selector]] pattern used to compartmentalise assets from their surrounding.
+A [[Selector|API Selector]] strategy used to compartmentalise assets from their surrounding.
 
 <br>
 <br>
