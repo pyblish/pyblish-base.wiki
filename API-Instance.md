@@ -25,7 +25,7 @@ You can think of the contents of an instance like how bytes are the contents of 
 ```
  Instance
  _______________________________
-|  content            data      |
+|  content         metacontent  |
 |  __   __         _        _   |
 | |       |       /          \  |
 | | child |      | key: value | |
