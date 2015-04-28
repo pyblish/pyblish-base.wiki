@@ -35,3 +35,4 @@ Below is a collection of common strategies for selection.
 
 - [[Locator Strategy]]
 - [[Freelance Strategy]]
+- [[Convoy Strategy]]
