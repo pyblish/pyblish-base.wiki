@@ -12,7 +12,7 @@ There are three ways in which a plug-in may be associated with a particular set 
 1. By host
 1. By family
 
-Availability is determined by registering a given plug-in to Pyblish, for example by calling [[`register_plugin_path()`|API register_plugin_path]]. Once a plug-in is made available, it must also match the currently running host.
+Availability is determined by registering a given plug-in to Pyblish, for example by calling [[register_plugin_path()|API register_plugin_path]]. Once a plug-in is made available, it must also match the currently running host.
 
 ```python
 class MyPlugin(...):
