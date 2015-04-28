@@ -1,4 +1,4 @@
-A [[Selector|API Selector]] pattern used to identify an asset via it's absolute path.
+A [[Selector|API Selector]] strategy used to identify an asset via it's absolute path.
 
 <br>
 <br>
