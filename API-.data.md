@@ -6,7 +6,7 @@ Available to [[Instance|API Instance]] and [[Context|API Context]] objects and u
 
 ### Introduction
 
-Data is primarily gathered during [[Selection|API Selector]] and used during subsequent plug-ins, such as [Validation|API Validator]] and [[Extraction|API Extractor]]. Data can also be used as a means of messaging across plug-ins.
+Data is primarily gathered during [[Selection|API Selector]] and used during subsequent plug-ins, such as [[Validation|API Validator]] and [[Extraction|API Extractor]]. Data can also be used as a means of messaging across plug-ins.
 
 - See [[Tale of Three APIs]] for more information.
 
