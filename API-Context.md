@@ -4,7 +4,7 @@ A context represents the world.
 <br>
 <br>
 
-# Description
+### Description
 
 The context encapsulates one or more [[instances|API Instance]] along with information about the current execution environment, such as the current user and time of day. Publishing is performed by iterating over the members of a context.
 
@@ -19,7 +19,7 @@ for plugin in plugins:
 <br>
 <br>
 
-# Examples
+### Examples
 
 ```python
 # Creating a context

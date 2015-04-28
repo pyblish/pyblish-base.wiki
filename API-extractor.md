@@ -4,7 +4,7 @@ An extractor writes [[instances|API Instance]] to disk.
 <br>
 <br>
 
-# Example
+### Example
 
 ```python
 import pyblish.api as pyblish

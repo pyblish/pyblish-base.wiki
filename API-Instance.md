@@ -4,7 +4,7 @@ An instance is a *unit* of data.
 <br>
 <br>
 
-# Description
+### Description
 
 Instances are a core component of Pyblish. To get a sense of what they are, think of **instances** as the inverse of **files**; i.e. when you load a file into an application, you get an *instance* of that file.
 
@@ -16,7 +16,7 @@ Thus, when constructing an `Instance`, simply ask yourself:
 <br>
 <br>
 
-# Data
+### Data
 
 An instance may contain *children* and *metadata*. You can think of children as the contents of an instance, similar to how bytes are the contents of a file, and *metadata* as additional information about an instance.
 
@@ -39,7 +39,7 @@ An instance may contain *children* and *metadata*. You can think of children as 
 <br>
 <br>
 
-# Examples
+### Examples
 
 ```python
 import pyblish.api
@@ -103,7 +103,7 @@ instance.set_data("miles", "123")
 <br>
 <br>
 
-# Origin
+### Origin
 
 The word "instance" generally refers to "an occurence" of something. This *something* may occur multiple times, but it still refers to the same *something*.
 
@@ -143,7 +143,7 @@ In fact, you can think of an `Instance` as the *inverse* of a file. When loading
 <br>
 <br>
 
-# Workflow
+### Workflow
 
 An `Instance` represents a set of *unique* data that may be represented in multiple ways.
 
@@ -153,7 +153,7 @@ When working with instances, it can sometimes be difficult to decide whether to 
 
 For example, consider representing a set of geometry within your application. On disk, this geometry may be serialised into `obj`, `stl` or `abc` but they all represent the same geometry, the same *`Instance`*. On the other hand, consider representing a series of animated characters. Each character is animated differently and thus unique, being excellent candidates for an individual `Instance`.
 
-### Multiple representations
+#### Multiple representations
 
 When would you be interested in more than a single representation of data? Typically, this depends on how you would like to use this data. For example, in case of publishing a set of geometry for use further down your pipeline, it may be useful to also include a pixel representation, such as a thumbnail or turntable such that an artist may look at the serialised geometry without needing to launch a dedicated software.
 

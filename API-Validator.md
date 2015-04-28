@@ -21,7 +21,7 @@ input    |------ is valid? ----- yes ---->|  output
 <br>
 <br>
 
-# Example
+### Example
 
 ```python
 import pyblish.api as pyblish
