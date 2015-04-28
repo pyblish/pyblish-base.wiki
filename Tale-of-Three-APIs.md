@@ -1,8 +1,8 @@
-In Pyblish, there are three APIs that are of interest to you while developing plug-ins.
+In Pyblish, there are three conceptual APIs of interest while developing plug-ins.
 
-- Library to Plug-in
-- Plug-in to Library
-- Plug-in to Plug-in
+- Library `->` Plug-in
+- Plug-in `->` Library
+- Plug-in `->` Plug-in
 
 <br>
 <br>
@@ -10,12 +10,22 @@ In Pyblish, there are three APIs that are of interest to you while developing pl
 
 ### Library to Plug-in
 
-[[/images/library-to-plugin-api.png]]
+![image](https://cloud.githubusercontent.com/assets/2152766/7368404/6dcb2196-ed9f-11e4-9ce1-570697370d1f.png)
 
-The Pyblish library itself carries an interface that is exposed to plug-ins. This is the interface you can use from within your plug-ins during development and includes things such as methods on each corresponding superclass, such as [commit][], to helper functions exposed globally, such as [format_filename][ff].
+The Pyblish library itself carries an interface that is exposed to plug-ins.
+
+This is the interface you gain access to from within your plug-in during development and includes helper functions exposed globally, such as [format_filename][ff].
+
+```python
+# Library API
+>>> import pyblish.api
+>>> pyblish.api.format_filename(r"str%*ange_fil£&en*ame.mb")
+'strange_filename'
+>>> pyblish.api.discover()
+[..all discovered plug-ins..]
+```
 
 [ff]: http://api.pyblish.com/#format-filename
-[commit]: http://api.pyblish.com/#pyblish.plugin.Extractor.commit
 
 <br>
 <br>
@@ -23,15 +33,26 @@ The Pyblish library itself carries an interface that is exposed to plug-ins. Thi
 
 ### Plug-in to Library
 
-[[/images/plugin-to-library-api.png]]
+![image](https://cloud.githubusercontent.com/assets/2152766/7368408/75473d10-ed9f-11e4-8d41-230776dd7587.png)
 
-Conversely, each plug-in exposes certain attributes to the library. These are mainly attributes for identifying the plug-in, such as [which families][families] it supports and it's [main processing method][process].
+Each plug-in also exposes attributes to the library. Primarily, attributes used to identifying the plug-in such its [[family support|API family]] and processing methods.
 
-Plug-ins are driven via the [Inversion-of-Control][ioc] pattern, which means it will only respond to implementations of "virtual" members; i.e. members designed for subclassing.
+```python
+import pyblish.api as pyblish
+
+class ValidateInstance(pyblish.Validator):
+   families = ["myFamily"]  # Signals to the library that instances
+                            # of family "myFamily" should be processed.
+   hosts = ["maya"]  # This plug-in should run within Autodesk Maya
+
+   def process_instance(self, instance):
+       # The library will call upon this method at the opportune time.
+       instance.set_data("send_to_extraction", ["Some Data"])
+```
+
+This pattern is known as [Inversion-of-Control][ioc].
 
 [ioc]: http://en.wikipedia.org/wiki/Inversion_of_control
-[families]: http://api.pyblish.com/#pyblish.plugin.Validator.families
-[process]: http://api.pyblish.com/#pyblish.plugin.Plugin.process_instance
 
 <br>
 <br>
@@ -39,10 +60,33 @@ Plug-ins are driven via the [Inversion-of-Control][ioc] pattern, which means it 
 
 ### Plug-in to Plug-in
 
-[[/images/plugin-to-plugin-api.png]]
+![image](https://cloud.githubusercontent.com/assets/2152766/7368412/7ccb0dfa-ed9f-11e4-8764-7612f05307f3.png)
 
-Finally, for plug-ins to coordinate with each other, they may pass data from one to another. It does this via the [data member][data]. Each stage, selection, validation, extraction and conform, may pass data from one to the next. One common example is for extraction to pass its output-path, called "commit_dir", on to conform that can then use this path to copy the files from its temporary location into its final destination.
+Plug-ins may coordinate with each other by passing data.
 
-Other data includes switches within the instance itself. For example, a Review family may include options for output resolution in pixels, or format such as whether to write a Quicktime or a plain png sequence.
+```python
+import pyblish.api as pyblish
+
+class ValidateInstance(pyblish.Validator):
+   families = ["*"]
+   hosts = ["*"]
+   def process_instance(self, instance):
+       instance.set_data("message", "Hello")
+
+class ExtractInstance(pyblish.Extractor):
+   families = ["*"]
+   hosts = ["*"]
+   def process_instance(self, instance):
+       if instance.has_data("message"):
+           # ...
+```
+
+It does this via the [data member][data]. Each stage, selection, validation, extraction and conform, may pass data from one to the next.
+
+Other data includes switches within the instance itself. For example, a `review` family may include options for output resolution in pixels, or format such as whether to write a Quicktime file or a plain `png` sequence.
+
+```python
+instance.set_data("output", "png")
+```
 
 [data]: http://api.pyblish.com/#pyblish.plugin.AbstractEntity.data
