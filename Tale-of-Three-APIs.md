@@ -1,10 +1,14 @@
 In Pyblish, there are three APIs that are of interest to you while developing plug-ins.
 
-1. [Library to Plug-in](#library-to-plugin-api)
-2. [Plug-in to Library](#plug-in-to-library-api)
-3. [Plug-in to Plug-in](#plug-in-to-plug-in-api)
+- Library to Plug-in
+- Plug-in to Library
+- Plug-in to Plug-in
 
-#### Library to Plug-in
+<br>
+<br>
+<br>
+
+### Library to Plug-in
 
 [[/images/library-to-plugin-api.png]]
 
@@ -12,6 +16,10 @@ The Pyblish library itself carries an interface that is exposed to plug-ins. Thi
 
 [ff]: http://api.pyblish.com/#format-filename
 [commit]: http://api.pyblish.com/#pyblish.plugin.Extractor.commit
+
+<br>
+<br>
+<br>
 
 ### Plug-in to Library
 
@@ -24,6 +32,10 @@ Plug-ins are driven via the [Inversion-of-Control][ioc] pattern, which means it 
 [ioc]: http://en.wikipedia.org/wiki/Inversion_of_control
 [families]: http://api.pyblish.com/#pyblish.plugin.Validator.families
 [process]: http://api.pyblish.com/#pyblish.plugin.Plugin.process_instance
+
+<br>
+<br>
+<br>
 
 ### Plug-in to Plug-in
 
