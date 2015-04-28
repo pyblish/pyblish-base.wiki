@@ -29,9 +29,9 @@ class MySelector(pyblish.Selector):
 <br>
 <br>
 
-# Patterns
+# Strategies
 
-Selectors answer the question *"What am I publishing?"* and there are a few different patterns to how this can be answered. Below is a collection of common styles.
+Below is a collection of common strategies for selection.
 
-- [[Locator Pattern]]
-- [[Freelance Pattern]]
+- [[Locator Strategy]]
+- [[Freelance Strategy]]
