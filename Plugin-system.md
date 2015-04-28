@@ -1,12 +1,4 @@
-Plug-ins are snippets of code, discovered at run-time and defines the behaviour of Pyblish.
-
-<br>
-<br>
-<br>
-
-### Introduction
-
-Pyblish revolves around plug-ins. Each plug-in is meant to encapsulate a requirement in your organisation and together to form a codified version of all conventions.
+Pyblish is a plug-in driven framework, which means that everything it does is done by plug-ins and that the surrounding library merely finds and triggers them at the opportune time. 
 
 <br>
 <br>
