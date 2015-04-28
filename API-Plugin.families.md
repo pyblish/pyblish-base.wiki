@@ -22,10 +22,3 @@ A plug-in may support one or more families by appending it's absolute name to th
 class MyPlugin(...):
    families = ["myFamily"]
 ```
-
-**See also**
-
-- [[Plug-in System|Plugin System]]
-- [Pyblish X][x]
-
-[x]: https://github.com/pyblish/pyblish-x/wiki/Modularisation#organisation
