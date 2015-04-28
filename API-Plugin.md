@@ -6,7 +6,7 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 
 ### Introduction
 
-A plug-in represents an action to be performed on [[Instances|API Instance]] supported by any of it's [[families|API family]].
+A plug-in represents an action to be performed on [[Instances|API Instance]] supported by any of it's [[families|API Plugin.families]].
 
 <br>
 <br>
