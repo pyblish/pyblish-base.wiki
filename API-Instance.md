@@ -4,6 +4,8 @@ An instance is a *unit* of data.
 |------------|---------
 |[Link][]    | 0.1.6
 
+Inherits [[AbstractEntity|API AbstractEntity]]
+
 [Link]: https://github.com/pyblish/pyblish/blob/6e9bfce6254ea56411af857afa49423a57f7b425/pyblish/plugin.py#L572
 
 <br>
