@@ -20,10 +20,9 @@ An instance is a *unit* of data.
 |--------------:|:------------------------------------------------------------|
 |               | [[add|API Instance.add]](object)
 |               | [[remove|API Instance.remove]](object)
-|               | [[data|API .data]](key)
-|           bool| [[has_data|API .has_data]](key)
-|               | [[remove_data|API .remove_data]](key)
-|               | [[set_data|API .set_data]](key, value)
+
+[[> 4 functions inherited from AbstractEntity|API AbstractEntity]]
+
 <br>
 <br>
 <br>
