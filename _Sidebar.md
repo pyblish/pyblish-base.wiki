@@ -32,6 +32,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **[[API]]**
 
+- [[AbstractEntity|API AbstractEntity]]
 - [[Context|API Context]]
   - [[.add|API Context.add]]
   - [[.data|API .data]]
