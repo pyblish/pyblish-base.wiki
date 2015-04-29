@@ -24,15 +24,3 @@ class MySelector(pyblish.Selector):
         instance = context.create_instance(name='MyInstance')
         instance.set_data('family', value='myFamily')
 ```
-
-<br>
-<br>
-<br>
-
-### Strategies
-
-Below is a collection of common strategies for selection.
-
-- [[Locator Strategy]]
-- [[Freelance Strategy]]
-- [[Convoy Strategy]]
