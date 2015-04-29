@@ -47,6 +47,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Plugin|API Plugin]]
   - [[.hosts|API Plugin.hosts]]
   - [[.families|API Plugin.families]]
+  - [[.order|API Plugin.order]]
+  - [[.optional|API Plugin.optional]]
   - [[.process_context|API Plugin.process_context]]
   - [[.process_instance|API Plugin.process_instance]]
 - [[Selector|API Selector]]
