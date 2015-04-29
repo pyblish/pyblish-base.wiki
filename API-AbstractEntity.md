@@ -9,8 +9,8 @@ Abstract base-class to [[Instance|API Instance]] and [[Context|API Context]].
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
 |               | [[remove|API Context.remove]]([[Instance|API Instance]])
-|               | [[data|API .data]](key)
-|           bool| [[has_data|API .has_data]](key)
-|               | [[remove_data|API .remove_data]](key)
-|               | [[set_data|API .set_data]](key, value)
+|               | [[data|API .data]](str)
+|           bool| [[has_data|API .has_data]](str)
+|               | [[remove_data|API .remove_data]](str)
+|               | [[set_data|API .set_data]](str, str)
 
