@@ -4,6 +4,30 @@ An instance is a *unit* of data.
 <br>
 <br>
 
+### Properties
+
+| Output                           | Property                                       |
+|---------------------------------:|:-----------------------------------------------|
+| [[Context|API Context]] | [[context|API Instance.context]]
+
+<br>
+<br>
+<br>
+
+### Public Functions
+
+| Output        | Method                                                      |
+|--------------:|:------------------------------------------------------------|
+|               | [[add|API Instance.add]](object)
+|               | [[remove|API Instance.remove]](object)
+|               | [[data|API .data]](key)
+|           bool| [[has_data|API .has_data]](key)
+|               | [[remove_data|API .remove_data]](key)
+|               | [[set_data|API .set_data]](key, value)
+<br>
+<br>
+<br>
+
 ### Description
 
 Instances are a core component of Pyblish. To get a sense of what they are, think of **instances** as the inverse of **files**; i.e. when you load a file into an application, you get an *instance* of that file.
