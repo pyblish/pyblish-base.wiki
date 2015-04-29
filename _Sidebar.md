@@ -12,6 +12,12 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Plug-in system|plugin-system]]
 - [[Tale of Three APIs]]
 
+**[[Strategies]]**
+
+- [[Locator Strategy]]
+- [[Freelance Strategy]]
+- [[Convoy Strategy]]
+
 **More**
 
 - [Chat](https://gitter.im/pyblish/pyblish)
