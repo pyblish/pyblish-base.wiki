@@ -4,6 +4,33 @@ Plug-ins are snippets of code, discovered at run-time and defines the behaviour 
 <br>
 <br>
 
+### Properties
+
+| Output                  | Property                                       |
+|------------------------:|:-----------------------------------------------|
+| list                    | [[hosts|API Plugin.hosts]]
+| list                    | [[families|API Plugin.families]]
+| tuple                   | [[version|API Plugin.version]]
+| float                   | [[order|API Plugin.order]]
+| bool                    | [[optional|API Plugin.optional]]
+| str                     | [[requires|API Plugin.requires]]
+
+<br>
+<br>
+<br>
+
+### Public Functions
+
+| Output        | Method                                                      |
+|--------------:|:------------------------------------------------------------|
+|               | [[process_instance|API Plugin.process_instance]]([[Instance|API Instance]])
+|               | [[process_context|API Plugin.process_context]]([[Context|API Context]])
+|               | [[repair_instance|API Plugin.repair_instance]]([[Instance|API Instance]])
+|               | [[repair_context|API Plugin.repair_context]]([[Context|API Context]])
+
+<br>
+<br>
+<br>
 ### Introduction
 
 A plug-in represents an action to be performed on [[Instances|API Instance]] supported by any of it's [[families|API Plugin.families]].
