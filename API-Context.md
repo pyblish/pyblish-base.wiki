@@ -11,7 +11,7 @@ Context represents the world.
 |               | [[add|API Context.add]]([[Instance|API Instance]])
 |       Instance| [[create_instance|API Context.create_instance]](str)
 
-[[> 4 functions inherited from AbstractEntity|API AbstractEntity]]
+> 4 functions inherited from [[AbstractEntity|API AbstractEntity]]
 
 <br>
 <br>
