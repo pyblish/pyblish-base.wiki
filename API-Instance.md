@@ -1,5 +1,11 @@
 An instance is a *unit* of data.
 
+| Source     | Added
+|------------|---------
+|[Link][]    | 0.1.6
+
+[Link]: https://github.com/pyblish/pyblish/blob/6e9bfce6254ea56411af857afa49423a57f7b425/pyblish/plugin.py#L572
+
 <br>
 <br>
 <br>
