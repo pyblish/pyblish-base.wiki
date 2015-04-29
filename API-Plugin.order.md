@@ -16,6 +16,12 @@ Extractor: 2
 Conform: 3
 ```
 
+Sorting is performed via the [[sort()|API sort]] function and works similar to this.
+
+```python
+plugins.sort(key=lambda p: p.order)
+```
+
 <br>
 <br>
 <br>
