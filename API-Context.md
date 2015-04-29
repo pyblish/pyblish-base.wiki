@@ -9,12 +9,9 @@ Context represents the world.
 | Output        | Method                                                      |
 |--------------:|:------------------------------------------------------------|
 |               | [[add|API Context.add]]([[Instance|API Instance]])
-|               | [[remove|API Context.remove]]([[Instance|API Instance]])
-|               | [[data|API .data]](key)
-|           bool| [[has_data|API .has_data]](key)
-|               | [[remove_data|API .remove_data]](key)
-|               | [[set_data|API .set_data]](key, value)
 |       Instance| [[create_instance|API Context.create_instance]](str)
+
+[[> 4 functions inherited from AbstractEntity|API AbstractEntity]]
 
 <br>
 <br>
