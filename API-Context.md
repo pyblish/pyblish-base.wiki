@@ -1,4 +1,11 @@
 Context represents the world.
+Plug-ins are snippets of code, discovered at run-time and defines the behaviour of Pyblish.
+
+| Source     | Added
+|------------|---------
+|[Link][]    | 0.1.6
+
+[Link]: https://github.com/pyblish/pyblish/blob/6e9bfce6254ea56411af857afa49423a57f7b425/pyblish/plugin.py#L542
 
 <br>
 <br>
@@ -11,7 +18,7 @@ Context represents the world.
 |               | [[add|API Context.add]]([[Instance|API Instance]])
 |       Instance| [[create_instance|API Context.create_instance]](str)
 
-> 4 functions inherited from [[AbstractEntity|API AbstractEntity]]
+4 functions inherited from [[AbstractEntity|API AbstractEntity]]
 
 <br>
 <br>
