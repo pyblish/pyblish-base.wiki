@@ -1,5 +1,11 @@
 Plug-ins are snippets of code, discovered at run-time and defines the behaviour of Pyblish.
 
+| Source     | Added
+|------------|---------
+|[Link][]    | 0.1.6
+
+[Link]: https://github.com/pyblish/pyblish/blob/master/pyblish/plugin.py#L119
+
 <br>
 <br>
 <br>
