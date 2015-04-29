@@ -74,5 +74,6 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[plugins_by_host|API plugins_by_host]]
 - [[instances_by_plugins|API instances_by_plugin]]
 - [[current_host|API current_host]]
+- [[sort|API sort]]
 - [[config|API config]]
 - [[log|API log]]
