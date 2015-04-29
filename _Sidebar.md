@@ -47,6 +47,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
   - [[.add|API Context.add]]
 - [[Instance|API Instance]]
   - [[.add|API Instance.add]]
+  - [[.context|API Instance.context]]
 - [[Plugin|API Plugin]]
   - [[.hosts|API Plugin.hosts]]
   - [[.families|API Plugin.families]]
