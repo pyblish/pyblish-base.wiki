@@ -21,7 +21,7 @@ An instance is a *unit* of data.
 |               | [[add|API Instance.add]](object)
 |               | [[remove|API Instance.remove]](object)
 
-[[> 4 functions inherited from AbstractEntity|API AbstractEntity]]
+> 4 functions inherited from [[AbstractEntity|API AbstractEntity]]
 
 <br>
 <br>
