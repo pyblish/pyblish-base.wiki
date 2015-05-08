@@ -8,7 +8,7 @@ As a new user, [[Getting Started|Getting Started with Pyblish]] is a good place 
 
 - [[Getting Started|Getting Started with Pyblish]]
 - [API Documentation](https://github.com/pyblish/pyblish.api/wiki)
-- [[FAQ]]
+- [[Frequently asked questions|FAQ]]
 
 ### Installation
 
