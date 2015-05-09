@@ -18,7 +18,7 @@ Follow the link for your target platform, or choose the cross-platform alternati
 
 - [Pyblish X][x]
 
-[win]: https://github.com/pyblish/pyblish-win
-[linux]: https://github.com/pyblish/pyblish-linux
-[osx]: https://github.com/pyblish/pyblish-osx
-[x]: https://github.com/pyblish/pyblish-x
+[win]: https://github.com/pyblish/pyblish-win/wiki
+[linux]: https://github.com/pyblish/pyblish-linux/wiki
+[osx]: https://github.com/pyblish/pyblish-osx/wiki
+[x]: https://github.com/pyblish/pyblish-x/wiki
