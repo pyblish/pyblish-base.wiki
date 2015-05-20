@@ -6,7 +6,7 @@ This article summarises best practises for developing an extension to Pyblish.
 
 ### Introduction
 
-An extension, as opposed to an [[Integration]], is distinguished by providing a particular workflow in the form of plug-ins and best practices.
+An extension, as opposed to an [[Integration|Writing an Integration]], is distinguished by providing a particular workflow in the form of plug-ins and best practices.
 
 ##### Naming Convention
 
