@@ -1,4 +1,4 @@
-This article summarises best practises for developing an integration of Pyblish into a host, such as Autodesk Maya or SideFx Houdini.
+This article summarises best practises for developing integrations of Pyblish into hosts, such as Autodesk Maya and SideFx Houdini.
 
 <br>
 <br>
