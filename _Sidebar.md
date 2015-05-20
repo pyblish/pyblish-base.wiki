@@ -13,6 +13,11 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Plug-in system|plugin-system]]
 - [[Tale of Three APIs]]
 
+**Developer Resources**
+
+- [[Writing Extensions]]
+- [[Writing Integrations]]
+
 **[[Strategies]]**
 
 - [[Locator Strategy]]
