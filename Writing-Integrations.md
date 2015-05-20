@@ -46,11 +46,11 @@ class SelectCurrentFile(pyblish.api.Selector):
 
 ##### Naming Convention
 
-Any extension to Pyblish must be prefixed with `pyblish-` and it's inner Python package with `pyblish_`.
+Any integration with Pyblish must be prefixed with `pyblish-` and it's inner Python package with `pyblish_`.
 
 ##### Directory Layout
 
-Extensions conform to a standard Python distribution directory layout, adopted from [setuptools][layout].
+Integrations conform to a standard Python distribution directory layout, adopted from [setuptools][layout].
 
 ```
 pyblish-<hostname>
