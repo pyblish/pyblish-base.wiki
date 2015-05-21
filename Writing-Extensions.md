@@ -8,6 +8,29 @@ This article summarises best practises for developing an extension to Pyblish.
 
 An extension, as opposed to an [[Integration|Writing Integrations]], is distinguished by providing a particular workflow in the form of plug-ins and best practices.
 
+<br>
+<br>
+<br>
+
+### Convention
+
+An extension may contain the following.
+
+- A README
+- Documentation
+- A primary Python package or module
+- Plug-in(s)
+- Utility modules
+- Tests
+
+The README should give a brief overview of what an extension does and how to get started using it. Documentation should reside in the Wiki of a repository and may include more thorough information, such as tutorials and detailed installation instructions.
+
+The primary Python package should contain both plug-ins and utility modules, whereas tests should reside in the root.
+
+Utility modules may be in the form of a single module, or a thorough package. You should typically strive to make your plug-ins as nimble as possible, in the name of readability and maintenance.
+
+In cases where an extension is a single plug-in, you don't need a primary Python package nor plug-ins directory, but can place the plug-in at the root.
+
 ##### Naming Convention
 
 Any extension to Pyblish must be prefixed with `pyblish-` and it's inner Python package with `pyblish_`.
@@ -19,10 +42,10 @@ Extensions conform to a standard Python distribution directory layout, adopted f
 ```
 pyblish-<extension>
 ├── README
-├── setup.py
 ├── pyblish_<extension>
 │   ├── plugins
 │   │   └── <plugin>.py
+│   ├── <utility>.py
 │   └── __init__.py
 └── tests
     ├── __init__.py
