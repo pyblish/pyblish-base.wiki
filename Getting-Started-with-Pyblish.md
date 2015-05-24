@@ -12,6 +12,16 @@ Pyblish is a plug-in oriented automation framework. This means that everything i
 <br>
 <br>
 
+### Technical
+
+Developing with Pyblish involves subclassing a single class divided into four logical variations with best practices. Each subclass is referred to as a plug-in.
+
+**Selection** - this is where data is gathered from your current environment, data that is to be processed by subsequent plug-ins. **Validation** is where the data gathered during Selection is tested for correctness. If Validation passes, the next series of plug-ins are run. **Extraction** is the serialisation of the data gathered during Selection takes place. It is responsible for converting the selected data into files on disk, in preparation for the final step. **Conform** is where the serialised data is integrated into your pipeline, which may include positioning the files relative other files of similar type, such as geometry or animation, so as to facilitate subsequent tools such as content browsers and notification systems.
+
+<br>
+<br>
+<br>
+
 ### Documentation
 
 If you are new to publishing, feel free to browse through some introductory material in the [Pyblish Guide](http://www.pyblish.com/guide), otherwise you are welcome to pick from one of these getting started guides.
