@@ -23,6 +23,8 @@ An extension may contain the following.
 - Utility modules
 - Tests
 
+And must contain a LGPLv3 license.
+
 The README should give a brief overview of what an extension does and how to get started using it. Documentation should reside in the Wiki of a repository and may include more thorough information, such as tutorials and detailed installation instructions.
 
 The primary Python package should contain both plug-ins and utility modules, whereas tests should reside in the root.
