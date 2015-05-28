@@ -6,12 +6,11 @@ This page describes how to start contributing to Pyblish.
 
 ## Introduction
 
-This project is being written in Python and as such follows the [PEP08][] and Google doc-string conventions; [Napoleon][Napoleon]. It is recommended to work with a linter such as [pyflakes][].
+This project is being written in Python and as such follows the [PEP08][] and Google doc-string conventions; [Napoleon][]. It is recommended to work with a linter such as [pyflakes][].
 
-- [Anaconda](https://github.com/DamnWidget/anaconda)
-- [pyflakes][]
 - [PEP08][]
 - [Napoleon][]
+- [pyflakes][]
 
 [pyflakes]: https://pypi.python.org/pypi/pyflakes
 [Napoleon]: http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html
@@ -23,9 +22,25 @@ Contributions are made by forking the repository and submitting a pull-request.
 - [Checking out pull-requests](https://help.github.com/articles/checking-out-pull-requests-locally)
 - [Forking workflow](https://www.atlassian.com/git/workflows#!workflow-forking)
 
-Communication is typically centralised in Issues, where Markdown is the main method used for formatting.
+Communication is divided into 4 categories.
+
+- [Issues][] are for **solvable** problems
+- [Wiki][] is for **static** information
+- [Gitter][] is for **real-time** discussion
+- [Forum][] is a **knowledge base**
+
+[Issues]: https://github.com/pyblish/pyblish/issues
+[Wiki]: ../Home
+[Gitter]: https://gitter.im/pyblish/pyblish
+[Forum]: http://forums.pyblish.com
+
+Each source of communication uses Markdown.
 
 - [Mastering Markdown](https://guides.github.com/features/mastering-markdown/)
+
+<br>
+<br>
+<br>
 
 ### How can I get involved?
 
@@ -47,28 +62,18 @@ As a side-note, the following book is very helpful in getting started with open 
 
 [producingoss]: http://producingoss.com/
 
-### Practices
+<br>
+<br>
+<br>
 
-As Pyblish develops, we're gradually transitioning into a Test-Driven Development (TDD) style, which may be familiar to most. For new features however it is best to start out with a Documentation-Driven Development style, also known as README-Driven Development.
+### Coding Style
 
-Do take a moment to read up on those concepts, if you aren't familiar with those already. In a nutshell, it means we'll document features before writing any code, and write tests before writing any implementation.
+- [PEP08][]
+- Double-ticks over single-tick (`"` = right, `'`= wrong)
+- [nose][] for tests.
 
-### UML
+[nose]: https://nose.readthedocs.org/en/latest/
 
-If you are looking to draw UML, it is recommended that you use [UMLet](http://www.umlet.com/).
-
-[TDD]: http://en.wikipedia.org/wiki/Test-driven_development
-[DDD]: http://en.wikipedia.org/wiki/Domain-driven_design
-[Agile Development]: http://en.wikipedia.org/wiki/Agile_software_development
-
-### File Convention
-
-Below are some file naming conventions used for Pyblish and any related packages.
-
-- Snake-case for all filenames. 
-  > Good: `my_file.py`<br>
-  Bad: `myFile`<br>
-  Bad: `Myfile_name`.py
-
-- `util.py` is used for publicly facing convenience functions/classes.
-- `lib.py` is the internal equivalent; only used by the package itself
+<br>
+<br>
+<br>
