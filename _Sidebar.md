@@ -15,6 +15,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Developer Resources**
 
+- [[Contributing]]
 - [[Writing Extensions]]
 - [[Writing Integrations]]
 
@@ -27,9 +28,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 **More**
 
 - [Chat](https://gitter.im/pyblish/pyblish)
-- [[Contributing]]
-- [[FAQ]]
 - [[Glossary]]
+- [[FAQ]]
 
 **Community**
 
