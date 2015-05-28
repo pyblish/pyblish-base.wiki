@@ -1,6 +1,10 @@
-[[/images/contributing2.jpg]]
+This page describes how to start contributing to Pyblish.
 
-## Becoming a contributor to Pyblish
+<br>
+<br>
+<br>
+
+## Introduction
 
 This project is being written in Python and as such follows the [PEP08][] and Google doc-string conventions; [Napoleon][Napoleon]. It is recommended to work with a linter such as [pyflakes][].
 
@@ -33,7 +37,7 @@ Read through [the guide][] to familiarise yourself with Pyblish. Then head over 
 [the issues]: https://github.com/abstractfactory/pyblish/issues
 [the guide]: http://pyblish.com
 
-For direct contact, send an email to marcus@abstractfactory. Otherwise, you are welcome to submit issues or pull-requests with your contributions.
+For direct contact, send an email to marcus@abstractfactory.io. Otherwise, you are welcome to submit issues or pull-requests with your contributions.
 
 As a side-note, the following book is very helpful in getting started with open source software and goes through some social conventions on how to communicate effectively and what we can reasonably expect from each other.
 
