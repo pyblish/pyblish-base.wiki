@@ -1,5 +1,10 @@
 This page describes how to start contributing to Pyblish.
 
+**See also**
+
+- [[Writing Extensions]]
+- [[Writing Integrations]]
+
 <br>
 <br>
 <br>
