@@ -1,3 +1,6 @@
-We have an open chat-room for anyone looking for help with Pyblish. Both newcomers and advanced users come here either asking for help or to share their experiences, and you are welcome too.
+Looking for help?
 
-- [Chat](https://gitter.im/pyblish/pyblish)
+Have a look at our forums and chat room.
+
+- [Forums](http://forums.pyblish.com/)
+- [Chat](https://gitter.im/pyblish/pyblish?at=556875fb05c872ce6ac73217)
