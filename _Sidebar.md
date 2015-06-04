@@ -8,8 +8,9 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Help]]
 - [API Documentation](https://github.com/pyblish/pyblish.api/wiki)
 
-**Architecture**
+**Reference**
 
+- [[Command-line Interface]]
 - [[Plug-in system|plugin-system]]
 - [[Tale of Three APIs]]
 
