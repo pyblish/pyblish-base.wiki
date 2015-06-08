@@ -21,6 +21,8 @@ SVEC is short for..
 
 ### Methodology
 
+A SVEC-compatible stack assumes that publishes are idempotent and that published content is immutable. What does that mean? To be idempotent means that publishing once has the exact same effect as publishing twice. It means that publishing doesn't have any effect on subsequent publishes. The one exception to this rule is immutability. To be immutable means to never change. Which means that once content has been published, it is never modified in any way, such as overwriting it with more recent data. Because it can never be altered, it means that *new* data must be created each time a publish occurs, which is the exception to idempotency as publishing twice then means to output onto different locations.
+
 SVEC consists of four stages of orthogonal responsibilities.
 
 - **Selection**, also referred to as **Collection**, is about collecting information
