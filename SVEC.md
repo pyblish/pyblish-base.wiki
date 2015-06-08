@@ -41,7 +41,7 @@ See which one of these are true for you in order to determine whether or not you
 - No plug-in make modifications to its input (**1** point)
 - No plug-in depend on another plug-in (**2** points)
 - Selection is the only point at which data is *read* out-of-band (**3** points)
-- Conform is the only point at which data is *written* out-of-band (**2** point)
+- Conform is the only point at which data is *written* out-of-band (**2** points)
 
 | Points   | Result                 | Badge          
 |:---------|:-----------------------|:---------------
