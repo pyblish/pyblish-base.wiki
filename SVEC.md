@@ -41,16 +41,13 @@ Some questions to ask yourself about whether or not your plug-ins follow the SVE
 - No plug-in make modifications to its input (**1** point)
 - No plug-in depend on another plug-in (**2** points)
 - Selection is the only point at which data is *read* out-of-band (**3** points)
-- Conform is the only point at which data is *written* out-of-band (**1** point)
-- Validation does not depend on its environment (**2**)
-- Extraction and Conform is the only point at which data is written (**2** points)
-- Extraction is the only point at which data is serialised (**1** point)
+- Conform is the only point at which data is *written* out-of-band (**2** point)
 
 | Points   | Result                 | Badge          
 |:---------|:-----------------------|:---------------
 | 0-2      | Not SVEC-compatible    | ![svec1][]  
 | 3-5      | Some work is required  | ![svec2][]    
-| 6-12     | SVEC-compatible        | ![svec3][]  
+| 6-8      | SVEC-compatible        | ![svec3][]  
 
 Attach a badge equivalent to your score along with your Pyblish package to let others know what to expect.
 
