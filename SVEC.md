@@ -36,7 +36,7 @@ Each stage runs after the other and hinges on the success of Validation; if Vali
 
 ### Test Your Stack
 
-Some questions to ask yourself about whether or not your plug-ins follow the SVEC-methodology.
+See which one of these are true for you in order to determine whether or not your stack of plug-ins follow the SVEC-methodology.
 
 - No plug-in make modifications to its input (**1** point)
 - No plug-in depend on another plug-in (**2** points)
