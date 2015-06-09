@@ -48,9 +48,9 @@ See which one of these are true for you in order to determine whether or not you
 
 | Points   | Result                 | Badge          
 |:---------|:-----------------------|:---------------
-| 0-2      | Not SVEC-compatible    | ![svec1][]  
-| 3-5      | Some work is required  | ![svec2][]    
-| 6-9      | SVEC-compatible        | ![svec3][]  
+| 0-2      | Not SVEC-compatible    | [![svec1][]](https://github.com/pyblish/pyblish/wiki/SVEC)
+| 3-5      | Some work is required  | [![svec2][]](https://github.com/pyblish/pyblish/wiki/SVEC)
+| 6-9      | SVEC-compatible        | [![svec3][]](https://github.com/pyblish/pyblish/wiki/SVEC)
 
 Attach a badge equivalent to your score along with your Pyblish package to let others know what to expect.
 
