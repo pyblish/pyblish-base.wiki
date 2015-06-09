@@ -44,12 +44,13 @@ See which one of these are true for you in order to determine whether or not you
 - No plug-in depend on another plug-in (**2** points)
 - Selection is the only point at which data is *read* out-of-band (**3** points)
 - Conform is the only point at which data is *written* out-of-band (**2** points)
+- All plug-ins are compatible with both Python 2 and 3 (**1** point)
 
 | Points   | Result                 | Badge          
 |:---------|:-----------------------|:---------------
 | 0-2      | Not SVEC-compatible    | ![svec1][]  
 | 3-5      | Some work is required  | ![svec2][]    
-| 6-8      | SVEC-compatible        | ![svec3][]  
+| 6-9      | SVEC-compatible        | ![svec3][]  
 
 Attach a badge equivalent to your score along with your Pyblish package to let others know what to expect.
 
