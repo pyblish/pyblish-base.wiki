@@ -23,6 +23,10 @@ With publishing, errors can be caught *before* they get a chance to infect any p
 - [Types of testing][testing]
 - [What is software testing][testing2]
 
+**See also**
+
+- [Learn Pyblish by Example](http://forums.pyblish.com/t/learning-pyblish-by-example)
+
 [testing2]: http://istqbexamcertification.com/what-is-a-software-testing/
 [testing]: http://www.softwaretestinghelp.com/types-of-software-testing/
 [testing_ref]: http://istqbexamcertification.com/what-is-a-software-testing/
