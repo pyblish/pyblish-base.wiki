@@ -29,6 +29,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **More**
 
+- [Forums](http://forums.pyblish.com)
 - [Chat](https://gitter.im/pyblish/pyblish)
 - [[Glossary]]
 - [[FAQ]]
