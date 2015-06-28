@@ -10,6 +10,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **Reference**
 
+- [[Graphical User Interface]]
 - [[Command-line Interface]]
 - [[Plug-in system|plugin-system]]
 - [[Tale of Three APIs]]
