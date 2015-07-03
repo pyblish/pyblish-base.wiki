@@ -19,7 +19,7 @@ You are looking at the core repository of Pyblish and is mainly intended for adv
 - [Pyblish for OSX][osx]
 - [Pyblish X][x]
 
-[win]: https://github.com/pyblish/pyblish-win
+[win]: https://github.com/pyblish/pyblish-win/wiki
 [linux]: https://github.com/pyblish/pyblish-linux
 [osx]: https://github.com/pyblish/pyblish-osx
 [x]: https://github.com/pyblish/pyblish-x
