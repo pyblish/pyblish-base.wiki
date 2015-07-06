@@ -1,5 +1,7 @@
 ![image](https://cloud.githubusercontent.com/assets/2152766/6998101/5c13946c-dbcd-11e4-968b-b357b7c60a06.png)
 
+[![](https://cloud.githubusercontent.com/assets/2152766/8504730/69ac7ebc-21ce-11e5-8dbd-68571e7b702c.png)](https://www.youtube.com/watch?v=j5uUTW702-U)
+
 ### Documentation
 
 Pyblish is an open source publishing framework for the visual effects and games pipeline.
