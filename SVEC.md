@@ -13,7 +13,7 @@ SVEC is short for..
 - Extraction
 - Conform
 
-..and constitutes a methodology for building plug-ins that favours low maintenance cost, flexibility and efficiency. The goal of which is to enable interoperabiloty beetween other stacks that also align to SVEC.
+..and represents an architectural pattern for building plug-ins with Pyblish that favours low maintenance cost, flexibility and efficiency. The goal of which is to enable interoperabiloty beetween other stacks that also align to SVEC.
 
 <br>
 <br>
