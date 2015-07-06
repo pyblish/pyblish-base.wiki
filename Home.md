@@ -1,4 +1,5 @@
 [![](https://cloud.githubusercontent.com/assets/2152766/8504730/69ac7ebc-21ce-11e5-8dbd-68571e7b702c.png)](https://www.youtube.com/watch?v=j5uUTW702-U)
+(click to play)
 
 ### Documentation
 
