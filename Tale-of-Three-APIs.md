@@ -45,7 +45,7 @@ class ValidateInstance(pyblish.Validator):
                             # of family "myFamily" should be processed.
    hosts = ["maya"]  # This plug-in should run within Autodesk Maya
 
-   def process_instance(self, instance):
+   def process(self, instance):
        # The library will call upon this method at the opportune time.
        instance.set_data("send_to_extraction", ["Some Data"])
 ```
