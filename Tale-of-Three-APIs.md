@@ -70,13 +70,13 @@ import pyblish.api as pyblish
 class ValidateInstance(pyblish.Validator):
    families = ["*"]
    hosts = ["*"]
-   def process_instance(self, instance):
+   def process(self, instance):
        instance.set_data("message", "Hello")
 
 class ExtractInstance(pyblish.Extractor):
    families = ["*"]
    hosts = ["*"]
-   def process_instance(self, instance):
+   def process(self, instance):
        if instance.has_data("message"):
            # ...
 ```
