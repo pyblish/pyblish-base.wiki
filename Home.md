@@ -5,7 +5,7 @@
 
 Pyblish is an open source publishing framework for the visual effects and games pipeline.
 
-As a new user, [[Getting Started|Getting Started with Pyblish]] is a good place to start, then perhaps moving on to the [[FAQ]] or [API Documentation](https://github.com/pyblish/pyblish.api/wiki). For information about best practices and implementation advice, scan the sidebar for things of interest.
+As a new user, [[Getting Started|Getting Started with Pyblish]] is a good place to start, followed by the [API Documentation](https://github.com/pyblish/pyblish.api/wiki) for the gritty details. For information about best practices and implementation advice, scan the sidebar for things of interest.
 
 - [[Getting Started|Getting Started with Pyblish]]
 - [API Documentation](https://github.com/pyblish/pyblish.api/wiki)
