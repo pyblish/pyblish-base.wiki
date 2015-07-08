@@ -62,6 +62,12 @@ See each integration for detailed information.
 - [Pyblish for Photoshop][photoshop]
 - [Pyblish for Zbrush][zbrush]
 
+**Up next**
+
+You're ready to install and try things out.
+
+- [Install](https://github.com/pyblish/pyblish-x/wiki/Installation)
+
 [maya]: https://github.com/pyblish/pyblish-maya/wiki
 [nuke]: https://github.com/pyblish/pyblish-nuke/wiki
 [photoshop]: https://github.com/pyblish/pyblish-photoshop/wiki
