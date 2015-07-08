@@ -28,9 +28,9 @@ Validators are the gatekeepers of content.
 
 #### Extraction
 
-Validated content is be passed on to Extraction. Extraction has one responsibility - get whatever data got collected and *extract* it from your application, typically onto disk. Extraction is synonymous to serialisation.
+Validated content is be passed on to Extraction. Extraction has one responsibility - get content out of software and into a format suitable for persistent storage. Extraction is synonymous to serialisation.
 
-Extraction can only occur if validation was successful. This is one of the key tenets of publishing. We only want data extracted if it lives up to the criteria set forth by your organisation.
+The rule is, extraction can only occur if validation was successful. This is one of the key tenets of publishing. We only want data extracted if it lives up to the criteria set forth by your organisation.
 
 #### Integration
 
