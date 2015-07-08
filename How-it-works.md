@@ -18,7 +18,7 @@ Collection is the process of gathering information about the content you wish to
 
 #### Validation
 
-Validation is the step perhaps most associated with publishing. These plug-ins look at the information collected from Selection and *validates* it. A validation may be something like:
+Validation is the step perhaps most associated with publishing. These plug-ins look at the collected data and *validates* it. A validation may be something like:
 
 ```
 "Make sure all names end with a three-letter extension"
