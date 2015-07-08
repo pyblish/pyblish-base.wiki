@@ -36,6 +36,10 @@ Extraction can only occur if validation was successful. This is one of the key t
 
 Once data resides on disk, it's time for it to integrate with your surrounding pipeline. This includes placing the files where you typically store this kind of data and possibly register the event with a central database, such as an online task tracking solution. This step is synonymous to shipping or transportation.
 
+**See also**
+
+- [[CVEI]]
+
 <br>
 <br>
 <br>
