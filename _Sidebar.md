@@ -40,6 +40,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [tech-artists.org][tech]
 - [gamedev.net][gamedev]
 - [python-inside-maya][python]
+- [hackernews](https://news.ycombinator.com/item?id=9844416)
 
 [Usergroup]: https://groups.google.com/forum/#!forum/pyblish
 [python]: https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs
