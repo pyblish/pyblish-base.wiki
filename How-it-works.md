@@ -12,11 +12,11 @@ The recommended manner in which to write plug-ins is through the architectural p
 
 These four distinct processes encapsulates the most common responsibilities in any publishing pipeline. Pyblish triggers plug-ins developed with CVEI in this exact order.
 
-### Collection
+#### Collection
 
 Collection is the process of gathering information about the content you wish to publish. This information may be things such as the currently logged on user, the time of day and, perhaps most importantly, which part of a working file you are interested in sharing with others.
 
-### Validation
+#### Validation
 
 Validation is the step perhaps most associated with publishing. These plug-ins look at the information collected from Selection and *validates* it. A validation may be something like:
 
@@ -26,13 +26,13 @@ Validation is the step perhaps most associated with publishing. These plug-ins l
 
 Validators are the gatekeepers of content.
 
-### Extraction
+#### Extraction
 
 Validated content is be passed on to Extraction. Extraction has one responsibility - get whatever data got collected and *extract* it from your application, typically onto disk. Extraction is synonymous to serialisation.
 
 Extraction can only occur if validation was successful. This is one of the key tenets of publishing. We only want data extracted if it lives up to the criteria set forth by your organisation.
 
-### Integration
+#### Integration
 
 Once data resides on disk, it's time for it to integrate with your surrounding pipeline. This includes placing the files where you typically store this kind of data and possibly register the event with a central database, such as an online task tracking solution. This step is synonymous to shipping or transportation.
 
