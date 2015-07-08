@@ -71,5 +71,3 @@ See each integration for detailed information.
 [softimage]: https://github.com/pyblish/pyblish-softimage/wiki
 [houdini]: https://github.com/pyblish/pyblish-houdini/wiki
 [modo]: https://github.com/pyblish/pyblish-modo/wiki
-
-All of these integrations operate under the same premise that all features are hosted within plug-ins and that you are free to either use, modify or extend them to fit your particular circumstance.
