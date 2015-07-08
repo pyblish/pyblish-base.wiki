@@ -18,14 +18,10 @@ In the illustration above, no testing or validation takes place, thus leaving yo
 
 With publishing, errors can be caught *before* they get a chance to infect any part of your pipeline. The end result is happier developers, happier artists and happier clients.
 
-**References**
-
-- [Types of testing][testing]
-- [What is software testing][testing2]
-
 **See also**
 
-- [Learn Pyblish by Example](http://forums.pyblish.com/t/learning-pyblish-by-example)
+- [[How it works]]
+- [Learn Pyblish by Example*](http://forums.pyblish.com/t/learning-pyblish-by-example)
 
 [testing2]: http://istqbexamcertification.com/what-is-a-software-testing/
 [testing]: http://www.softwaretestinghelp.com/types-of-software-testing/
