@@ -62,8 +62,8 @@ See each integration for detailed information.
 - [Pyblish for Photoshop][photoshop]
 - [Pyblish for Zbrush][zbrush]
 
-[maya]: https://github.com/pyblish/pyblish-maya/wiki/integration
-[nuke]: https://github.com/pyblish/pyblish-nuke/wiki/integration
+[maya]: https://github.com/pyblish/pyblish-maya/wiki
+[nuke]: https://github.com/pyblish/pyblish-nuke/wiki
 [photoshop]: https://github.com/pyblish/pyblish-photoshop/wiki
 [zbrush]: https://github.com/pyblish/pyblish-zbrush/wiki
 [clarisse]: https://github.com/pyblish/pyblish-clarisse/wiki
