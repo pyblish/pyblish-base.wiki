@@ -1,8 +1,8 @@
-[![][gif]][yt]
+[![][0]][1]
 (click to play)
 
-[gif]: https://cloud.githubusercontent.com/assets/2152766/8504730/69ac7ebc-21ce-11e5-8dbd-68571e7b702c.png
-[yt]: https://www.youtube.com/watch?v=j5uUTW702-U
+[0]: https://cloud.githubusercontent.com/assets/2152766/8504730/69ac7ebc-21ce-11e5-8dbd-68571e7b702c.png
+[1]: https://www.youtube.com/watch?v=j5uUTW702-U
 
 ### Introduction
 
