@@ -24,7 +24,7 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 
 **[[Strategies]]**
 
-- [[SVEC]]
+- [[CVEI]]
 - [[Locator Strategy]]
 - [[Freelance Strategy]]
 - [[Convoy Strategy]]
