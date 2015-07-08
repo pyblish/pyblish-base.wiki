@@ -1,4 +1,4 @@
-This page provides a summary of what SVEC means, how and and where it's helpful to employ.
+This page provides a summary of what CVEI means, how and and where it's helpful to employ.
 
 <br>
 <br>
