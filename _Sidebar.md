@@ -5,9 +5,9 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [[Home]]
 - [[What is publishing]]
 - [[How it works]]
-- [Learn By Example](http://forums.pyblish.com/t/learning-pyblish-by-example)
 - [[Help]]
-- [API Documentation](https://github.com/pyblish/pyblish.api/wiki)
+- [Learn By Example*](http://forums.pyblish.com/t/learning-pyblish-by-example)
+- [API Documentation*](https://github.com/pyblish/pyblish.api/wiki)
 
 **Reference**
 
