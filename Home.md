@@ -1,7 +1,7 @@
 [![][0]][1]
 (click to play)
 
-[0]: https://cloud.githubusercontent.com/assets/2152766/8888661/133110e4-32b7-11e5-8f75-93b9b67b0bc2.png
+[0]: https://cloud.githubusercontent.com/assets/2152766/8888667/2f5dabb0-32b7-11e5-9a8b-38cdb7392be7.png
 [1]: https://www.youtube.com/watch?v=j5uUTW702-U
 
 ### Introduction
