@@ -13,7 +13,7 @@ There are three ways in which a plug-in is associated with a particular set of d
 1. By host
 1. By family
 
-Availability is determined by registering a given plug-in to Pyblish, for example by calling [[register_plugin_path()|API register_plugin_path]]. Once a plug-in is made available, it must also match the currently running host.
+Availability is determined by registering a given plug-in to Pyblish, for example by calling [register_plugin_path()][1]. Once a plug-in is made available, it must also match the currently running host.
 
 ```python
 class MyPlugin(...):
@@ -29,7 +29,7 @@ class MyPlugin(...):
 
 **See also**
 
-- [[Plugin.hosts|API Plugin.hosts]]
+- [Plugin.hosts][2]
 
 
 <br>
@@ -54,3 +54,6 @@ These data members are included.
 >>> context = pyblish.util.select()
 >>> print context.data("currentFile")
 ```
+
+[1]: https://github.com/pyblish/pyblish.api/wiki/register_plugin_path
+[2]: https://github.com/pyblish/pyblish.api/wiki/Plugin.hosts
