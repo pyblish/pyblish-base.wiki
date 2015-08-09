@@ -8,15 +8,13 @@
 
 Pyblish is an open source publishing framework for the visual effects and games pipeline.
 
-As a new user, [[Getting Started|Getting Started with Pyblish]] is a good place to start, followed by the [API Documentation](https://github.com/pyblish/pyblish.api/wiki) for the gritty details. For information about best practices and implementation advice, scan the sidebar for things of interest.
-
-- [[Getting Started|Getting Started with Pyblish]]
+- [Getting Started](http://forums.pyblish.com/t/pyblish-by-example)
 - [API Documentation](https://github.com/pyblish/pyblish.api/wiki)
 - [[Frequently asked questions|FAQ]]
 
 ### Installation
 
-You are looking at the core repository of Pyblish and is mainly intended for advanced use. To get up and running with Pyblish, see any of the available distributions.
+Have a look at any of the pre-packaged installations for Pyblish, depending on your flavour.
 
 - [Pyblish for Windows][win]
 - [Pyblish for Linux][linux]
@@ -30,9 +28,7 @@ You are looking at the core repository of Pyblish and is mainly intended for adv
 
 ### Contact
 
-To report bugs or request features, please use the [issue tracker][tracker]. Due to the [modularisation][module]* of Pyblish, issues are typically submitted into its corresponding repository but if you are unsure feel free to submit it here in the master repository. Before you do however, make sure you are running the current version of [Pyblish X][x], and please do a quick search to see if the issue has already been reported.
-
-To get help and support, to discuss scenarios, or just connect with other users and developers you can head over to [Gitter][gitter].
+For questions, bug reports or just general chit-chat - you can find us, along with the community, in the [Forums](forums.pyblish.com) and on [Gitter][gitter].
 
 [module]: https://github.com/pyblish/pyblish-x/wiki/Modularisation
 [gitter]: https://gitter.im/pyblish/pyblish
