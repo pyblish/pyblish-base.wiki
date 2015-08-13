@@ -42,6 +42,8 @@ Language, software and platform agnostic, feature film-strength quality assuranc
 - [gamedev.net][gamedev]
 - [python-inside-maya][python]
 - [hackernews](https://news.ycombinator.com/item?id=9844416)
+- [Asset Management and Versioning](http://forums.cgsociety.org/showthread.php?f=2&t=1299361)
+- [Pipeline Departments in a VFX facility](http://forums.cgsociety.org/showthread.php?p=8076257#post8076257)
 
 [Usergroup]: https://groups.google.com/forum/#!forum/pyblish
 [python]: https://groups.google.com/forum/#!topic/python_inside_maya/mTnkhA7FFMs
