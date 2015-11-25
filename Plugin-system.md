@@ -52,7 +52,7 @@ These data members are included.
 ```python
 >>> import pyblish.util
 >>> context = pyblish.util.select()
->>> print context.data("currentFile")
+>>> print context.data["currentFile"]
 ```
 
 [1]: https://github.com/pyblish/pyblish.api/wiki/register_plugin_path
