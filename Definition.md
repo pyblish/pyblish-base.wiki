@@ -1,1 +1,0 @@
-#### This page has a new home @ [Assumptions](assumptions)

@@ -1,1 +1,0 @@
-This page has been moved to [here](https://github.com/pyblish/pyblish-x/wiki/Installation).

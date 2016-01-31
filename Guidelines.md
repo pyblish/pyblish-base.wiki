@@ -1,3 +1,0 @@
-*Selection* is where instances are typically collected and then passed on to *Validation* where each instance is tested for correctness. Once correct, and only if correct, do they get passed along to *Extraction* which is the act of serialising an instance into bits that can be stored on disk. Once complete, *Conform* does final clean up and organisation of files.
-
-I say "guidelines" because they are just that; guidelines. Plug-ins are a simple folk, they don't know much and will do as they are told. Use these guidelines to your advantage, and customise when needed.

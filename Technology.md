@@ -1,7 +1,0 @@
-- [Open Metadata](https://github.com/abstractfactory/openmetadata)
-- [cQuery](https://github.com/abstractfactory/cquery)
-- [ZeroMQ](http://zeromq.org)
-- [nose](https://nose.readthedocs.org/en/latest/)
-- [coverage](http://nedbatchelder.com/code/coverage/)
-- [yaml](http://www.yaml.org/)
-- [Google Groups](https://groups.google.com/forum/#!forum/pyblish)
